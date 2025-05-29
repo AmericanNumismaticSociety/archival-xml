@@ -86,6 +86,7 @@
                     <term ref="http://numismatics.org/crro/id/rrc-311.1a" facs="#schaefer_clippings_output_311_obv_07_od">RRC 311/1a</term>
                     <term ref="http://numismatics.org/crro/id/rrc-311.1a" facs="#schaefer_clippings_output_311_obv_08_od">RRC 311/1a</term>
                     <term ref="http://numismatics.org/crro/id/rrc-311.1a" facs="#schaefer_clippings_output_311_obv_09_od">RRC 311/1a</term>
+                    <term ref="http://numismatics.org/crro/id/rrc-311.1a" facs="#schaefer_clippings_output_311_obv_10_od">RRC 311/1a</term>
                     <term ref="http://numismatics.org/crro/id/rrc-311.1b" facs="#schaefer_clippings_output_311_rev_01_od">RRC 311/1b</term>
                     <term ref="http://numismatics.org/crro/id/rrc-311.1b" facs="#schaefer_clippings_output_311_rev_02_od">RRC 311/1b</term>
                     <term ref="http://numismatics.org/crro/id/rrc-311.1b" facs="#schaefer_clippings_output_311_rev_03_od">RRC 311/1b</term>
@@ -718,6 +719,9 @@
     </facsimile>
     <facsimile xml:id="schaefer_clippings_output_311_obv_09_od">
         <media url="https://images.numismatics.org/archivesimages%2Farchive%2Fschaefer_clippings_output_311_obv_09_od.jpg" n="311_obv_09_od" mimeType="image/jpeg" type="IIIFService" height="7319px" width="7259px"/>
+    </facsimile>
+    <facsimile xml:id="schaefer_clippings_output_311_obv_10_od">
+        <media url="https://images.numismatics.org/archivesimages%2Farchive%2Fschaefer_clippings_output_311_obv_10_od.jpg" n="311_obv_10_od" mimeType="image/jpeg" type="IIIFService" height="7319px" width="10320px"/>
     </facsimile>
     <facsimile xml:id="schaefer_clippings_output_311_rev_01_od">
         <media url="https://images.numismatics.org/archivesimages%2Farchive%2Fschaefer_clippings_output_311_rev_01_od.jpg" n="311_rev_01_od" mimeType="image/jpeg" type="IIIFService" height="7319px" width="10320px"/>
