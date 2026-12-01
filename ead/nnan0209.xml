@@ -1,0 +1,74 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0209</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Circular about Scott’s restrike of the Confederate half dollar, 1879</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-31">May 31, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Circular about Scott’s restrike of the Confederate half dollar</unittitle>
+            <abstract>A circular from Scott &amp; Company that accompanied the issue of a restruck Confederate half dollar.</abstract>
+            <physloc>Archives Pamphlet--Box 3, Folder 8</physloc>
+            <physdesc>
+                <extent>1 page (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>Scott &amp; Company</corpname>
+            </origination>
+            <unitdate normal="1879-10-17" type="inclusive">October 17, 1879</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A circular from Scott &amp; Company detailing the production of a commemorative token of the 1861 Confederate half dollar in white metal and specially contrived reproductions of the same coin produced by modifying 1861 U.S. half dollars. The Confederate die is also listed for sale. Due to the coins being in demand, Scott requests that subscribers who bought more than one restrike might return one for a refund.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300203068" source="aat">circulars (fliers)</genreform>
+            <persname authfilenumber="160806538" source="viaf">Scott, J. W. (John Walter), 1845-1919</persname>
+            <corpname>Scott &amp; Company</corpname>
+            <subject>Restruck coins, Confederate States of America</subject>
+        <subject>Coins, Confederate States of America</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>John Walter Scott (1845-1919) was an English-born entrepreneur who moved to the U.S. in order to take part in the California Gold Rush. He became a stamp dealer and was known as the Father of American Philately. He also traded in coins and was known for his publication of coin and stamp catalogs.</p>
+        <p>In April 1861 the Confederate government took control of the New Orleans Mint and attempted to issue its own half dollar. They used a newly commissioned die featuring a Confederate shield for the reverse, which they paired with a standard 1861 die of Liberty seated for the obverse. They struck four proofs of this coin but never took it to mainstream production. In 1879 J. W. Scott purchased the Confederate die and struck 500 tokens in white metal featuring the Confederate shield on the reverse and a description of the coin on the obverse (“4 ORIGINALS STRUCK BY ORDER OF C. S. A. IN NEW ORLEANS 1861”). Scott then obtained 500 U.S. 1861 half dollars featuring Liberty on the obverse, planed off the reverse, and struck over them with the Confederate die to produce facsimiles of the original four Confederate coins.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Circular about Scott’s restrike of the Confederate half dollar, 1879, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

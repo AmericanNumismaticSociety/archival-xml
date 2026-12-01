@@ -1,0 +1,159 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0398</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Arthur Daguin manuscripts, notes, correspondence, and research, 1894-1909</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-08-31">August 31, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Arthur Daguin manuscripts, notes, correspondence, and research</unittitle>
+            <abstract>Arthur Daguin research and manuscripts
+</abstract>
+            <physloc>Rare Book Room</physloc>
+            <physdesc>
+                <extent>1 box</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            <language langcode="fre">French</language>
+                <language langcode="ger">German</language>
+            </langmaterial>
+            <origination>
+                <persname>Daguin, Claude-Arthur (1849-1944)</persname>
+            </origination>
+            <unitdate normal="1894/1909" type="inclusive">1894 - 1909</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains Arthur Daguin manuscripts and early research notes and supporting materials for some of his published and unpublished works. The majority of the research focuses on civil and maritime honors of France. 
+</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform>Scrapbooks</genreform>
+            <genreform>Notes</genreform>
+            <genreform>Newspaper clippings</genreform>
+            <genreform>Certificates</genreform>
+            <genreform>Manuscripts</genreform>
+            <persname>Demont-Breton, Virginie (1859-1935)</persname>
+            <persname>Dieulafoy, Jane (1851-1916)</persname>
+            <persname>Bernhardt, Sara (1844-1923)</persname>
+            <persname>Bottard, Marguerite (1822-1906)</persname>
+            <persname>Koechlin-Schwartz, Emma (1838-1911)</persname>
+            <subject>Decorations of honor--France</subject>
+            <subject>Military honors</subject>
+            <subject>Honorific titles</subject>
+            <subject>Civil defense--Medals--France</subject>
+            <genreform>Illustrations</genreform>
+            <persname>de Tounens, Orelie-Antoine, 1er (1825-1878)</persname>
+            <subject>Monasticism and religious orders--France</subject>
+            <subject>Orders of knighthood and chivalry--France</subject>
+        <genreform>Correspondence</genreform>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Claude-Arthur Daguin (1849-1944) was a magistrate, Officer of Public Instruction, Officer of the Tunisian Order of the Nichan Iftikhar, and Knight of the Order of the Dragon of Annam. This succession of colonial distinctions reflects the breadth of a career pursued successively in Indochina and North Africa. Serving alternately in Tunisia and Algeria, he devoted an extensive body of legal scholarship to land law, procedure before indigenous courts, the jurisdiction of qadis, and the legal status of state-owned lands.
+</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Donated to ANS by H. E. Gillingham in 1930
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Arthur Daguin manuscripts, notes, correspondence, and research, 1894-1909, Archives, American Numismatic Society
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    <dsc>
+            <c id="c_43878df29a179d3c2903178aa8d0a80a" level="otherlevel" otherlevel="Box">
+    <did>
+        <unittitle>Box 1 of 1</unittitle>
+    
+    </did>
+<c id="c_ae83a2e98ebdd1fecac850a0133e5ba3" level="item">
+    <did>
+        <unittitle>Folder 1- Handwritten Arthur Daguin manuscripts for a work on French women’s decorations, crosses, and medals as well as foreign honors.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_1a6761e7e1b29e94dbaee087a79da607" level="item">
+    <did>
+        <unittitle>Folder 2- Scrapbook pages of an Arthur Daguin manuscript for works on French orders and honors along with supporting correspondence, newspaper articles, and other research.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_c6f28ff2480a92e15d3825b1f04cb3c2" level="item">
+    <did>
+        <unittitle>Folder 3- Correspondence from Daugin about women’s honors; notes and lists on domestic and foreign decorations, mostly from the Legion of Honor of various global nations; newspaper articles about decoration recipients; the 1896 death certificate of Ismaelle Rinda Brun; a printed bio on Mme Jane Dieulafoy; and an excerpt from Echo Universel about Mme Koechlin-Schwartz.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_1cf536e4a1994eea09fc4fc9408eaa39" level="item">
+    <did>
+        <unittitle>Folder 4- Arthur Daguin manuscript of his work ‘Ordres De Chevalerie Civils et Militaires et des Distinctions Honorifiques, Médailles, etc., de L’etranger’ that was published in 1894. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_10f055d39ac445c4a977b0e08cbb5f85" level="item">
+    <did>
+        <unittitle>Folder 5-7- Arthur Daguin manuscript and supporting notes, correspondence, and research for his work ‘Ordres de Chevalerie,’ 1897. Also includes handwritten descriptions of the royal orders of Pays-Bas. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_e36fa7e3dc70205cf09b742e103d58a1" level="item">
+    <did>
+        <unittitle>Folder 8-10- Arthur Daguin scrapbook with manuscripts, excerpts, articles, and research for his work ‘Les Decorations Francaises’.   </unittitle>
+    
+    </did>
+</c>
+                <c id="c_b33f80f3cb6acf3ff3b86d7820cd3c04" level="item">
+    <did>
+        <unittitle>Folder 11- 1900 Arthur Daguin scrapbook for his work ‘Ordres De Chevalerie’ with all supporting correspondence, newspaper articles, and research.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_0653a24b927cd9b588637e386524f7a0" level="item">
+    <did>
+        <unittitle>Folder 12- 1897 Arthur Daguin scrapbook with manuscripts, excerpts, articles, and research for his work ‘Les Decorations Francaises’.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_a99d14994d42e3d2e9448e60ae379396" level="item">
+    <did>
+        <unittitle>Folder 13- 1909 Arthur Daguin scrapbook with manuscripts, excerpts, articles, and research for his work ‘Les Decorations Francaises’. </unittitle>
+    
+    </did>
+</c>
+            </c>
+        </dsc>
+    </archdesc>
+</ead>

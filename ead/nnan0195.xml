@@ -1,0 +1,75 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0195</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Robert McCormick Adams correspondence to Alan V. Weinberg, 1994</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-24">May 24, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Robert McCormick Adams correspondence to Alan V. Weinberg</unittitle>
+            <abstract>Letter from Robert McCormick Adams of the Smithsonian regarding the institute's policies with regard to the Lilly collection.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 3, Folder 38</physloc>
+            <physdesc>
+                <extent>1 letter and 1 note (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="108452288" source="viaf">Adams, Robert McC. (Robert McCormick), 1926-2018</persname>
+            </origination>
+            <unitdate normal="1994-02-25" type="inclusive">February 25, 1994</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Two-page letter from Robert McCormick Adams of the Smithsonian Institution, February 25, 1994, responding to a request from Alan V. Weinberg. Weinberg appears to have asked whether the Smithsonian would be deaccessioning their Lilly collection of gold coins. Adams explains the Smithsonian’s ethical obligations and is clear that the museum will not be deaccessioning or selling this collection. Adams goes on to explain the Smithsonian’s policy towards “duplicate” coins with respect to the question of deaccessioning.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="108452288" source="viaf">Adams, Robert McC. (Robert McCormick), 1926-2018</persname>
+            <persname>Weinberg, Alan V.</persname>
+            <corpname authfilenumber="159805885" source="viaf">Smithsonian institution</corpname>
+            <subject>Museum Collections</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>The numismatic collection of Josiah K. Lilly Jr., consisting of 6,125 gold coins, was given to the Smithsonian in 1968. The Lilly estate had to secure congressional legislation for a tax deduction as one of the terms of the donation.</p>
+        <p>Robert McCormick Adams (1926-2018) was an archeologist and anthropologist. He served as the director of the Oriental Institute at the University of Chicago between 1962 and 1968, then as the Secretary of the Smithsonian Institute between 1984 and 1994.</p>
+            <p>Alan V. Weinberg was an American numismatist who was very active in the community from the 1960s onward.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Robert McCormick Adams correspondence to Alan V. Weinberg, 1994, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

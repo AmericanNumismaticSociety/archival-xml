@@ -1,0 +1,71 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0312</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>An act to incorporate Somersworth Bank of New Hampshire, 1825</titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-15">May 15, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>An act to incorporate Somersworth Bank of New Hampshire</unittitle>
+            <abstract>An act to incorporate Somersworth Bank in New Hampshire, 1825.</abstract>
+            <physloc>Archives Pamphlet--Box 14, Folder 7</physloc>
+            <physdesc>
+                <extent>7 pages</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>New Hampshire</corpname>
+            </origination>
+            <unitdate normal="1825" type="inclusive">1825</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <subject authfilenumber="sh85011609" source="">Banks and banking</subject>
+            <genreform>Manuscripts (Document genre)</genreform>
+            <genreform>Legal Documents</genreform>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A manuscript of four leaves, stab-bound with what appears to be linen tape, is dated 1825 and transcribes an act to incorporate Somersworth Bank in New Hampshire. Included among the founders are the following names: Moses Baker, Augustus Rollins, Daniel Osborn, and Joseph Whittier. </p>
+        </scopecontent>
+        <bioghist>
+            <head>Historical Note</head>
+            <p>Somersworth Bank was incorporated in the state of New Hampshire in 1825. By 1867, it was referred to as the “late Somersworth Bank”in the Banker’s Magazine and Statistical Register. It seems to have been succeeded by the Somersworth National Bank.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>An act to incorporate Somersworth Bank of New Hampshire, 1825, Archives, American Numismatic Society. </p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

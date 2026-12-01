@@ -1,0 +1,72 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0207</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Charles K. Panish correspondence with Enrico Manara, 1968</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-31">May 31, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Charles K. Panish correspondence with Enrico Manara</unittitle>
+            <abstract>Two letters between Charles K. Panish and Enrico Manara discussing corrections to a numismatic publication.</abstract>
+            <physloc>Archives Pamphlet--Box 3, Folder 7</physloc>
+            <physdesc>
+                <extent>2 letters (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="http://numismatics.org/authority/panish" role="xeac:entity">Panish, Charles K.</persname>
+            </origination>
+            <unitdate normal="1968-09-15/1968-11-07" type="inclusive">September 15, 1968 - November 7, 1968</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A letter from Enrico Manara, dated September 15, 1968, regarding his corrections to Hakim Hamidi’s recently published “Catalog of Modern Coins of Afghanistan”; a letter from Charles K. Panish in reply, dated November 7, 1968, regarding his corrections to Hamidi’s book.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="http://numismatics.org/authority/panish" role="xeac:entity">Panish, Charles K.</persname>
+            <persname>Manara, Enrico</persname>
+            <subject>Coins, Afghanistan</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Charles K. Panish (1907-1995) was an expert on coins of South Asia. He volunteered his services to the American Numismatic Society for over three decades, performing work for years as a virtual acting curator, attributing, rearranging, and relabeling over half of the South Asian coins. He became a member of ANS in 1951 and in 1960 joined the Committee on Oriental Coins. He was appointed chair of that committee in 1961, the same year he was elected an ANS fellow. He was also a major benefactor, donating 9,682 coins to ANS over the course of several decades, beginning in 1959.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Charles K. Panish correspondence with Enrico Manara, 1968, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

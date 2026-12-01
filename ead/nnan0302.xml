@@ -1,0 +1,82 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0302</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Joseph N. T. Levick photographic plates, 1869</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-04-29">April 29, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Joseph N. T. Levick photographic plates</unittitle>
+            <abstract>Levick photographic plates of U. S. 1793-1794 cents, counterfeits, and medals and various other early photographic plates.
+</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 18, Folder 5-7</physloc>
+            <physdesc>
+                <extent>3 folders</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Levick, Joseph N. T. (Joseph Napoleon Tricot), 1828-1908</persname>
+            </origination>
+            <unitdate normal="1869" type="inclusive">1869</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <persname>Crosby, Sylvester Sage, 1831-1914</persname>
+            <persname>Rockwood, George Gardner, 1832-1911</persname>
+            <subject>Cents</subject>
+            <subject>Cents, American</subject>
+            <genreform>Photographs</genreform>
+        <persname>Betts, Benjamin, 1822-1908</persname>
+            <subject>Medals, American</subject>
+            <subject>United States--cent, 1793 (flowing hair)</subject>
+        </controlaccess>
+        <scopecontent>
+            <p>Contains photographic plates, including duplicates, showing obverses and reverses of American large cents of 1793. They relate to a landmark project undertaken by Joseph N. T. Levick that resulted in the early publication of a numismatic plate in the American Journal of Numismatics (volume 3, April 1869). New York City photographer George Rockwood shot the published plate, and Sylvester Crosby wrote the descriptions. In addition to the 1793 cents, several of the plates show the obverse and reverse of a Libertas Americana (1782) and a Liberte Francoise medal (1792). Two of the plates have been annotated by Levick. Also contains photographic plates of counterfeits and medals by Levick published by the American Numismatic and Archaeological Society, 1869; the plate from Benjamin Betts’ “Devices and United States Coins and Pattern Pieces,” shot by Hall (unknown photographer) and published in the August 1869 edition of AJN (v.4, no.4); and a plate from the Mortimer Livingston Mackenzie sale (Edward Cogan, June 23 and 24, 1869); and other early photographic plates. Notes on the reverse of many of the plates suggest they are from Levick and mention the photographer ‘Hall’. 
+</p>
+            <head>Scope and Content Note</head>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Joseph N. T. Levick was originally from Philadelphia and a member of that city's and the nation's first numismatic club — the Philadelphia Numismatic Society. Levick served briefly in the U.S. Army during the Civil War, eventually rising to the rank of captain. By 1864, Levick had moved to New York City, where he worked as a banker. That same year, Levick helped to form the New York Numismatic Society. Within a year, however, that organization merged with the American Numismatic Society to form the American Numismatic and Archeological Society. Levick continued as a member of the combined organization. In March 1866 he proposed the first numismatic journal in the United States — the American Journal of Numismatics — and served as its first editor. Publication of the AJN began in May 1866. In addition, Levick also served the ANS as its treasurer, a position he held from 1867 to 1875. Levick sold his collection of tokens, which included more than 20,000 pieces, in 1884. He died on September 7, 1908.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Found in three separate places in the Rare Book Room, 2025-2026. The three groupings are maintained in the three separate folders of this collection
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Joseph N. T. Levick photographic plates, 1869, Archives, American Numismatic Society. </p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

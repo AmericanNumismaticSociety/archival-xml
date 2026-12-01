@@ -1,0 +1,80 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0288</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Notes on Chinese coin collecting, circa 1866</titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-04-25">April 25, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user Geoffrey Bridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Notes on Chinese coin collecting</unittitle>
+            <abstract>A partial notebook and papers containing handwritten notes relating to Chinese coins and Chinese dynastic history. </abstract>
+            <physloc>Oversize box 1</physloc>
+            <physdesc>
+                <extent>0.08 cubic feet (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname audience="internal">Unknown creator</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">1866</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Notes</genreform>
+            <genreform>Notebooks</genreform>
+            <subject authfilenumber="sh85027818" source="">Coins, Chinese</subject>
+            <subject authfilenumber="sh89003645" source="">Numismatics, Chinese</subject>
+            <subject>Chinese--History</subject>
+        <geogname>China--Foreign relations--19th century</geogname>
+        <subject>Coins, Chinese -- Collectors and collecting</subject></controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A partial notebook and papers, possibly dating from the mid-nineteenth century, containing handwritten notes relating to Chinese coins and Chinese dynastic history, likely compiled by or for Western collectors. Papers include: a handwritten copy of “On a Collection of Chinese Coins” by H.F.W Holt, originally published in Numismatic Chronicles in 1866; a list of Chinese numismatic works from the 18th and 19th centuries; a glossary relating to Chinese coins; information about Chinese numismatics and relevant dynastic history, including imperial inscriptions for (1) the Hia Dynasty; (2) the Shāng Dynasty; (3) the Cheū Dynasty; (4) the Tsín Dynasty; (5) the Li-kwo States; (6) the Hán Dynasty; (7) After Hán; (8) the Tsín Dynasty; (9) the Eastern Tsín; (10) the Northern Sung Dynasty; (11) the Tsi Dynasty; (12) the Liang Dynasty; (13) the Chin Dynasty; (14) the After Chin Dynasty; (15)  the Sui Dynasty; (16) the Tang Dynasty; (17) the Liang Dynasty; (18) the Chin Dynasty; (19) the After Chin; (20) the Sui Dynasty; (21) the T’ang Dynasty; (22) the Latter Liang Dynasty; (23) the Latter T’ang Dynasty; (24) the Latter Tsin Dynasty; (25) the Latter Han Dynasty; (26) the Lattery Cheu Dynasty; (27) the various petty states before the Sung Dynasty; (28) the Sung Dynasty; (29) the Southern Sung Dynasty; (30) the Leaou; (31) the Kin; (32) the Hia; (33) the Teu Wei Tsi; (34) the Yuen Dynasty; (35) the After Yuen; and (36) the Ming Dynasty. Papers also include what appears to be a page from a Kelmscott Press publication recounting the biblical story of Abner and Joab.
+</p>
+        </scopecontent>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No custodial history information on file.</p>
+        </custodhist>
+        <bioghist>
+            <head>Historical Note</head>
+            <p>Following the First Opium War in the 1840s and the Second Opium War in the 1850s, the United States and European powers concluded a series of treaties with the Chinese government opening their lucrative markets to Western trade. Collections of Chinese coins were made available for sale to Western collectors in the following decades. These collections were fastened on cards and sold in packets of 100-150 coins. They contained many counterfeits among rarer specimens. A general knowledge of Chinese history was considered indispensable for collectors interested in Chinese coins.  
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Notes on Chinese coin collecting, circa 1866, Archives, American Numismatic Society</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

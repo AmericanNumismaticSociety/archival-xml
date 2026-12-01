@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd"
-     id="nnan0090">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd" id="nnan0090">
    <eadheader>
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0090</eadid>
       <filedesc>
@@ -12,7 +8,7 @@
          </titlestmt>
          <publicationstmt>
             <publisher>ANS Archives</publisher>
-            <date normal="2011">©2011</date>
+            <date normal="2011">2011</date>
             <address>
                <addressline>American Numismatic Society Archives</addressline>
                <addressline>75 Varick Street, 11th floor</addressline>
@@ -30,14 +26,14 @@
          <head>Descriptive Summary</head>
          <unittitle>William Poillon ledger</unittitle>
          <abstract>Ledger containing a record of coin catalogs produced between the years 1764 and 1873. Most note date, number of sale days, seller, place, number of pages, lot number, catalog condition, and whether prices and names were included.</abstract>
-         <physloc audience="internal">ANS Rare Book Room</physloc>
+         <physloc audience="internal">Archives Pamphlet--Box 10, Folder 7</physloc>
          <langmaterial>
             <language langcode="eng">English</language>
          </langmaterial>
          <origination>
             <persname authfilenumber="http://numismatics.org/authority/poillon" role="xeac:entity">Poillon, William, 1844-1918</persname>
          </origination>
-         <unitdate normal="1865/1890" type="inclusive">probably late 1800s</unitdate>
+         <unitdate normal="1865/1890" type="inclusive">1865 - 1890</unitdate>
          <repository>American Numismatic Society</repository>
          <physdesc>
             <extent>1 ledger</extent>
@@ -46,18 +42,10 @@
             <daodesc>
                <p>Part of Poillon's title page for the ledger</p>
             </daodesc>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6235/6287216940_74fedcfcb8_s.jpg"
-                    xlink:label="Square"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6235/6287216940_74fedcfcb8_t.jpg"
-                    xlink:label="Thumbnail"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6235/6287216940_74fedcfcb8_m.jpg"
-                    xlink:label="Small"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6235/6287216940_74fedcfcb8.jpg"
-                    xlink:label="Medium"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6235/6287216940_74fedcfcb8_s.jpg" xlink:label="Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6235/6287216940_74fedcfcb8_t.jpg" xlink:label="Thumbnail"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6235/6287216940_74fedcfcb8_m.jpg" xlink:label="Small"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6235/6287216940_74fedcfcb8.jpg" xlink:label="Medium"/>
          </daogrp>
       </did>
       <bioghist>

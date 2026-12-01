@@ -1,0 +1,769 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0365</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Miscellaneous collections of photographs and plates, 1820-1970.</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-04-27">April 27, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Miscellaneous collections of photographs and plates</unittitle>
+            <abstract>A preliminarily processed grouping of various small collections of photographs and plates.
+</abstract>
+            <physloc>Rare Book Room</physloc>
+            <physdesc>
+                <extent>2.5 cubic feet (4 boxes)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>American Numismatic Society</corpname>
+            </origination>
+            <unitdate normal="1820/1970" type="inclusive">1820 - 1970</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A preliminarily processed grouping of various small collections of photographs and plates.
+</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform>Photographs</genreform>
+            <genreform>Correspondence</genreform>
+            <genreform>Rubbings (visual works)</genreform>
+            <persname>Lincoln, Abraham, 1809-1865</persname>
+            <persname>Probst, Georg Balthasar, 1732-1801</persname>
+            <genreform>Illustrations</genreform>
+            <genreform>Newspaper clippings</genreform>
+            <persname>Henri Jean de Dompierre de Chaufepié, 1861-1911</persname>
+            <persname>Fraser, James Earle, 1876-1953</persname>
+            <persname>Eidlitz, Robert J., 1864-1935</persname>
+            <persname>Bottée, Louis-Alexandre, 1852-1940</persname>
+            <persname>Chaplain, Jules-Clément, 1839-1909</persname>
+            <persname>Charpentier, Alexandre, 1856-1909</persname>
+            <persname>Daniel-Dupuis, Jean-Baptiste, 1849-1899</persname>
+            <persname>Dubois, Ernest Henri, 1863-1930</persname>
+            <persname>Dupre, Guillaume, 1579-1640</persname>
+            <persname>Lechevrel, Alphonse Eugène, 1850-1924</persname>
+            <persname>Mouchon, Louis-Eugene, 1843-1914</persname>
+            <persname>Patey, Auguste, 1855-1930</persname>
+            <persname>Roty, Oscar, 1846-1911</persname>
+            <persname>Lockwood, A. H.</persname>
+            <persname>Vernier, Émile, 1852-1927</persname>
+            <persname>Vernon, Frédéric-Charles-Victor de, 1858-1912</persname>
+            <persname>Milles, Carl, 1875-1955</persname>
+            <persname>Pineau, Nicolas, 1684-1754</persname>
+            <persname>Lockett, Richard Cyrill, 1873-1950</persname>
+            <persname>Gallatin, Albert, 1761-1849</persname>
+            <persname>Duffield, Frank G., 1866-1954</persname>
+            <persname>De Bremaecker, Eugene Jean, 1879-1963</persname>
+            <persname>Goetz, Karl, 1875-1950</persname>
+            <persname>Harvey, Eli, 1860-1957</persname>
+            <persname>Vigeland, Gustav, 1869-1943</persname>
+            <persname>Mészáros, Andor, 1900-1972</persname>
+            <persname>Vernon, Admiral (Medals of)</persname>
+            <persname>Laszczka, Konstanty, 1865-1956</persname>
+            <persname>Garnier, Charles, 1825-1898</persname>
+            <corpname>Nebraska History Magazine</corpname>
+            <corpname>American Journal of Numismatics</corpname>
+            <corpname>Museum of Fine Arts, Boston</corpname>
+            <corpname>Museum of Connecticut History</corpname>
+            <subject>Medals, German</subject>
+            <subject>Medals, Swiss</subject>
+            <subject>Medals, French</subject>
+            <subject>Medals, Russian</subject>
+            <subject>Ancient coins</subject>
+            <subject>Coins, Persian</subject>
+            <subject>Coins, Arabian</subject>
+            <subject>Coins, Ancient Greek</subject>
+            <subject>Coins, Egyptian</subject>
+            <subject>Rare coins--China</subject>
+            <subject>Medals, American</subject>
+            <subject>Coins, American</subject>
+        <persname>Sigler, Phares O., 1899-1974</persname>
+        </controlaccess>
+        <bioghist>
+            
+            
+        </bioghist>
+        <acqinfo>
+            <head>Provenance</head>
+            <p>This is a gathering of the various piles of photographs and plates left on the shelves of the ANS’s rare book room after other materials had been removed and cataloged over the years. Requires further processing. March 2026.
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Miscellaneous collections of photographs and plates, 1820-1970, Archives, American Numismatic Society.
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    <dsc>
+            <c id="c_731f46b11387d4f935bc3757aa03ed9d" level="otherlevel" otherlevel="Box">
+    <did>
+        <unittitle>Box 1 of 4</unittitle>
+    
+    </did>
+<c id="c_c30917e13f7179c1c89a4186b04e3fed" level="item">
+    <did>
+        <unittitle>Folder 1-- Collection of 10 images, mounted on 5 x 6 inch cards, of PPIE (Panama Pacific International Exposition) coins, 1915. Notes on both envelope and one of the image cards say “Coins as received from treasury department in advance of production. No mint marks”. Accession number written on envelope 14459. Provenance: Sent by Mr. Farren Zerbe to ANS. Also contains a sales brochure for PPIE commemorative U. S. coins, 1915 and a plate of a medal commemorating the alliance of Friedrich Wilhelm III of Prussia and Czar Alexander I of Russia, 1818.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_17c683ec161dcc5818173bfcbd4a5510" level="item">
+    <did>
+        <unittitle>Folder 2-- Bi-fold description with images (obverse, reverse) of a medallion commemorating the retirement of Mr. Harold Mattingly, 1947. “Mattingly medallion” is written on the envelope. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_6fad276bb3469c8d8be996db11dca45d" level="item">
+    <did>
+        <unittitle>Folder 3-- Photographs, postcards, and ferrotypes of works by Eugene DeBremaecker, 1922. Contains 2 images (obverse/reverse) of a medallion bearing handwritten note in French, “medaille commemorative de la campagne 1914-1918, exécuté pour le gouvernement belge (passée à 400,000 eneustaires); 2 postcards of DeBremaecker sculptures in Brussels; 3 images of sculptures of Lieutenant-General Jungbluth, one of a bas relief and two of a bust; one image of Dr. Defage in bas relief; one ferrotype of Amfortas sculpture with written note, “Amfortas (Parsifal) grandeur naturel”; ferrotype of bust with written note, “soldat au combat”; two images of busts of “Major C” and “Mlle Collette C”; and one image of a sculpture with written description “Esclave___ Musee de___de____ (Bruxelles)”. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_5cc54c92630b6c33efd6424fb800b123" level="item">
+    <did>
+        <unittitle>Folder 4-- Karl Goetz plates of German satirical medals from 1914-1918. 100 plates, numbered non-sequentially from 1 to 108, and reproductions of German satirical medals clipped from magazines or “some like source”, as the note on the envelope reads. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_e6c928b8bea30ee36f2bcf768a30ae85" level="item">
+    <did>
+        <unittitle>Folder 5-- Plates of Peru-Lima mint and founder, and New Jersey mint. Contains 1 plate of Peru-Lima mint exterior; 1 plate of the mint’s founder Don Diego Lopez de Suniga y Velasco; and a photograph titled Lima-Peru mint. Envelope reads “Peru-Lima mint. Plates showing pictures of the mint at Lima Peru, and the founder of that mint”. Also contains 2 photographs of the historical plaque honoring the “First Mint Site” in New Jersey, 1954.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_0ced1cd135d3eac67eb36968c90fc412" level="item">
+    <did>
+        <unittitle>Folder 6-- Various medal images, sketched proof of medal by Eli Harvey; obverse/reverse plates of Nobel Peace Prize medal awarded to Col. Theodore Roosevelt by Gustav Vigeland; photographs of medal portraits by Roger Noble Burnham and an invitation to an exhibit of his works at the Hotel Claremont.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_5325bd8a214642298cd87db8df4519d8" level="item">
+    <did>
+        <unittitle>Folder 7-- Contains a program for the international congress of numismatists, 1936; front cover and backing of a notebook for the international congress of numismatists, 1953; an invitation for Lt. Frederick M. Crossett to the 300th anniversary of the discovery of Lake Champlain, 1909; untitled photograph of NY military person, possibly F. M. Crossett; one plate of a medal issued by the Paris mint; 2 copies of plates of the most frequent combinations of different engravers (French); description and photographs of “1 carta per la Tariffa delle Monete Argento”; 3 photographs of part of an exhibition of Swedish coins in the historical museum in Stockholm; 3 postcards of an unspecified building; 17 postcard images of German medals, ribbons, and patches 1765-1936; photograph of war memorabilia with ‘Scottish United Services Museum Edinburgh Castle’ printed on back.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_bd597365c7eb6816dece6b1ef9bfc3d5" level="item">
+    <did>
+        <unittitle>Folder 8-- Invitation to exhibition of architects’ medals at ANS; typed obituary for Robert James Eidlitz; 3 copies of a typed excerpt from Eidlitz’s “Medals and Medallions Relating to Architects”, one with handwritten edits, providing details about a medal collection; 62 photograph cutouts of plates of medals; and an invitation and program for American Academy of Arts and Letters award ceremony.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_9bf9f3d2a28718baf2e4689da6f92f97" level="item">
+    <did>
+        <unittitle>Folder 9-- Seventeen photographs of the Monetary History Exhibit at the Smithsonian Institute. The envelope has this information handwritten and printed on it. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_9139da15c87f213767ea002f49ef5c3e" level="item">
+    <did>
+        <unittitle>Folder 10-- Three plates of medals by Australian sculptor Andor Meszaros. Each plate has handwritten annotations. The envelope reads, “Meszaros, Andor, Sculptor (Australia) photographs of his medals. Melbourne exhibition (1940) Maternity Medal for the Royal Prince Alfred Hospital, Sydney”. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_5cbbcd75edf41e445a0657ffee790931" level="item">
+    <did>
+        <unittitle>Folder 11-- Five interior and exterior photographs of the Museum of Connecticut History.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_01ee8951aa38ef6b8498dabe89a8700f" level="item">
+    <did>
+        <unittitle>Folder 12-- Three plates gifted by Howland Wood: 1-Admiral Vernon, 1740 with handwritten annotations 2- Plan of Cartagena with handwritten annotations 3- Plan of Porto Bello with handwritten annotations. The envelope reads, “Vernon, Admiral 1740, 3 plates, gift of Howland Wood rec’d 25 Sept 1913, Accn- Book1969 / collated June 17, 1915 mtr”. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_834c0c484fed7a1e9a2d71204579decc" level="item">
+    <did>
+        <unittitle>Folder 13-- Contains a mounted image in a folio with handwritten notes on both sides of the folio. One side is undecipherable, the other says, “AMS: Returned with thanks by World Books, Yonkers, 8 April 1940”; and 4 photographs of “Lundy” coins and a letter from F. G. Duffield of The Numismatist to “My Dear Wood”. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_35b7f5c7a7da7c3a03ddb9465568b85a" level="item">
+    <did>
+        <unittitle>Folder 14-- Thirteen plates of French medals and plaquettes. The envelope reads, “loose plates from reports of the director of the Paris mint 1897-1901. Gift of F. Mazeralle, received 19 May 1913 (accn no. 1530), 14 pieces. All the plates bear the works of more than one medallist. Collated June 17, 1915–one piece missing.” Envelope also has a list of medallists featured on the plates. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_3720161e812c8c1a0dd954c06179d8e9" level="item">
+    <did>
+        <unittitle>Folder 15-- Bound collection of rubbings, photographs, images and text of seals from the U. S., every state in the U.S., and U. S. protectorates. Many pages are titled but missing content. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_6d9553b34a2789f6c5b27a6cfb3f5232" level="item">
+    <did>
+        <unittitle>Folder 16-- Seventeen photographs of sculptures by Polish artist Konstanty Laszczka. All images are mounted on card, sizes 12x17cm to 21x29cm. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_69dc00a2575ae681fd838486a052a338" level="item">
+    <did>
+        <unittitle>Folder 17-- Contains miscellaneous and unrelated items. Contents includes a photograph of obverse and reverse of a medallion commemorating the rebuilding of a church in Saxony (possibly St. Peters Church); an illustration of Miguel Hidalgo; plate of Massachusetts cents, 1962; 2 plates of ancient Greek coins with a handwritten note about a sale; an envelope containing a postcard of the US treasury department in DC; an envelope containing 12 portraits of great ancient architects arranged by the Samuel Cabot construction materials company, circa 1920; and one plate of Norwegian coins, 1958, with typed phrase, “Essays not approved. Only 2 sets minted.”, and handwritten note, “regular issue”; and and obverse and reverse of San Francisco commemorative half-dollar, note on back of reverse says ‘compliments of R. A. Barry’.   </unittitle>
+    
+    </did>
+</c>
+                <c id="c_b88a2310edaa268205dffeb9c5321d0a" level="item">
+    <did>
+        <unittitle>Folder 18-- Envelope containing 20 copies of a plate proof of ancient coins, 1953.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_394fe620e57762101a1467deb487b191" level="item">
+    <did>
+        <unittitle>Folder 19-- Plates of “medailles historiques de Belgique” and a handwritten page indicating lot numbers and missing pages. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_0a7e1147c7852cd10a0167ce4ebdc874" level="item">
+    <did>
+        <unittitle>Folder 20-- Images, photographs, and plates of coins from the Middle East and Asia with some from the U.S. The envelope reads, “Far eastern mostly China photographs”.  </unittitle>
+    
+    </did>
+</c>
+                <c id="c_ae9e799d1ef52eeee2d8f4e3affa156d" level="item">
+    <did>
+        <unittitle>Folder 21-- Photography and plates of world coins. The envelope read “Photographs, modern coins, mostly recent issues (1930’s)”. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_8466a7f806cadcfc3aecf0a4d79f66c3" level="item">
+    <did>
+        <unittitle>Folder 22-- Collection of photographs from the Museum of Fine Arts, Boston. Images include coin plates, sculptures, artifacts, fabrics, and the museum itself. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_9a76178c511ad2646d6815d0b2a44431" level="item">
+    <did>
+        <unittitle>Folder 23-- Collection of illustrated plates of coins and medals from around the world; a letter about the Catalogue of the Holland Collection of American Medals, 1878; price sheet and description of the Battle of Bennington Memorial Medal; correspondence between the American Embassy Rome and the American Numismatic and Archaeological Society and a letter from the Royal court of Italy all concerning reports; a want ad for American, Canadian, and foreign coins with illustrations of coins wanted; and an envelope with one illustration of a medal and two rubbings, reads, “drawings and rubbings of coins, etc.”.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_171b62e63fd955d3bee619fc46a60924" level="item">
+    <did>
+        <unittitle>Folder 24-- Contains one sales card for a medallion of CHV Sutherland, 1 image of obverse Charles Garnier medallion, 1 plate of Papal coins, an illustration of the medal awarded by the Peabody Medical Institute to Albert H. Hayes, M.D., Boston, and 3 plates of English coins (1 duplicate).</unittitle>
+    
+    </did>
+</c>
+                <c id="c_12aaeeab1c4ed396351df64a5991f96b" level="item">
+    <did>
+        <unittitle>Folder 25-- Contains plates of U.S. tokens and souvenir medals, 3 plates of German porcelain tokens, and 2 photographs of medals struck in commemoration of the Lateran Treaty. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_717455314af437b69c4d1c90928cfb39" level="item">
+    <did>
+        <unittitle>Folder 26-- Contains one sketch of the new decoration being made for the Washington artillery of NOLA (1926), plaster casts of U.S. medals and various medals from around the world, plates of U.S. coins, illustrations of medals, postcards of British peace medals, and sales cards for medals. Many items in this assortment have handwritten descriptions on the back.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_dcb36c305071828db5eba5a778624127" level="item">
+    <did>
+        <unittitle>Folder 27-- Contains miscellaneous photographs: Two postcards of French actors, pictures of a medal of St. Peter’s Church by Robb Eidlitz, 1 plate of Irish coins, image of medal honoring Philbert and Margaret of Savoy, photo of a painting of a circa 1700s military person, fragment of a story about a Louis XIV medallion, photo of coins and coin fragments U.S., 2 plates of unidentified ancient coins, and a photograph of 3 unrelated medallions. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_748b88ff2b388c38dff674f976916b42" level="item">
+    <did>
+        <unittitle>Folder 28-- Contains materials related to Greek coins: plates, partial plates, and cutouts of plates from various collections, 7 plates of acquisitions of the British Museum, envelope containing photos of Syracusan medallions (1899), envelope containing photos of Greek coins addressed to Rhinelander Public Library, and a postcard of the Pennisi collection. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_a3715b5f7cc1bf16e2144b3bbd49cdc4" level="item">
+    <did>
+        <unittitle>Folder 29-- Twenty plates of French Medals. The envelope reads: “Paris Mint– ‘Rapports’ of 1897-1902 odd plates from____. Gift of F. Mazerolle rec’d 19 May 1913 (accss’n no. 1530) Duplicates 20 pieces.” Artists include: Botee, L. , Chaplain, J. C., Charpentier, A., Daniel-Dupuis, J. B., Dubois, H., Lannay, E., Dupre, G., Lechevrel, A., Mouchon, E., Patey, A., Roty, O., Vernier, E. S., and Vernon, F.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_dc0b715182ebe5f9712de33f5bee791a" level="item">
+    <did>
+        <unittitle>Folder 30-- Plates of Greek coins from various German and Swiss collections.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_497dd2a9bbd3947bcc3d7b0c16da45aa" level="item">
+    <did>
+        <unittitle>Folder 31-- Thirty-two unidentified plates of ancient world coins.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_3b146cb049bf2cca77fbb18431775c1a" level="item">
+    <did>
+        <unittitle>Folder 32-- Photographs of the medallic works of James Earle Fraser.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_61300bfa063200d396bafac55e2e1358" level="item">
+    <did>
+        <unittitle>Folder 33-- Plates of photos and illustrations of Canadian, European and U.S. coins, medals, and tokens, 1820. The envelope reads: “Photos. Plates from unidentified sales (US) about 1820?”. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_906f73c382020ebe8bfbc0e55e0c7952" level="item">
+    <did>
+        <unittitle>Folder 34-- Plates of U.S coins from known collections and/or known sales. Some plates have handwritten identifiers. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_efeeaa5d54ef9ff4538df972b4fab042" level="item">
+    <did>
+        <unittitle>Folder 35-- Two German auction catalogues circa 1850’s and 4 sets of plates of German coins and medals.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_241ac170b649d5b7eef088f9afe7a4ff" level="item">
+    <did>
+        <unittitle>Folder 36-- Miscellaneous folder includes: Illustration of Francois-Nicolas Pineau, some photos of medals honoring architects, a rubbing of a medal, a postcard of a jug found on the Thomas Ellison Place, New Windsor, NY, an invitation to the March meeting of the Grolier Club, a plate of Syracusian decadrachms, a postcard of medal issued in 1925 by the Florence school of military medicine, a postcard of a memorial sculpture in Italy, a photo by Lucy Perkins Ripley of a bronze medal of Douglas Campbell, ace aviator in WWI, 1916-18, plates of medals by Carl Milles, and photos by Waldo Newcomer of Persian gold coins.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_f4a81d887279937afaac1e720e2bc67d" level="item">
+    <did>
+        <unittitle>Folder 37-- Plates from the Wilhelm Knigge collection, HS Rosenberg, Hanover, Dec 9, 1929.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_c46a8c3ece3ea7457dc948ea6cdd4606" level="item">
+    <did>
+        <unittitle>Folder 38-- Plates from the Schwalbe collection. Hess #193, Mar 18, 1929.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_84c68c967a861978a2cd4fe9fe60ae97" level="item">
+    <did>
+        <unittitle>Folder 39-- Plates of German coins and medallions, titled ‘Otto Helbing Nache June 28, 1920’. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_e189dc2d0506013e07ee522db2b5fb86" level="item">
+    <did>
+        <unittitle>Folder 40-- Plates of German coins and medallions, title ‘Rosenberg H.S. Dec 15, 1925, not complete’.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_9a14e474cf2e80b7f8cec01865093555" level="item">
+    <did>
+        <unittitle>Folder 41-- Plates from the Weweler collection, Hess, June 27, 1928.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_2a8578a895c7f88a5cdc65fe3637bbc5" level="item">
+    <did>
+        <unittitle>Folder 42-- Plates from the Vogel collection, Hess, Nov 28, 1927.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_717b82feee3049ed6bda62f4eb147a09" level="item">
+    <did>
+        <unittitle>Folder 43-- Duplicate plates from the Cahn #41 auction, Sep 7, 1920, #42 auction, Dec 2, 1920, and unidentified Cahn auction plate, May 29, 1922.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_85e5e8301ffc6352f5d5794edc5385dc" level="item">
+    <did>
+        <unittitle>Folder 44-- Plates from the Mrs. Alfred Morrison collection, Glendining, July 25, 1928. Lots 1-242.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_c5f747a858276af02c42faf68d3835a1" level="item">
+    <did>
+        <unittitle>Folder 45-- Two sets of plates, one classical cut, one classical duplicate, from Grabow auction 18 May 1921.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_9acec290ca9778a6b6573df49fb6f75f" level="item">
+    <did>
+        <unittitle>Folder 46-- Plates from Alfred Strother collection from Otto Helbing auction Feb 14, 1921.</unittitle>
+    
+    </did>
+</c>
+            <c id="c_21c3ea681e99285b0fc8e5bd0a4431d8" level="item">
+    <did>
+        <unittitle>Folder 47-- Copies of plates for the Bullowa auction catalogue for April 16-17, 1948.</unittitle>
+    
+    </did>
+</c>
+            </c>
+            
+        
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        <c id="c_6edc7588773f19620314d8365a893834" level="otherlevel" otherlevel="Box">
+    <did>
+        <unittitle>Box 2 of 4</unittitle>
+    
+    </did>
+<c id="c_37a89432f2cc767c5857a675998421f2" level="item">
+    <did>
+        <unittitle>Folder 1-- Plates from Lockett collection, numbered 1 and 2.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_65329dafc12aa65f83dc7814dfab0b0e" level="item">
+    <did>
+        <unittitle>Folder 2-- Four collections of photographs labeled: ‘Photographs Phillipines’, ‘Photographs Larins’, ‘Photographs Muhammedan Mamiuks’, ‘Photographs Muhammedan Abbasids (prepared for British Museum?)’, and ‘Photos of uncertain coins of type found in Corinth excav., 1938 (c.f. AJA, 1938. p482) possibly pieces from same hoard?’. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_0f3f07c95b77a4301e8697e317e886ae" level="item">
+    <did>
+        <unittitle>Folder 3-- Contains plate materials for Albert Gallatin’s ‘Syracusan Dekadrachms’. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_ec20191636a9387b9d05e720b1949b94" level="item">
+    <did>
+        <unittitle>Folder 4-- Contains: “Photostats of plates of ancient coins in Jenks and Earle collections for cutting.”</unittitle>
+    
+    </did>
+</c>
+                <c id="c_cabd77f04b1d926c83cf90d0991273cc" level="item">
+    <did>
+        <unittitle>Folder 5-- Illustrations of portraits from a French collection of engravings in the style of antiquity by Pierre Laurent? Circa 1780.  </unittitle>
+    
+    </did>
+</c>
+                <c id="c_8f41bdef2c8c7d6d8df43ce146b3a8e2" level="item">
+    <did>
+        <unittitle>Folder 6-- Unidentified plates of U. S. coins, world coins, and medallions. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_454bf852537fab9d7c924e8c4eeb30ec" level="item">
+    <did>
+        <unittitle>Folder 7-- Miscellaneous contents: An illustration of arms of the Freemasons; an illustration of a pine tree shilling and a Lord Baltimore shilling with a comic illustration; a brochure for U.S. commemorative coins; various plates of world and U.S. coins and medallions; and rubbings and illustrations of U.S. colonial coins and medallions. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_cbffb54f9897ad393503e9db98edf903" level="item">
+    <did>
+        <unittitle>Folder 8-- Photographs and plates of US coins, medals, medallions, and plaques. Labeled as ‘photographs, ANS publications’.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_6f2aaebfb4a6a21cea8d4ec1dfe8ebc1" level="item">
+    <did>
+        <unittitle>Folder 9-- Envelope containing cutouts of photos of Ethiopian coins (Emperor Menelik).</unittitle>
+    
+    </did>
+</c>
+                <c id="c_45ca340986a27d588717884350e8b896" level="item">
+    <did>
+        <unittitle>Folder 10-- Photos of miscellaneous medals and plaques.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_2bf374c094c6b1271d31f2cfc9f53493" level="item">
+    <did>
+        <unittitle>Folder 11-- Incomplete set of plates from Dickeson’s Numismatic Manual, plate 8 missing.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_0edf88d671957feeadd5504ef430584b" level="item">
+    <did>
+        <unittitle>Folder 12-- Photos of political tokens. Note on envelope says, ‘Mr. Noe from Alfred Reed with many apologies! I found it!’.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_b2cd65d07298719b131a570d7a7d0585" level="item">
+    <did>
+        <unittitle>Folder 13-- Contains an unidentified auction catalog of world coins, various plates of obv/rev of coins, some with handwritten notations; and an unidentified portrait. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_3059645f4ccb157e759af905daf4cb00" level="item">
+    <did>
+        <unittitle>Folder 14-- Plates from the Nebraska History Magazine, 1927.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_8dddd0155f476c078dd61f84b50fbe2b" level="item">
+    <did>
+        <unittitle>Folder 15-- Eight illustrated plates. The envelope reads: “A group of plates belonging to some unidentified old numismatic work”.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_069d92f18ce59268ef311829fc517503" level="item">
+    <did>
+        <unittitle>Folder 16-- Forty-two plates illustrating German medals from the First World War. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_275e3a6122071ce4eabd3d4b7e0518e1" level="item">
+    <did>
+        <unittitle>Folder 17-- Photographs of coins, medals, and plaques related to and/or featuring Abraham Lincoln.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_7000305ebd03e8584800859331bdfff7" level="item">
+    <did>
+        <unittitle>Folder 18-- Envelope description: “Corinth coins- Vol VI. Copies of plates, 10 pages. Coins in the Museum of Corinth and the Numismatic Museum in Athens”. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_d4c9be928610d25e82760fd29e38a58c" level="item">
+    <did>
+        <unittitle>Folder 19-- Photograph of obv/rev for Norfolk, Virginia, half dollar. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_edd8ee3e9236910202fdd0e8b7a9765f" level="item">
+    <did>
+        <unittitle>Folder 20-- Contains plates and clippings of German, Greek, and French medals, a photograph of obv/rev of the Walter Burns Saunders Memorial Medal, and plate photographs, clippings and rubbings of ancient coins. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_5f3047eda7375a68586971ef502e08c1" level="item">
+    <did>
+        <unittitle>Folder 21-- Photographs of plates and clippings of a variety of ancient coins, some with handwritten notes.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_afcc7f09e8e6eecb5b7bae4f324a669f" level="item">
+    <did>
+        <unittitle>Folder 22-- Photographs of plates and clippings of Mohammedan coins.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_7440690e022ecc2185b3803f8f048bb3" level="item">
+    <did>
+        <unittitle>Folder 23-- Three sets of plates from unknown auction catalogues, text catalogue from “Issues of the United States Mint”, and a small envelope with images of coins and medals with the note “non-greek portion of Chas. Butte collection”. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_d9c16263cc86c974d761eeb2d9e72db2" level="item">
+    <did>
+        <unittitle>Folder 24-- Plates of coinage of Sedon and Ake for the Greek coin committee. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_c18f6141987732874aabbbcfaef25ca4" level="item">
+    <did>
+        <unittitle>Folder 25-- Plates of Baltimore store cards from the F. G. Duffield collection.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_63339f035ac13f85a2e1f6cdc77fea8c" level="item">
+    <did>
+        <unittitle>Folder 26-- Contains negatives of coin imagery with a note: “Received from James Risk, coin galleries unknown collection- not in our trays. Sold by them?”. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_3711e02e0db29a2506d8ca1464170298" level="item">
+    <did>
+        <unittitle>Folder 27-- A photograph of U.S. colonial paper money.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_3c57e9f4824bac1c604ff5b58b31de30" level="item">
+    <did>
+        <unittitle>Folder 28-- Photographs of a Dutch piece entitled “Die münze im Dienste der Liebe und Ehe” by V. Hahn (Photographs have notes on reverse sides), and two old illustrated pages of Dutch medals and medallions in laminate sleeves. </unittitle>
+    
+    </did>
+</c>
+            <c id="c_bde438fd9dc4259ffc4e459591b932c6" level="item">
+    <did>
+        <unittitle>Folder 29-- Scrapbook of 1800s illustrated Greek, Roman, and early European coin and medal plates. Plates are from predominantly Italian collections and auction catalogs, with French and Spanish plates interspersed. Cover has a handwritten note that says ‘#80 Carole S. Monete antico e moderne di voci stati (ancient and modern coins of state entries?)’. Also contains a numismatic article from the Gazetta Numismatica from 1881 and a table of the ancient Etruscan alphabet. </unittitle>
+    
+    </did>
+</c></c>
+            <c id="c_5eff196df24a916cd027bd9c6f409049" level="otherlevel" otherlevel="Box">
+    <did>
+        <unittitle>Box 3 of 4</unittitle>
+    
+    </did>
+<c id="c_f7650acd0e8390579506bb6c04c25850" level="item">
+    <did>
+        <unittitle>Folder 1-- Old illustrated plates from the Lockwood collection.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_695968e7478201403346a81b2581631f" level="item">
+    <did>
+        <unittitle>Folder 2-- Identified and unidentified illustrated old line engraving plates mostly from folios, and a periodical article mounted on cardstock.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_d7f620eece2404390ea57184baf4dad5" level="item">
+    <did>
+        <unittitle>Folder 3-- Proof sheets of illustrations for various American Journal of Numismatics articles. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_7d41778c48d6d659ab75c19edefee797" level="item">
+    <did>
+        <unittitle>Folder 4-- One photograph of “varieties of ships, colonies and commerce tokens (Breton 997) arranged and photographed by Howland Wood, Brookline, Mass. Rec’d 28 June acc’n number 1660”.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_5ace8db1384c4b5fc899f3afdd72200d" level="item">
+    <did>
+        <unittitle>Folder 5-- Seven plate cards of engraving photographs, unidentified. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_8b6f5ac03a09d446e0914eca56f06236" level="item">
+    <did>
+        <unittitle>Folder 6-- Illustration of an engraving of Abraham Lincoln by George Probst and a duplicate of the cover of Dompierre de Chaufepie’s “Medailles et Plaques Modernes”. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_96c2da92c182e2a844df9717eca50f4a" level="item">
+    <did>
+        <unittitle>Folder 7-- Envelope reads: “Gift of William Poillon 17 April 1915. 1- 30 plates (English coins) 19”h 14”w published by R. Bowyer, London. 2- 4 plates of Greek coins. French publication. 24”h 18 ½”wide. All 34 plates are detached (and were originally detached)”. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_b5503670def00abceca620534d13b10c" level="item">
+    <did>
+        <unittitle>Folder 8-- Portrait of unidentified man and 2 prints. Uncertain if coin photographs in holder are related. Folio containing items is labeled ‘Portraits Henry Havelock Pierce 729 Boylston Street Boston’.</unittitle>
+    
+    </did>
+</c>
+            </c>
+        <c id="c_6ea9941f96dd1f97a6b6932c3a01463a" level="otherlevel" otherlevel="Box">
+    <did>
+        <unittitle>Box 4 of 4</unittitle>
+    
+    </did>
+<c id="c_88a9438eddbc2508080a71de2a8da747" level="item">
+    <did>
+        <unittitle>Folder 1-- Contains sequentially numbered cut/pasted coin plates, plates 4, 5, and 20 missing. Also contains one plate with handwritten numbers and the name Guido Kisch on the back, possibly unrelated to other images. All plates are possibly layouts for ‘Numismatic Notes and Monographs’ series. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_dcc97901a4bd0613684f903429181a2c" level="item">
+    <did>
+        <unittitle>Folder 2-- Contains photographs of Carolingian coins from Hermenches, Switzerland, 1925.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_7bbbfef9f01c4d81828c00f6d3ac1740" level="item">
+    <did>
+        <unittitle>Folder 3-- Contains photographs of Chinese sycee from the Phares Oscar Sigler collection.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_6b94f1f55b95e514d5b9162c4784f120" level="item">
+    <did>
+        <unittitle>Folder 4-- Contains duplicate plate photographs of English and U. S. coins and medals from the Morgan collection.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_6129fbcdc70cb8dd40bfea60c14112c6" level="item">
+    <did>
+        <unittitle>Folder 5-- Contains three photographs of Scandinavian coins and medals. One photograph is described as a 1659 Swedish 8 daler (14.5kg) copper plate coin weighing 32 lbs, one of the largest coins in the world. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_646497a6a80f8f184d487d1a07baa3d5" level="item">
+    <did>
+        <unittitle>Folder 6-- Contains photographs of primitive currency examples.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_f3de639a708623313c04b946383b04d4" level="item">
+    <did>
+        <unittitle>Folder 7-- Contains ten plates of coins with ships featured on them. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_28e6df62f9cb435fb2a44d73c87ac84d" level="item">
+    <did>
+        <unittitle>Folder 8-- Contains handwritten worksheets listing people featured on coins, medals, medallions, and the like. Included note indicated they have no value or known author. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_8f9a0f3eb91dcfcbd4f294a1af7c0c20" level="item">
+    <did>
+        <unittitle>Folder 9-- Contains photographs and cutouts of Roman coins. Two plates are identified as coins from the Harptree hoard and coinage of Egypt under the Romans. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_212c8c5d284dfbfc935cd9c05de7a149" level="item">
+    <did>
+        <unittitle>Folder 10-- Contains plate photography of Late Medieval European and colonial U. S. coins. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_1ca555209de48b837f917833d66b6049" level="item">
+    <did>
+        <unittitle>Folder 11-- Major General J. C. J. Dorez certificate of induction into the Order of Leopold, King of Belgium, as an officer, 1855. </unittitle>
+    
+    </did>
+</c>
+            </c>
+        </dsc>
+    </archdesc>
+</ead>

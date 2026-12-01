@@ -1,0 +1,77 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0353</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Colonial Coin Collectors Club photographs of colonial coins, circa 2008</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-03-04">March 4, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Colonial Coin Collectors Club photographs of colonial coins</unittitle>
+            <abstract>Cards with photographs of colonial coins.
+</abstract>
+            <physloc>Rare Book Room</physloc>
+            <physdesc>
+                <extent>1 box</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>Colonial Coins Collectors Club</corpname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">2008</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Notes</head>
+            <p>Contains approximately 250 cards with obverse and reverse photographs of colonial coins issued in New York, New Jersey, and Connecticut colonial coins (1672–1789), and Massachusetts coins dated 1652. Included are Massachusetts oak tree shillings (1652), Massachusetts pine tree shillings (1652), St. Patrick Mark Newby farthings (1672), New Jersey half-penny coppers (1786-89), Connecticut half-penny coppers (1786-89), and New York excelsior half-penny coppers (1786-89). The cards were created by or for the Colonial Coin Collectors Club (C4) and most of the coins shown are from the American Numismatic Society’s collection, though a few are from the collection of Robert Martin. Most cards include ANS accession numbers, variety numbers, and weights.
+</p>
+        </scopecontent>
+        <controlaccess>
+            
+            <subject>Coins, Colonial</subject>
+            
+            
+        <subject>Copper coins</subject>
+            <subject>Shillings--Massachusetts--United States</subject>
+        <genreform>Card indexes</genreform></controlaccess>
+        <bioghist>
+            
+            
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Colonial Coin Collectors Club photographs of colonial coins, circa 2008, Archives, American Numismatic Society.
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

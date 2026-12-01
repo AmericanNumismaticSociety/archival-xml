@@ -1,0 +1,103 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0275</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>J. W. Bastow letters to Robert Wallace McLachlan, 1884-1898</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="1884/1898">1884 - 1898</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by Zachary Doe</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>J. W. Bastow letters to Robert Wallace McLachlan</unittitle>
+            <abstract>Forty-three letters from J. W. Bastow to Robert Wallace McLachlan covering various numismatic subjects as well as their individual careers from 1884 to 1898, and two letters to Roswell Corse Lyman, dated March 21 and August 22, 1884. 
+
+</abstract>
+            <physloc>Archives Pamphlet--Box 9, Folder 12</physloc>
+            <physdesc>
+                <extent>43 letters</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Bastow, J. W.</persname>
+            </origination>
+            <unitdate normal="1884/1898" type="inclusive">1884 - 1898</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <phystech>
+            <head>Physical Characteristics </head>
+            <p>A few earlier letters have been repaired with clear tape, and some have slight browning. Folded for mailing and in generally very good condition.</p>
+        </phystech>
+        <scopecontent>
+            <head>Scope and Content Notes</head>
+            <p>Forty-three letters written by J. W. Bastow and sent to Robert Wallace McLachlan between 1884 and 1898, and two letters written to Roswell Corse Lyman dated March 21 and August 22, 1898. Topics include: Bastow’s travels between Chicago and Mexico; Bastow’s dental career; articles on the numismatics of Mexico; McLachalan’s book “Canadian Numismatics: A Descriptive Catalogue of Coins, Tokens and Medals Issued in or Relating to the Dominion of Canada and Newfoundland”; planned articles on Canadian and Mexican coins; the Canadian Antiquarian and Numismatic Journal and the American Journal of Numismatics; and American coin dealers on the time, in particular Edouard Frossard, and William Elliot Woodward, including mention of Woodward’s supposed blindness in August 1887. Generally signed and written with black ink on plain sheets of various sizes. 
+</p>
+        </scopecontent>
+        <controlaccess>
+            <subject authfilenumber="sh85137149" source="">Travel</subject>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="43194377" source="viaf">McLachlan, R.W. (Robert Wallace), 1845-1926</persname>
+            <persname authfilenumber="65109286" source="viaf">Woodward, W. Elliot (William Elliot), -1892</persname>
+            <persname authfilenumber="49186713" source="viaf">Frossard, Ed. (Edouard), 1837-1899</persname>
+            <corpname source="viaf" authfilenumber="158222149">Numismatic and antiquarian society of Montreal</corpname>
+            <subject authfilenumber="sh85027815" source="">Coins, Canadian</subject>
+            <subject authfilenumber="sh85027847" source="">Coins, Mexican</subject>
+            <subject authfilenumber="sh85027804" source="">Coins, American</subject>
+            <persname>Lyman, Roswell Corse 1850-1892</persname>
+            <subject authfilenumber="sh85027779" source="">Coin dealers</subject>
+            <subject>Numismatic literature</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p> J. W. Bastow (d. 1898) was a prominent numismatist, traveling dentist, and self declared “British Canadian” who was known for his extensive collection and publications on Mexican coins. He spent over twenty years traveling from Chicago to Mexico. He died unexpectedly in 1898 and his collection was sold by Lyman Low in an October 20, 1902, sale.
+
+</p>
+        <p> Roswell Corse Lyman (1850-1892) was a lawyer, treasurer of the Numismatic and Antiquarian Society of Montreal, coin collector, editor and contributing member of the “Canadian Antiquarian Journal.” He spent his wealth to promote antiquarian and historical research, collecting coins, and architectural sketches of historic buildings of Montreal and Quebec. He was also a founding member of the Imperial Federation League in Canada, and served as their treasurer as well. 
+
+</p>
+            <p>Robert Wallace McLachlan (1845-1926) was a Canadian numismatist based in Montreal who published a number of influential works relating mostly to pre-Canadian-confederation coins, tokens, and medals. He was treasurer and curator of “The Canadian Antiquarian and Numismatic Journal.” Noted Canadian numismatist Pierre-Napoleon Breton stated in 1894 that McLachlan’s coin collection was the most extensive in Canada, totalling over 8,000 pieces. His collection was sold to the Canadian Antiquarian and Numismatic Society of Montreal in 1922 and was estimated at 20,000 pieces.
+
+</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Important Numismatic Books sale 170, Kolbe and Fanning, June 15, 2024, lot 217, formally Joseph Foster Library, and Richard Cooper Library.
+
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>There is no Custodial history information on file.</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>McLachlan letters with J.W. Bastow., 1873-1874, 1886, Archives, American Numismatic Society</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

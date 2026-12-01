@@ -1,0 +1,73 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0179</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Frits V. Holm correspondence to Bauman L. Belden, 1914</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-17">May 17, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Frits V. Holm correspondence to Bauman L. Belden</unittitle>
+            <abstract>Frits Holm's response to an inquiry from Bauman Belden about the National Venezuelan Order.</abstract>
+            <physloc>Archives Pamphlet 3</physloc>
+            <physdesc>
+                <extent>1 letter and 1 memo (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="n96113282" source="lcnaf">Holm, Frits, 1881-1930</persname>
+            </origination>
+            <unitdate normal="1914-03-18" type="inclusive">March 18, 1914</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A letter and a memo clipped together from Frits V. Holm to Bauman L. Belden dated March 18, 1914, regarding the National Venezuelan Order.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="n96113282" source="lcnaf">Holm, Frits, 1881-1930</persname>
+            <subject>Medals, Venezuelan</subject>
+            <persname>Belden, Bauman L., 1862-1931</persname>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Frits Vilhelm Holm (c. 1881-1930) was a Danish scholar best remembered for his attempt in 1907 to obtain illicitly an ancient monument from Xi'an, China, in order to sell it to a Western museum.</p>
+        <p>Bauman Lowe Belden (1862-1931) was an American numismatist. Between 1891 and 1928 he variously served the American Numismatic society as librarian, secretary, director, and council member.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Frits V. Holm correspondence to Bauman L. Belden, 1914, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

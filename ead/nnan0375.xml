@@ -1,0 +1,84 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0375</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>French nobility prints and documents, 1423-1814</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-06-03">June 3, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>French nobility prints and documents</unittitle>
+            <abstract>French nobility documents and prints. 
+</abstract>
+            <physloc>Archives Pamphlet--Box 19, Folder 9</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            <language langcode="fre">French</language>
+            </langmaterial>
+            <origination>
+                <corpname audience="internal">Undefined</corpname>
+            </origination>
+            <unitdate normal="1423/1814" type="inclusive">1423 - 1814</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            
+            
+            
+            <persname>Cambaceres, Jean-Jacques-Regis de, 1753-1824</persname>
+            <persname>Colbert, Jean-Baptiste, 1619-1683</persname>
+            <genreform>Illustrations</genreform>
+            <genreform>Correspondence</genreform>
+            <genreform>Manuscripts</genreform>
+        <persname>Louis XI--France--1423-1483</persname>
+            <persname>Louis XIV--France--1638-1715</persname>
+            <persname>Henry IV (Henry III of Navarre)--France--1553-1610</persname>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains two printed images of Louis XI of France, one with handwritten note on back, “1423-1483, King in 1461, married Charlotte of Savoy 1483”; handwritten letter from Louis XI to his nephew; printed image of Margaret Stewart, wife of Louis XI; an empty envelope from the Anderson Auction Company titled “Autograph of Louis XI of France”, 1915; an original document signed by Henry III of France; a letter from Louis XIV with the name “Colbert” annotated as recipient; printed images of Louis XIV and Colbert; a letter to the French Minister of War (possibly Henry Clarke), 1814, sender unknown (possibly the Duke of York); a letter from Jean-Jaques-Regis de Cambaceres with handwritten annotation indicating Cambaceres as the “second consul with Bonaparte and Sebran(?), 1799”; a print portrait of Cambaceres; two portrait prints of Henry IV of France; a court document signed by Henry IV (1592?); and handwritten note about Henry IV and his near death at the St Bartholomew’s Day massacre. 
+
+</p>
+        </scopecontent>
+        <bioghist>
+            
+            
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>French nobility prints and documents, 1423-1814, Archives, American Numismatic Society
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

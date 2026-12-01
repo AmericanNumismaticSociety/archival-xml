@@ -1,0 +1,75 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0197</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>E. &amp; C. Starr correspondence to Jonathan Burrell, 1824</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-24">May 24, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>E. &amp; C. Starr correspondence to Jonathan Burrell</unittitle>
+            <abstract>A circular advertising E. &amp; C. Starr’s bank notes with a letter from the same company written on the back.</abstract>
+            <physloc>Archives Pamphlet--Box 3, Folder 12</physloc>
+            <physdesc>
+                <extent>1 letter (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>E. &amp; C. Starr</corpname>
+            </origination>
+            <unitdate normal="1824" type="inclusive">1824</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A circular printed on three pages with a handwritten note on the back that was subsequently folded into a letter. The circular advertises the “distypographic” and difficult to counterfeit bank notes produced by E. &amp; C. Starr, evidently a printing or engraving firm, and originally included a specimen that is no longer present. E. &amp; C. Starr have handwritten a note on the back and mailed it to Jonathan Burrell. The circular is dated March 1, 1824 and the letter postmarked March 9.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <genreform authfilenumber="300203068" source="aat">circulars (fliers)</genreform>
+            <persname authfilenumber="28991574" source="viaf">Burrell, Jonathan</persname>
+            <corpname>E. &amp; C. Starr</corpname>
+            <subject>Bank note printing</subject>
+        </controlaccess>
+        <bioghist>
+            
+            
+        <head>Biographical Note</head>
+            <p>Jonathan Burrell was a New York banker in the early 19th century and, at the time this letter was written, was the Cashier of the Orange County Bank in Goshen, New York.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>E. &amp; C. Starr correspondence to Jonathan Burrell, 1824, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

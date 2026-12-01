@@ -1,19 +1,17 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd"
-     id="nnan0029">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd" id="nnan0029">
    <eadheader>
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0029</eadid>
       <filedesc>
          <titlestmt>
             <titleproper>John W. Adams collection of papers relating to United States Large Cents, 1907-1972, bulk 1939-1949</titleproper>
-            <author>David Hill</author>
-            <author>Ute Wartenberg Kagan</author>
+                <author>David Hill</author>
+                <author>Ute Wartenberg Kagan</author>
+            <author>Harriet Williams</author>
+            
          </titlestmt>
          <publicationstmt>
             <publisher>ANS Archives</publisher>
-            <date normal="2011">©2011</date>
+            <date normal="2011">2011</date>
             <address>
                <addressline>American Numismatic Society Archives</addressline>
                <addressline>75 Varick Street, 11th floor</addressline>
@@ -36,52 +34,36 @@
             <language langcode="eng">English</language>
          </langmaterial>
          <origination>
-            <persname authfilenumber="http://numismatics.org/authority/adams_john_w"
-                      role="xeac:entity">Adams, John W. (John Weston), 1936- , collector</persname>
+            <persname authfilenumber="http://numismatics.org/authority/adams_john_w" role="xeac:entity">Adams, John W. (John Weston), 1936- , collector</persname>
          </origination>
-         <unitdate normal="1907/1972" type="inclusive">1907-1972, bulk 1939-1949</unitdate>
+         <unitdate normal="1907/1972" type="inclusive">1907 - 1972</unitdate>
          <repository>American Numismatic Society</repository>
          <physdesc>
-            <extent>1.7 cubic feet (3 boxes)</extent>
+            <extent>0.7 cubic feet (1 box)</extent>
          </physdesc>
          <daogrp>
             <daodesc>
                <p>The cover of Henry Hines' annotated copy of The United States Copper Cents, 1816-1857</p>
             </daodesc>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6126/5933918334_a42218903c_s.jpg"
-                    xlink:label="Square"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6126/5933918334_a42218903c_t.jpg"
-                    xlink:label="Thumbnail"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6126/5933918334_a42218903c_m.jpg"
-                    xlink:label="Small"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6126/5933918334_a42218903c.jpg"
-                    xlink:label="Medium"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6126/5933918334_a42218903c_z.jpg"
-                    xlink:label="Medium 640"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6126/5933918334_a42218903c_b.jpg"
-                    xlink:label="Large"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6126/5933918334_a42218903c_s.jpg" xlink:label="Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6126/5933918334_a42218903c_t.jpg" xlink:label="Thumbnail"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6126/5933918334_a42218903c_m.jpg" xlink:label="Small"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6126/5933918334_a42218903c.jpg" xlink:label="Medium"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6126/5933918334_a42218903c_z.jpg" xlink:label="Medium 640"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6126/5933918334_a42218903c_b.jpg" xlink:label="Large"/>
          </daogrp>
       </did>
       <bioghist>
          <head>Biographical Note</head>
-         <p>John W. Adams, researcher, investment banker and collector, was born on 2 April 1936 in Boston, MA. He received an AB from Princeton (1957) and a MBA from Harvard (1959). Adams worked
-				initially in the research department at Kuhn Loeb &amp; Co. in New York (1960-61), was assistant treasurer at Corning Class Works (1961-66). For most of his working life, he worked at
+         <p>John W. Adams, researcher, investment banker and collector, was born on April 2, 1936 in Boston. He received an AB from Princeton (1957) and an MBA from Harvard (1959). Adams worked initially in the research department at Kuhn Loeb &amp; Co. in New York (1960-61), and was assistant treasurer at Corning Glass Works (1961-66). For most of his working life, he worked at Adams, Harkness &amp; Hill, an investment bank in Boston, of which he was chairman. He served as a trustee of the Massachusetts Historical Society, a fellow of the American Antiquarian Society, and president of the Numismatic Bibliomania Society and the Medal Collectors of America. He is a fellow of the American Numismatic Society and has served on its board of trustees. 				initially in the research department at Kuhn Loeb &amp; Co. in New York (1960-61), was assistant treasurer at Corning Class Works (1961-66). For most of his working life, he worked at
 				Adams, Harkness &amp; Hill, an investment bank in Boston, of which he was Chairman. He has served as a Trustee of the Massachusetts Historical Society, a Fellow of the American
 				Antiquarian Society, President of the Numismatic Bibliomania Society and the Medal Collectors of America. He is a Fellow of the American Numismatic Society and has served on its board
 				of Trustees.</p>
-         <p>His research in the field of numismatics focuses on American and European medals, numismatic literature, and large cents. In his early research, his approach is largely bibliographical.
-				His publication Monographs on Varieties of United States Large Cents, 1793-1794, published in 1976, provided a concise introduction to the various key publications in this field. His
+         <p>His research in the field of numismatics has focused on American and European medals, numismatic literature, and large cents. In his early research, his approach is largely bibliographical. His publication Monographs on Varieties of United States Large Cents, 1793-1794, published in 1976, provided a concise introduction to the various key publications in this field. His two volumes on United States auction catalogs of the nineteenth and twentieth centuries (1982, 1990) are among the most useful bibliographical aids available. 				His publication Monographs on Varieties of United States Large Cents, 1793-1794, published in 1976, provided a concise introduction to the various key publications in this field. His
 				two volumes on United States auction catalogs of the nineteenth and twentieth centuries (1982, 1990) are among the most useful bibliographical aids available; in particular Adams’
 				erudite introduction to the various collectors are of great value. Nowadays, such research is greatly aided by the Internet and search engines, but Adams wrote both books when it took
 				considerable research time in archives and libraries to produce such works. In particular these two volumes continue to be standard works of US literature.</p>
-         <p>In the last 15 years, Adams has focused primarily in medals, both European and American. His book The Indian Peace Medals of George III, or, His Majesty’s Sometime Allies, published in
-				1999, demonstrates his breath of knowledge; through careful numismatic analysis Adams was able to expand our knowledge in this series. His approach to medals is largely historical, and
+         <p>In later years, Adams focused primarily on medals, both European and American. His book The Indian Peace Medals of George III, or, His Majesty’s Sometime Allies, published in 1999, demonstrates his breath of knowledge; through careful numismatic analysis Adams was able to expand our knowledge of the series. His approach to medals is largely historical, and his subsequent work on the peculiar series of John Law and the Mississippi System has become a standard work of this famous financial crisis of the early 18th century; in this book Adams illustrates his command of historical, financial and numismatic matters. Together with Anne Bentley, Adams wrote Comitia Americana and Related Medals: Underappreciated Monuments to our Heritage (2007). In this die-study, Adams and Bentley refined existing die analysis for this important early American series of medals. It is now the definitive historical and numismatic study on this subject, like his book Medallic Portraits of Admiral Vernon (2010), written again with Anne Bentley and Fernando Chao. This book provides a study of the many varieties of the Vernon series, which often differ only in tiny differences. Here Adams worked with two experts, both of whom had access to large collections of these medals, and without this collaborative approach, this series would probably remain uncatalogued to this day. Joel Oroz, in his review of this work, compares it to classic American works such as Crosby’s Early Coins of America. 				1999, demonstrates his breath of knowledge; through careful numismatic analysis Adams was able to expand our knowledge in this series. His approach to medals is largely historical, and
 				his subsequent work on the peculiar series of John Law and the Mississippi System has become a standard work of this famous financial crisis of the early 18th century; in this book
 				Adams illustrates his command of historical, financial and numismatic matters. Together with Anne Bentley, Adams wrote Comitia Americana and Related Medals: Underappreciated Monuments
 				to our Heritage (2007). In this die-study, Adams and Bentley refined existing die analysis for this important early American series of medal. It is now the definitive historical and
@@ -89,11 +71,9 @@
 				the many varieties of the Vernon series, which often differ only in tiny differences. Here Adams worked with two experts, both of whom had access to large collections of these medals,
 				and without this collaborative approach, this series would probably remain uncatalogued to this day. Joel Oroz, in his review of this work, compares it to classic American works such
 				as Crosby’s Early Coins of America. </p>
-         <p>While there is an impressive corpus of books by Adams, he also is a frequent contributor to conference proceedings, journals and other publications. He has published articles about coin
-				sales, individual medals, numismatic personalities, hoards, to name just a few. His involvement in MCA Advisory has turned this publication into a popular, but well informed
+         <p>While there is an impressive corpus of books by Adams, he also is a frequent contributor to conference proceedings, journals and other publications. He has published articles about coin sales, individual medals, numismatic personalities, and hoards, to name just a few. His involvement in MCA Advisory has turned this publication into a popular, but well-informed publication. 				sales, individual medals, numismatic personalities, hoards, to name just a few. His involvement in MCA Advisory has turned this publication into a popular, but well informed
 				publication. </p>
-         <p>What distinguishes John Adams from other writers is his passion for history, a beautiful, academically correct writing style, a sense for proper use of historical and numismatic sources
-				and a sense for just the right kind of numismatic research.</p>
+         
       </bioghist>
       <acqinfo audience="internal">
          <head>Provenance</head>
@@ -120,8 +100,7 @@
          <subject source="lcsh" authfilenumber="sh85021837">Cent</subject>
          <subject>Copper coins--United States</subject>
          <persname>Adams, John W. (John Weston), 1936-</persname>
-         <persname authfilenumber="http://numismatics.org/authority/clapp_george"
-                   role="xeac:entity">Clapp, George H. (George Hubbard), 1858-1949</persname>
+         <persname authfilenumber="http://numismatics.org/authority/clapp_george" role="xeac:entity">Clapp, George H. (George Hubbard), 1858-1949</persname>
          <persname>Clarke, T. James (Thomas James), 1875-1952</persname>
          <persname>Hines, Henry Clay, 1856-1946</persname>
          <persname>Downing, Homer K., 1898-1951</persname>
@@ -130,8 +109,7 @@
          <persname>Pearl, Oscar J.</persname>
          <persname authfilenumber="76711748" source="viaf">Sheldon, William H. (William Herbert), 1898-1977</persname>
          <persname authfilenumber="http://numismatics.org/authority/kosoff" role="xeac:entity">Kosoff, A. (Abraham Kosoff), 1912-1983</persname>
-         <persname authfilenumber="http://numismatics.org/authority/wood_howland"
-                   role="xeac:entity">Wood, Howland, 1877-1938</persname>
+         <persname authfilenumber="http://numismatics.org/authority/wood_howland" role="xeac:entity">Wood, Howland, 1877-1938</persname>
          <genreform source="aat" authfilenumber="300026877">Correspondence</genreform>
          <genreform authfilenumber="300026068" source="aat">Auction catalogs</genreform>
          <genreform authfilenumber="300027200" source="aat">Notes</genreform>
@@ -139,12 +117,246 @@
       </controlaccess>
       <scopecontent>
          <head>Scope and Content Note</head>
-         <p>Collection gathered by Adams of correspondence, catalogs, notes, printed matter, and photographs from various American numismatists and large cent collectors. Includes materials
-				relating to the collections of the American Numismatic Society, T. James Clarke, Homer K. Downing, Henry Hines, B. Max Mehl, Howard Newcomb, and Oscar J. Pearl, and to the works of
-				George H. Clapp and William H. Sheldon. Printed matter includes Mark W. Collett's annotated and priced copy of M. Thomas and Sons sale catalog, Philadelphia, June 12-13, 1855, with a
-				listing of sales by Edward Cogan and others (1857-1859); Hines' annotated copy of Frank D. Andrews' The United States Copper Cents, 1816-1857 (1924); and a copy of Clapp's "United
-				States Cents of 1793" from the Coin Collector's Journal (1942). Photographs include prints from Lester Merkin sales (1965-1972). Correspondents also include Walter Breen, Thomas L.
-				Gaskill, Abe Kosoff, Sydney P. Noe, Howland Wood. (see G. F. Kolbe's auction sale catalog no. 44, June 1, 1990).</p>
+         <p>Collection gathered by Adams of correspondence, catalogs, notes, printed matter, and photographs from various American numismatists and large cent collectors. Includes materials relating to the collections of the American Numismatic Society, T. James Clarke, Homer K. Downing, Henry Hines, B. Max Mehl, Howard Newcomb, and Oscar J. Pearl, and to the works of George H. Clapp and William H. Sheldon. Printed matter includes Hines' annotated copy of Frank D. Andrews' The United States Copper Cents, 1816-1857 (1924) and a copy of Clapp's "United States Cents of 1793" from the Coin Collector's Journal (1942). Photographs include prints from Lester Merkin sales (1965-1972). Correspondents include Walter Breen, Thomas L. Gaskill, Abe Kosoff, Sydney P. Noe, and Howland Wood. (see G. F. Kolbe's auction sale catalog no. 44, June 1, 1990). Of note is a bound volume of printed and manuscript items from Mark Wilks Collet containing handwritten documentation, including prices and names, of early Edward Cogan sales. Included are: M. Thomas &amp; Sons, May 22, 1855 (18550522) (Ingraham collection); M. Thomas &amp; Sons, June 12-13, 1855 (18550612) (Kline collection); November 1, 1858 (18581101); May 17, 1859 (18590517) (Gallaway Morris collection); March 7-14, 1859 (Foote collection); November 1859 (Tipler collection); and December 8, 1859 (18591208). The Wilks volume also contains a copy of Joseph Mickley’s Dates of United States Coins and Their Degrees of Rarity (1858). </p>
       </scopecontent>
-   </archdesc>
+   <dsc>
+            <c id="c_ab593de365c5a0c34523e46b261e306a" level="otherlevel" otherlevel="Box">
+    <did>
+        <unittitle>Box 1 of 1</unittitle>
+    
+    </did>
+                <note>
+                    <p>Lot numbers refer to George Kolbe Sale 44, June 1 &amp; 18, 1990</p>
+                </note>
+<c id="c_60c1c53a20641a6aef984298d5dbec92" level="file">
+    <did>
+        <unittitle>1.The US Copper Penny, 1816-1857, by Frank Andrews, 1883, Lot 20</unittitle>
+    
+    </did>
+</c>
+                <c id="c_701bc2877a57dd60c438f6930135fc43" level="file">
+    <did>
+        <unittitle>2.Provenance of the 1793 cents on the Levick Plate, notes by Walter Breen, undated, Lot 36</unittitle>
+    
+    </did>
+</c>
+                <c id="c_e292f86f2da9be602683052b67592a72" level="file">
+    <did>
+        <unittitle>3: Draft of the Early Cents of America by William H Sheldon, with notes from George Clapp, 1946, Lot 40</unittitle>
+    
+    </did>
+</c>
+                <c id="c_2b1e98b8a69f8b262a765c9f3b895079" level="file">
+    <did>
+        <unittitle>4: Notes and correspondence on Large Cent variations, including 1794, by Clapp 1920s -1940s, Lot 42</unittitle>
+    
+    </did>
+</c>
+                <c id="c_6c2f485f0253ab589ebee63ba6052efa" level="file">
+    <did>
+        <unittitle>5: Homer Downing inventory of the Downing and Pearl collections  1940’s, Lot 50</unittitle>
+    
+    </did>
+</c>
+                <c id="c_e76b863b11a3d92deb10ff6e0c9a8f0e" level="file">
+    <did>
+        <unittitle>6. Notes by Downing on Large Cents photographs, the Hays-Phelps sale, Newcomb sale, etc. 1940s, Lot 51</unittitle>
+    
+    </did>
+</c>
+                <c id="c_b4b67ab3f217c55f56f68fdcbeb192d4" level="file">
+    <did>
+        <unittitle>7: Downing notes on the inventories of collections of US Large Cents, late 1940s, Lot 57</unittitle>
+    
+    </did>
+</c>
+                <c id="c_2990f305b67672f74ad59e0891618ad2" level="file">
+    <did>
+        <unittitle>8: Downing inventory of his collection of Large Cents, 1950, Lot 58</unittitle>
+    
+    </did>
+</c>
+                <c id="c_087b1716c78f825d5454e2e42a3ed384" level="file">
+    <did>
+        <unittitle>9: Henry Hines notes on Large Cents, in 35 envelopes, one per year 1817, 1820, 1824, 1826-1857, 1935-1945, Lot 73</unittitle>
+    
+    </did>
+</c>
+                <c id="c_c93a978b9d6afbe053b1fc3170e96da9" level="file">
+    <did>
+        <unittitle>10. Max Mehl notebook of his collection with loose notes, 1930’s to early 1940’s, Lot 79</unittitle>
+    
+    </did>
+</c>
+                <c id="c_408723b43e05b5c32c5bd4e3b8a4aa63" level="file">
+    <did>
+        <unittitle>11. Photographs of Large Cents from Lester Merkin Auctions, nine envelopes, 1965-1972, Lot 81</unittitle>
+    
+    </did>
+</c>
+                <c id="c_d521ea6d567a0bbaf81b8b53fd3f59dd" level="file">
+    <did>
+        <unittitle>12. One letter to Henry Hines from Barney Bluestone  and two letters from George Clapp, 1932,1935 and 1941, Lots 99, 104 and106</unittitle>
+    
+    </did>
+</c>
+                <c id="c_0e539395f129a1a1dca0685f5b19b474" level="file">
+    <did>
+        <unittitle>13. Two letters to Downing from Walter Breen, 1950 and undated, Lots 100 and 102</unittitle>
+    
+    </did>
+</c>
+                <c id="c_4b5f4dece899d38083c0915e78e6d9fb" level="file">
+    <did>
+        <unittitle>14. Two letters from Clapp to James Macallister, 1944, Lots 112 and 113 and four letters to Hines, 1939, 1940, 1944, Lots 107, 108 and 109</unittitle>
+    
+    </did>
+</c>
+                <c id="c_863e0d6ee9eb7416cdfc9107fe18ff44" level="file">
+    <did>
+        <unittitle>15. Fifteen letters from Clapp to Downing, 1944-1948, Lots 114, 115, 118-123, 125-132</unittitle>
+    
+    </did>
+</c>
+                <c id="c_1e65309797e4eafb4442106b0b7d39df" level="file">
+    <did>
+        <unittitle>16. Letter from Clapp to Macallister, 1945, Lot 116</unittitle>
+    
+    </did>
+</c>
+                <c id="c_a142b990b8ab72f2cc273dda9373ca03" level="file">
+    <did>
+        <unittitle>17. Letter from Clapp to Sheldon, 1946, Lot 124</unittitle>
+    
+    </did>
+</c>
+                <c id="c_91e1ba4f9f3dc19d70ff30a7105aae50" level="file">
+    <did>
+        <unittitle>18. Copies of correspondence between Clapp and TJ Clarke, Macallister, Mehl, and H.A.Sternberg, 1930-1946, Lot 133</unittitle>
+    
+    </did>
+</c>
+                <c id="c_3447ce029f2103973c025829e525ae36" level="file">
+    <did>
+        <unittitle>19. Copies of correspondence of Clapp on his work on the 1798, 1799 cents, 1925-1947, Lot 134</unittitle>
+    
+    </did>
+</c>
+                <c id="c_5ec752012f77da153cfaa99381f26dc1" level="file">
+    <did>
+        <unittitle>20. Copies of correspondence of Clapp with Newcomb on Newcomb’s work on 1801, 1802, 1803 cents, 1925-1932, Lot 135</unittitle>
+    
+    </did>
+</c>
+                <c id="c_328d5753d8b5106d6336808b15cc8845" level="file">
+    <did>
+        <unittitle>21. Copies of correspondence and notes of Clapp on the 1793, 1795-1803 cents, 1917-1940, Lot 136</unittitle>
+    
+    </did>
+</c>
+                <c id="c_ca507163e01fc7cc50d4881ed6acb550" level="file">
+    <did>
+        <unittitle>22. Correspondence between Clapp and R. Bruce McPherson, 1943-1944, Lot 137</unittitle>
+    
+    </did>
+</c>
+                <c id="c_a4a7e6af0592c573fd6753b842c93673" level="file">
+    <did>
+        <unittitle>23. Correspondence regarding TJ Clarke’s cent collection and its sale,1954-1955, Lot 138</unittitle>
+    
+    </did>
+</c>
+                <c id="c_2788e9f7f53d3600d6c6def9acfcd382" level="file">
+    <did>
+        <unittitle>24. Correspondence from Downing re Hines, 1945, 1947, Lots 140-142</unittitle>
+    
+    </did>
+</c>
+                <c id="c_fb026d69a46477f414b605799cf2a859" level="file">
+    <did>
+        <unittitle>25. Correspondence from Thomas Gaskill to Hines (12 letters) , 1939-1941, Lots 143-146, 148-154</unittitle>
+    
+    </did>
+</c>
+                <c id="c_98bfe8a4353abc45736aaf971a4ebe03" level="file">
+    <did>
+        <unittitle>26. Correspondence from Horace Grant to Hines, (7 letters), 1939-1941, Lots 155-158, 160-162</unittitle>
+    
+    </did>
+</c>
+                <c id="c_20a37da9e00b66a06de8a34089c0391c" level="file">
+    <did>
+        <unittitle>27. Correspondence from Hines to Clapp, 1940, Lot 163</unittitle>
+    
+    </did>
+</c>
+                <c id="c_26efe8e1cc4464fde0fe429a5b6dd79f" level="file">
+    <did>
+        <unittitle>28. Letter from Hobbies Magazine to Hines, 1941, Lot 164</unittitle>
+    
+    </did>
+</c>
+                <c id="c_5ad276d2df6306f182b5863fcb21b9c7" level="file">
+    <did>
+        <unittitle>29. Three letters from Mehl, 1941, 1943, Lots 168-170</unittitle>
+    
+    </did>
+</c>
+                <c id="c_50ad823e9e793e000044516a7252813c" level="file">
+    <did>
+        <unittitle>30. Five letters from Newcomb, 1932, 1942, 1943, Lot 171</unittitle>
+    
+    </did>
+</c>
+                <c id="c_f5066a8d68874728d7b2e585022823bb" level="file">
+    <did>
+        <unittitle>31. Letters and notes regarding the publication of Clapp’s book, 1945, 1948, Lots 181, 182</unittitle>
+    
+    </did>
+</c>
+                <c id="c_a0f1fea2f49ede173a4f0431d5367d4c" level="file">
+    <did>
+        <unittitle>32. Two letters from Sheldon, 1950, 1957, Lots 186, 187</unittitle>
+    
+    </did>
+</c>
+                <c id="c_2e40ec5f0d6bbf33d9056338e5f0f52c" level="file">
+    <did>
+        <unittitle>33. Letter from J.N. Shapiro to Hines, 1941, Lot 190</unittitle>
+    
+    </did>
+</c>
+                <c id="c_86f92683d6d752228b364577fba3dc89" level="file">
+    <did>
+        <unittitle>34. Three letters from Charles Streigerwalt to George Burfreind, 1907, Lots 195-197</unittitle>
+    
+    </did>
+</c>
+                <c id="c_d91f82df3f3d5f3cef7a5847d4d056d3" level="file">
+    <did>
+        <unittitle>35. Letter from Walter Webb to Hines, 1941, Lot 198</unittitle>
+    
+    </did>
+</c>
+                <c id="c_426e6ac1018f7f03708c579f5fbcb2f7" level="file">
+    <did>
+        <unittitle>36. Letter from Ray Williamson to Downing, 1947, Lot 199</unittitle>
+    
+    </did>
+</c>
+                <c id="c_9f48ab197b2e75f7de8bd28a19d1bc03" level="file">
+    <did>
+        <unittitle>37. Letter from Howland Wood to Hines, 1930, Lot 201</unittitle>
+    
+    </did>
+</c>
+                <c id="c_8f5df8c68f2838f7fb386a255a2dcf36" level="file">
+    <did>
+        <unittitle>38. Bound volume with spine title Klines’s Catalogue, 1855-1859, belonging to Mark Wilks Collet, Lot 206</unittitle>
+    
+    </did>
+</c>
+            </c>
+        </dsc>
+    </archdesc>
 </ead>

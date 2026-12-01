@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xmlns:xlink="http://www.w3.org/1999/xlink"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
    <eadheader langencoding="iso639-2b">
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0159</eadid>
       <filedesc>
@@ -30,7 +26,7 @@
          <head>Descriptive Summary</head>
          <unittitle>Notebook with descriptions of coins from the United States and other countries</unittitle>
          <abstract>Notebook of coin descriptions from an unknown creator.</abstract>
-         <physloc audience="internal">ANS Rare Book Room - Archives Pamphlet 2</physloc>
+         <physloc audience="internal">Archives Pamphlet--Box 2, Folder 7</physloc>
          <physdesc>
             <extent>1 notebook</extent>
          </physdesc>

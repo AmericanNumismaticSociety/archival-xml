@@ -1,0 +1,64 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0388</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Gilbert Herez typed manuscript, 1947</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-07-01">July 1, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Gilbert Herez typed manuscript</unittitle>
+            <abstract>Gilbert Herez manuscript
+</abstract>
+            <physloc>Archives pamphlet--Box 20, Folder 9</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination><persname>Herez, Gilbert</persname></origination>
+            <unitdate normal="1947" type="inclusive">1947</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did><controlaccess><genreform>Notes</genreform><genreform>Speeches</genreform><corpname>Santo Tomas Internment Camp--Manila, Philippines</corpname><subject>Prisoners of war</subject><subject>Commemorative plaques</subject></controlaccess><scopecontent><head>Scope and Content Note</head><p>Contains a typed manuscript draft of remarks by Gilbert Herez on behalf of the American and Allied internees at the Santo Tomas internment camp, Manila, at the unveiling of a bronze memorial plaque. Handwritten description and date, Sept. 2, 1947. 
+
+</p></scopecontent>
+        <bioghist>
+            
+            
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Gilbert Herez typed manuscript, 1947, Archives, American Numismatic Society
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

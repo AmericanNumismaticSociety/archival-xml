@@ -1,0 +1,76 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0395</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Handwritten lists of buyers and prices</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-07-31">July 31, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Handwritten lists of buyers and prices in US auctions</unittitle>
+            <abstract>Folders of notes of 51 US auctions dating from 1848 to 1880, some with complete prices and names, some with only some prices and some names. The auctions are mostly conducted by Bangs, but Thomas Birch and Leonard &amp; Co appear frequently. Also, notes of auctions giving no prices or names dating from 1828 to 1873. One folder contains two lists of auctions. One notes which auctions are lacking in prices and or names. The second is of auctions held in Pittsburgh from 1878 to 1881.</abstract>
+            <physloc>ANS Vault</physloc>
+            <physdesc>
+                <extent>1 cubic feet</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname audience="internal">Unknown creator</persname>
+            </origination>
+            <unitdate normal="1828/1880" type="inclusive">1828 - 1880</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>unknown</p>
+        </bioghist>
+        <acqinfo>
+            <head>Provenance</head>
+            <p>From the files</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist>
+            <head>Custodial History</head>
+            <p>at ans</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>ANS</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    <dsc>
+            <c id="c_91e59a689aa182b0e34245aae4d9da15" level="collection">
+    <did>
+        <unittitle>Handwritten lists</unittitle>
+    <unitdate normal="1828/1880" type="inclusive">1828 - 1880</unitdate>
+    </did>
+</c>
+        </dsc>
+    </archdesc>
+</ead>

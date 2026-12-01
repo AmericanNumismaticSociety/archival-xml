@@ -1,0 +1,77 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0175</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Samuel Pozzi correspondence, 1900-1917</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2022-11-03">November 3, 2022</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Samuel Pozzi correspondence</unittitle>
+            <abstract>Photocopies of letters written to Samuel Pozzi. </abstract>
+            <physloc audience="external">Archives Pamphlet--Box 1, Folder 17</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="fre">French</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="nr94008322" source="lcnaf">Pozzi, Samuel, 1846-1918</persname>
+            </origination>
+            <unitdate normal="1900/1917" type="inclusive">1900 - 1917</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <originalsloc>
+            <p>Held by Nicolas Bourdet, France.</p>
+            <head>Location of Originals</head>
+        </originalsloc>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="n79099118" source="lcnaf">Babelon, Ernest, 1854-1924</persname>
+            <persname authfilenumber="n85221291" source="lcnaf">Imhoof-Blumer, Friedrich, 1838-1920</persname>
+            <persname>Couturier, E.</persname>
+        <subject>Coins--Collectors and collecting</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Photocopies of letters written to Samuel Pozzi. Correspondents include Ernst Babelon, Friedrich Imhoof-Blumer, and E. Couturier. The letters are in French.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Samuel Pozzi (1846-1918) was a physician and surgeon specializing in gynecology. He assembled a notable collection of ancient Greek coins, which was partially auctioned off in an Ars Classica sale on April 4, 1921. Pozzi was shot and killed by one of his patients, Maurice Machu, in 1918.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>The photocopies were made for researcher Mary Lannin in 2022 by Nicolas Bourdet, Samuel Pozzi’s great-grandson, who has the originals. Bourdet’s grandmother was Catherine Pozzi, Samuel’s only daughter.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

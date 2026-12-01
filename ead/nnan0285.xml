@@ -1,0 +1,84 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0285</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Charles E. Clapp letters, 1929-1933</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="1929/1933">1929 - 1933</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user Zachary Doe.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Charles E. Clapp letters</unittitle>
+            <abstract>Three letters relating to Charles E. Clapp.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 11, Folder 2</physloc>
+            <physdesc>
+                <extent>3 letters and 1 coin rubbing</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                
+            <persname>Clapp, Charles E. </persname>
+            </origination>
+            <unitdate normal="1929/1933" type="inclusive">1929 - 1933</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <persname authfilenumber="n96120752" source="lcnaf">Clapp, C. E.</persname>
+            
+            
+        <genreform>Correspondence</genreform>
+        <subject>Coins, American -- Collectors and collecting</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains two letters from Charles E. Clapp to his brother George along with one sent as an attachment. One letter (March 9, 1929) relates to a curious coin with a stork and cornucopia on the obverse, identified as a Bungtown Farthing in a 1911 Henry Chapman sale. A rubbing of the coin is included. The other (December 30, 1933) concerns a failed attempt to sell his collection of American colonial coins to automobile industrialist Henry Ford, in which he expresses frustration at being unable to sell it as a whole and concludes that it will likely have to be dispersed. Included is the rejection letter (December 28, 1933) from Ford’s secretary, Frank Campsall, writing from the Edison Institute in Dearborn, Michigan. Charles, in his letter, writing in the midst of the Great Depression, says he’s comfortable borrowing against the collection and selling it a few months later, since “it does seem as though things are on the mend, whether because of or in spite of the Democrats.”</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Charles E. Clapp was a Pennsylvania stockbroker and a collector of American colonial coins. He purchased the bulk of James W. Ellsworth’s copper cent collection in 1923 and then sold it to his brother George Hubbard Clapp in 1924.
+</p>
+        <p>George Hubbard Clapp (1858-1949) was a Pennsylvanian coin collector and founder of the Aluminum Company of America as well as the Western Pennsylvania Numismatic Society. He is known for purchasing, from his brother Charles, the Ellsworth collection of copper cents. He wrote a number of studies on cents, most notably “The United States Cents of the Years 1798-1799,” published in 1931. In 1937 he announced he would eventually donate his collection of cents to the American Numismatic Society, and did so in 1946-1947. By that time he had acquired 324 of the 327 die varieties of the 1793-1814 cents then known to exist. 
+</p>
+            <p>Frank Campsall, personal secretary to Henry Ford, began his career with Ford Motor Company in 1912 in the purchasing department of the Highland Park plant. Over the next 34 years he became Ford's trusted friend and confidant. His job was to oversee the details of a multitude of Ford personal interests, and he often traveled with the Fords when they vacationed at their homes in Fort Myers, Florida, and Ways, Georgia. Campsall was born on January 2, 1884, in Essex, Ontario, Canada and moved with his family to Detroit at an early age. He died at a Savannah, Georgia, hospital on March 16, 1946.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>No Provenance information on file.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No custodial information on file.</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Charles E. Clapp letters, 1929-1933, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

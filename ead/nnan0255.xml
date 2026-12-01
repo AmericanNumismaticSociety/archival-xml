@@ -1,0 +1,78 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0255</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Edward Gans catalog of the Hans Nussbaum consignment, 1942</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-07-25">July 25, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Edward Gans catalog of the Hans Nussbaum consignment</unittitle>
+            <abstract>Notes detailing the sale of Hans Nussbaum’s collection of coins and numismatic books.</abstract>
+            <physloc>General Works - Rare - G267 - E399</physloc>
+            <physdesc>
+                <extent>88 leaves (1 book)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="ger">German</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="9741377" source="viaf">Gans, Edward</persname>
+            </origination>
+            <unitdate normal="1942" type="inclusive">1942</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>This book collects typewritten pages and photocopied pages that document the liquidation of the Hans Nussbaum consignment starting in April 1942. These pages, originally loose, have been bound by Gans with the title “Coll. Dr. Hans Nussbaum in Liq.” on the spine. Catalog numbers, descriptions, and prices are given for the coins and numismatic books that comprise the consignment.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300028577" source="aat">typescripts</genreform>
+            <persname authfilenumber="9741377" source="viaf">Gans, Edward</persname>
+            <persname authfilenumber="312538970" source="viaf">Nussbaum, Hans</persname>
+            <subject authfilenumber="sh85027802" source="">Coins--Private collections</subject>
+            <genreform authfilenumber="300136847" source="aat">photocopies</genreform>
+            <subject>Numismatic literature</subject>
+            <subject>Coins, Ancient Greek</subject>
+            <subject>Coins, Ancient Roman</subject>
+            <subject>Medals, European</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Edward Gans (1887-1991) was a German-born banker who moved to New York in 1938 and later Berkeley in 1953. After he immigrated to the United States he became a dealer in ancient coins and fine arts. He donated his coin collection, library, and archives to the Department of Near Eastern Studies of the University of California at Berkeley.</p>
+        <p>Hans Nussbaum (1902-1939) was a coin dealer in Berlin. In 1933 he fled the Nazi pogrom to Zurich, Switzerland. He died in a plane crash in 1939 and his coin inventory was subsequently sold off by his father David, with whom he had been in business at the firm L &amp; L Hamburger.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Edward Gans catalog of the Hans Nussbaum consignment, 1942, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

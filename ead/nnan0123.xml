@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     id="nnan0123"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" id="nnan0123" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
    <eadheader langencoding="iso639-2b">
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0123</eadid>
       <filedesc>
@@ -40,34 +36,19 @@
          <unitdate normal="1866/2999">1866-ongoing</unitdate>
          <repository>American Numismatic Society</repository>
          <daogrp>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_s.jpg"
-                    xlink:label="Square"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_q.jpg"
-                    xlink:label="Large Square"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_t.jpg"
-                    xlink:label="Thumbnail"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_m.jpg"
-                    xlink:label="Small"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_n.jpg"
-                    xlink:label="Small 320"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef.jpg"
-                    xlink:label="Medium"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_f38972f561_o.jpg"
-                    xlink:label="Original"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_s.jpg" xlink:label="Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_q.jpg" xlink:label="Large Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_t.jpg" xlink:label="Thumbnail"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_m.jpg" xlink:label="Small"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_n.jpg" xlink:label="Small 320"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef.jpg" xlink:label="Medium"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_f38972f561_o.jpg" xlink:label="Original"/>
          </daogrp>
          <note>
             <p>PORTIONS OF THE FINDING AID ARE SUPPRESSED FROM PUBLIC VIEW. ANS staff can log into Staff View for the full record group description.</p>
          </note>
          <origination>
-            <corpname authfilenumber="http://numismatics.org/authority/american_numismatic_society"
-                      role="xeac:entity">American Numismatic Society</corpname>
+            <corpname authfilenumber="http://numismatics.org/authority/american_numismatic_society" role="xeac:entity">American Numismatic Society</corpname>
          </origination>
       </did>
       <note>
@@ -251,7 +232,7 @@
                </did>
                <scopecontent>
                   <p>Includes negatives and copy prints, possibly for Adelson book, and some original photographs. Many portrait photographs are copies of ANS cartes de visite and copies from publications and other sources, including those of drawings and etchings. Box contains no nineteenth-century originals but a few from the early twentieth century.</p>
-                  <p>Portraits: Adams, Edward D.; Ahlborn, Lea; King of Spain Alphonse XIII; Anthon, Charles; Applegate, J. Henry; Appleton, William S., 1867-1903; Babelon, Ernst, 1910 (painting); Bailey, James Muhlenberg; Balog, Paul; Belden, Bauman; Bishoff, William L.; Bramhall, William L.; Brenner, Victor D., 1894-1924; Burnham, Roger, 1923; Chapman, H., 1935; Clapp, George, 1939; Cogan, Edward; Colburn, Jeremiah; Comparette, T. Louis; De Peyster, J. Watts; Dewing, Arthur S.; Dilliston (William H.?); Dodd, Charles; Douglas, Damon C., 1944, 1946; Drowne; Henry Russell; Dubois, W.M.E.; Duffield, Frank G.; Edlow, Kenneth; Eidlitz; English, Thomas Dunn; French, Daniel Chester; Greenwood, Isaac J.; Groh, Edward; Hanna, John; Havemeyer, Henry Osborne; Hewitt, Robert, Jr.; Hickox, John H.; Higgins, Frank H.; Huntington, Archer M. (includes Barcelona monument); Kunz, George F.; Lagerberg, Julius de, 1907; Lagerberg, Magnus Edward; Langdon, Woodburg; Levick, Joseph N.T.; Low, Lyman H.; Manship, Paul; King Manuel of Portugal; Mateu y Llopis, Felipe; Metcalf, William E.; Mickley, Joseph J.; Miles, George C., 1973; Newman, Eric; Norton, Frank; Norweb, R. Henry, Jr.; Oliver, James; Parish, Daniel, Jr.; Parmelee, Louis G.; Perine, George H.; Poillon, William; Pyne, Moses Taylor; Robertson, Robert; Roty, Louis-Oscar, 1889; St. Gaudens, Augustus; Sage, Augustus; Saltus, Sanford J.; Schiff, Jacob Henry; Simpson, A. Carson; Stewart, W.R.; Storer, Horatio R. (plaque); Thompson, Margaret; Turnure, Lawrence; Umberto; Vanderbilt, William Kissam; Vanderbilt, Conelius; King of Italy Victor Emanuel III; Weeks, William R.; West, Louis C.; Wood, Howland; Wormser, Moritz; Wright, Charles Henry; Wyman, Arthur C.; Zabriskie, Andrew; Zerbe, Farran.</p>
+                  <p>Chapman, H., 1935; Clapp, George, 1939; Cogan, Edward; Colburn, Jeremiah; Comparette, T. Louis; De Peyster, J. Watts; Dewing, Arthur S.; Dilliston (William H.?); Dodd, Charles; Douglas, Damon C., 1944, 1946; Drowne; Henry Russell; Dubois, W.M.E.; Duffield, Frank G.; Edlow, Kenneth; Eidlitz; English, Thomas Dunn; French, Daniel Chester; Gillingham, Harrold E.; Greenwood, Isaac J.; Groh, Edward; Hanna, John; Havemeyer, Henry Osborne; Hewitt, Robert, Jr.; Hickox, John H.; Higgins, Frank H.; Huntington, Archer M. (includes Barcelona monument); Kunz, George F.; Lagerberg, Julius de, 1907; Lagerberg, Magnus Edward; Langdon, Woodburg; Levick, Joseph N.T.; Low, Lyman H.; Manship, Paul; King Manuel of Portugal; Mateu y Llopis, Felipe; Metcalf, William E.; Mickley, Joseph J.; Miles, George C., 1973; Newman, Eric; Norton, Frank; Norweb, R. Henry, Jr.; Oliver, James; Parish, Daniel, Jr.; Parmelee, Louis G.; Perine, George H.; Poillon, William; Pyne, Moses Taylor;-  Robertson, Robert; Roty, Louis-Oscar, 1889; St. Gaudens, Augustus; Sage, Augustus; Saltus, Sanford J.; Schiff, Jacob Henry; Simpson, A. Carson; Stewart, W.R.; Storer, Horatio R. (plaque); Thompson, Margaret; Turnure, Lawrence; Umberto; Vanderbilt, William Kissam; Vanderbilt, Conelius; King of Italy Victor Emanuel III; Weeks, William R.; West, Louis C.; Wood, Howland; Witschonke, Richard; Wormser, Moritz; Wright, Charles Henry; Wyman, Arthur C.; Zabriskie, Andrew; Zerbe, Farran.</p>
                </scopecontent>
                <c id="c_715f2ef3552ffa38187aa0f1df12b9cd" level="file">
                   <did>
@@ -460,10 +441,15 @@
                </c>
                <c id="c_5200ac1c7114aae1e5fed0ecd7b82263" level="file">
                   <did>
-                     <unittitle>Charcoal portrait of an unidentified man, early 1900s?</unittitle>
+                     <unittitle>Charcoal drawing of Daniel Parish medal portrait, 1890?</unittitle>
                   </did>
                </c>
-               <c id="c_d55f29e43f300311c36987db46a77657" level="file">
+               <c id="c_7e70d1c9db1e627796bcde205d133cb0" level="file">
+    <did>
+        <unittitle>Edward Newell as a teenager, ca. 1900</unittitle>
+    
+    </did>
+</c><c id="c_d55f29e43f300311c36987db46a77657" level="file">
                   <did>
                      <unittitle>United States Mint – New Orleans, early 1900s?</unittitle>
                   </did>
@@ -623,6 +609,12 @@
                      <unittitle>Insignia and Chevrons of the United States Marine Corps, mid-1900s?</unittitle>
                   </did>
                </c>
+                    <c id="c_036beda5fdedef7d5823c2a7e0e3a273" level="file">
+    <did>
+        <unittitle>Unidentified medal recipient at reception, 1940s</unittitle>
+    
+    </did>
+</c>
                <c id="c_8b0abf0cb53aaa9eb997541392fe26c8" level="file">
                   <did>
                      <unittitle>ANS exhibition room before and after remodeling, 1945, 1950s</unittitle>
@@ -693,11 +685,23 @@
                      <unittitle>ANS library – Frank Campbell, 1970s</unittitle>
                   </did>
                </c>
-               <c id="c_874f3c674cdddc1e74f8284a8a717ec0" level="file">
+               <c id="c_4001c1eb195b7007b714f329b6a065c9" level="file">
+    <did>
+        <unittitle>Unidentified man examining a coin, 1970s</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_874f3c674cdddc1e74f8284a8a717ec0" level="file">
                   <did>
                      <unittitle>ANS – Margaret Thompson, Leslie Elam, etc., 1971</unittitle>
                   </did>
                </c>
+                    <c id="c_c0119a26259e7f141adbbd1509672949" level="file">
+    <did>
+        <unittitle>Bedoukin exhibit: Bedoukin, Waggoner, Grunthal. Fagerlie, Torkum, Miles, Elam, Thompson, 1971</unittitle>
+    
+    </did>
+</c>
                <c id="c_f5c0542722fbc5c10fcb3c27c6f80a34" level="file">
                   <did>
                      <unittitle>ANS – Annual meeting, Thodore V. Buttrey, Jr., Harald Ingholt, Jan. 13, 1973</unittitle>
@@ -778,7 +782,19 @@
                      <unittitle>ANS event – Harry Bass, etc., April 7, 1979</unittitle>
                   </did>
                </c>
-               <c id="c_aabee83c19fe65b4f8117e739c679b30" level="file">
+               <c id="c_56665c4e3fe87a0786feae4b9b054237" level="file">
+    <did>
+        <unittitle>Mostly unidentified, includes Alan Stahl, Margaret Thompson, unidentified family, 1970s-1980s</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_2988f6c36c4aabd334b277577ebfd678" level="file">
+    <did>
+        <unittitle>ANS exhibit cases and administrative offices, 1980s?</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_aabee83c19fe65b4f8117e739c679b30" level="file">
                   <did>
                      <unittitle>ANS exhibit hall, 1980s?</unittitle>
                   </did>
@@ -978,17 +994,38 @@
                      <unittitle>Coinage of the Americas Conference (COAC) – coin photograph, 1989</unittitle>
                   </did>
                </c>
-            </c>
+            
+                
+                    
+                    
+                    
+                    
+                    
+                    
+                
+                </c>
             <c id="c_84c890a6e9b910ffee74432f52aed368" level="otherlevel" otherlevel="Box">
                <did>
                   <unittitle>Box 7 of 23: 1989-2002</unittitle>
                </did>
                <c id="c_bf168e55e7b46599b10059d5f382761e" level="file">
                   <did>
-                     <unittitle>John Kroll, Oct. 13, 1989</unittitle>
+                     <unittitle>John (Jack) Kroll, Oct. 13, 1989</unittitle>
                   </did>
                </c>
-               <c id="c_eaa6ff1654142aa180a4c15381c3aeab" level="file">
+               <c id="c_e6e9ca75449e038d39556b12928aafad" level="file">
+    <did>
+        <unittitle>Saltus Award recipients, 1980s, 1990s</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_48ba923fd2a892ea3f65ac17d1c800fb" level="file">
+    <did>
+        <unittitle>ANS offices, computer terminals, Michael Bates, Alan Stahl, John (Jack) Kroll, Marie Martin, seminar students, unidentified, 1980s-1990s?</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_eaa6ff1654142aa180a4c15381c3aeab" level="file">
                   <did>
                      <unittitle>ANS miscellaneous – Alan Stahl, Richard Hoge, Richard Doty, etc., 1990s?</unittitle>
                   </did>
@@ -1043,7 +1080,25 @@
                      <unittitle>ANS staff photographs for holiday cards, 1990s</unittitle>
                   </did>
                </c>
-               <c id="c_c5966a03f999b1de1b980267a4c0d898" level="file">
+               <c id="c_5a90fc91c069aa8bf4972496bb0b036a" level="file">
+    <did>
+        <unittitle>Elena Stolyarik and Kenneth Mackensie, 1990s</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_02619c48037d5ade8b3903ae8a3d7f3b" level="file">
+    <did>
+        <unittitle>Coin Show – ANS table, Kenneth Bressett, Eric Newman, Del Bland, 1990s</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_acc98b989cc89b187a7d5fdebc18df0c" level="file">
+    <did>
+        <unittitle>David Yen, Parvaneh Pourshariati, and unidentified seminar student, 1990s</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_c5966a03f999b1de1b980267a4c0d898" level="file">
                   <did>
                      <unittitle>British Art Medal Society (BAMS)</unittitle>
                   </did>
@@ -1068,6 +1123,12 @@
                      <unittitle>Roger A. Hornsby, Apr. 1991</unittitle>
                   </did>
                </c>
+                    <c id="c_ea2c3501d0f93049c39b9e8fd3e21393" level="file">
+    <did>
+        <unittitle>INC Brussels – Group photograph, including Bates, Metcalf, Stahl, Arnold-Biucchi, Kleeberg, 1991</unittitle>
+    
+    </did>
+</c>
                <c id="c_cd9c060f332fa94cb1c6fc1d2604d0cc" level="file">
                   <did>
                      <unittitle>Symposium on Mexican Coinage and Finance – Richard Doty, John Kleeberg, etc., Jan. 24 &amp; 25, 1992</unittitle>
@@ -1148,7 +1209,13 @@
                      <unittitle>Delivery of 1933 Double Eagle to the Federal Reserve (?), 2002</unittitle>
                   </did>
                </c>
-            </c>
+            
+                    
+                    
+                
+                    
+                
+                </c>
             <c id="c_43d1a6495fcb9a53e996b0e60b0b8dea" level="otherlevel" otherlevel="Box">
                <did>
                   <unittitle>Box 8 of 23: Late 1990s</unittitle>
@@ -1174,7 +1241,11 @@
                <scopecontent>
                   <head>Contents:</head>
                   <p>ANS Newsletter and other negatives and contact prints, 1986-1989.</p>
-               </scopecontent>
+               <p>1986: 86-268, Portrait of Michael Bates; 86-521, ANS Newsletter, COAC 86 ANS; 86-314, AAM night on Audubon Terrace; 86-299, Michael DiBiase retirement party, various pictures of staff, Erin Donnelly, Frank Deak; 86-338, ANS 1858-1958, pg. 305, Archer Huntington; 86-340, Portrait of Stephen Brunet; 86-342, Portrait of James Ermatinger; 86-341 Portrait of Giovanni Casu; 86-339, Portrait of Aileen Ajootian; 86-495, Picture of Michael Bates; 86-493, Ms. Ortega Visit (Newsletter and Coin World Publication); 86-407, Portrait of David Ball; 86-382, Portrait of Lauris Olson; 86-012, Annual Meeting, 1986; 86-120, Linda Wiegl; 86-580, Portrait of Bill Metcalf; 86-530, Portrait of Key; 86-522, ANS Newsletter, COAC 86 ANS; 86-523, ANS Newsletter, COAC 86 ANS; 86-344, Portrait of George Mellinger; 86-343, Portrait of Robert Gruval; 86-345, Portrait of Gary Roger; 86-346, Portrait of James Todesca; 86-347, Portrait of George Cuhaj; 86-496, Fall Meeting 86; 86-520, Portrait of Luciana Csalai, ANS Newsletter; 86-362, Portrait of Sande Alinson; 86-363, Portrait of Charles Badal; 86-364, Schwarz Photo with Martin Elam and Michael Bates in Exhibit Hall; 86-359, Portrait of Nuha Khoury; 86-205, Party for Doty</p>
+                        <p>1987: 87-101, Council Room; 87-028, Reception in Windows on the World (Reception #1,2, &amp; 3); 87-029, Reception in Windows on the World (Reception number 4,5, &amp;6); 87-166, May Newsletter; 87-504, Negative of Edward Gans; 87-473, Harry Fowler with Friends; 87-030, Reception in the Windows on the World (Reception #7 &amp; 8); 90-379, New West Hall; 87-512, CSA Seal; 87-496, Summer Seminar 87; 87-487, Summer Seminar (#2); 87-474, Elam with Guest; 87-387, Student Seminar 87; 87-001, Portrait of Curator William Bischoff; 87-150, Portrait of William Bischoff; 87-160, Barbara Baxter; 87-348, Peus Coin Club; 87-109, Chinese Money 87; 87-002, Photos of Elam and Harlan Berk; 87-010, Professor John O’Brien; 87-026, Press Conference 1987; 87-027, Annual Meeting (#4); 87-031, Annual Meeting; 87-053, Rose Houston, Students; 1987 Spring; 87-090, Professor F. Joan O’Brien; 87-762, Lera Coin Club; 87-763, Lera Coin Club; 87-761, New Exhibition Reception; 87-655, Lee Iacocca Medal Presentation; 87-756, Alan Stahl Passport Photos; 87-757, Boehinger Portrait, 87-636, AE of Hadrian Alexandria; 87-635, Elam, Campbell, and Lasser; 87-135, Dr. Metcalf with Students; 87-611, Sandy Ellison, Fall Meeting; 87-134, Spring Meeting; 87-610, Goetz Exhibition; 87-609, COAC Exposition; 87-383, Stuart D. Sears Seminar; 87-382, Michael F. Pavkovic Seminar; 87-381, Jamsheed K. Choksy Seminar; 87-380, Gregory Whittington Seminar; 87-379, William S. Greenwalt Seminar; 87-378, Christopher A. Pfaff Seminar; 87-377, Jacqueline Long Seminar; 87-376, Joan Reilly Seminar; 87-375, Jennifer A. Sheridan Seminar; 87-374, Mary E. Walbank Seminar; 87-386, Laurie Rubens Tech; 87-385, Professor Ian Carradice, From British Museum; 87-384, Paul T. Keyser Seminar; 87-143, ANS on T.V.; 87-144, L. Elam with Neil Berman </p>
+                        <p>1988: 88-325, Delevar Criu Club; 88-394, C. Douglas; 88-312, Party; 88-245, Council Meeting, April 16; 88-213, ANS Shots of Inner Building and Outside; 88-413, Students Group Shot; 88-400 Audubon Terrace; 88-399, Audubon Terrace; 88-398, Audubon Terrace; 88-397, Audubon Terrace; 88-396, Audubon Terrace; 88-395, Medal Committee Action, June 8; 88-009, Annual Meeting ’88; 88-654, Fred Kleiner; 88-653, Roxana; 88-652, Richard; 88-648, Midwel Harder; 88-636, Portrait of Claudia Ochello; 88-509, Cincinnati ANA; 88-456, Dr. Michael Bates; 88-595, Portrait of Annette; 88-655, Greg Lyon; 88-614, COAC ’88;88-616, COAC ’88; 88-613, COAC ’88; 88-615, COAC ‘88</p>
+                        <p>1989: 89-370, Greg L.; 89-356, ANA Convention ’89; 90-355, “New” Exhibition Room; 89-245, Summer Seminar Students, Individual Portraits; 89-244, Professor Gunther Dembski; 89-242, Graduate Seminar Group Pictures; 89-241, Ignacio Ramos; 89-240, Johanna Bergmann; 89-053, AMSA Exhibit Opening, FIDEM ’87, Medals; 89-132, Japan Artist; 89-370, Greg L. ’89; 89-356, ANA Convention ’89; 89-131, Party Japan Artist; 89-107, Pewirun Group, March 16; 89-180, Carmen Shaw; 89-182, Club Shots; 89-181, Club Show; 89-242, Carmen Arnold-Biucchi; 89-183, Chilowen in Exhibit Room; 89-194, Coin Dealer Benefit; 89-002, Council Meeting, 14 Jan.; 89-392, ANA Convention, July; 89-321, Graduate Seminar Party with ANS President;89-418, Annual Council Meeting; 89-517, Bullowa Talk; 89-479, Bass’s Gold Coins; 89-417, Council Meeting Fall ’89; 89-477, COAC ’89; 89-478, COAC ’89; 89-476, COAC ’89; 89-475, COAC ‘89</p>
+                    </scopecontent>
             </c>
             <c id="c_0be1f9605f6e280d86714f606fe54b73" level="otherlevel" otherlevel="Box">
                <did>
@@ -1182,8 +1253,12 @@
                </did>
                <scopecontent>
                   <head>Contents:</head>
-                  <p>ANS Newsletter and other negatives and contact prints, 1986-1989.</p>
-               </scopecontent>
+                  <p>ANS Newsletter and other negatives and contact prints, 1990-1993.</p>
+               <p>1990: 90-355, “New” Exhibit Room; 90-128, Saltus Award; 90-023, Levy Lecture; 90-034, Construction and Students; 90-035, Construction and Students; 90-036, John Kliberg; 90-150, Mary Wagoner; 90-152, Michael Bates Special; 90-153, Construction ’90; 90-154, Library and Construction; 90-188, Dr. Georges Deperot; 90-187, Student Portrait; 90-186, Student Group ’90; 90-363, Students with Dr. Metcalf ’90; 90-151; Mary Wagoner ’90; 90-031, Group of Students (4); 90-023; CASTS ’90; 90-366, People at Event ; 90-196, Professor and Mrs. Patrick Magnus Bruun, ANS Archer M. Huntington; 90-261, Newman and Metcalf; 90-304, Students in Withington House; 90-303, Picnic, Students; 90-337, Bullowa Taller; 90-338, Bullowa Taller; 90-339, Bullowa Taller; 90-340, Bullowa Taller; 90-356, “New” Conference Room; 90-354, “New” Exhibit Room; 90-353, New Construction; 90-362, Annual Meeting ’90; 90-358, Michael Bates. Johanna Bergman ’90; 90-357, Metcalf; 90-365, ANS Event; 90-364</p>
+                        <p>1991: 90-409, Mexican Conference; 91-017, Medal Taller ’91; 91-048, Withington Portrait ’91; 91-089, Huntington; 91-122, Stacus Couje, 13 Apr.; 91-123, Allan Stahl and Children; 91-124, Director Frileu, Washington D.C.; 91-182, COAC ’91; 91-183, COAC ’91; 91-185, Exterior ANS ’91; 91-198, Gilbert M. Stack Student, Student Portraits; 91-199, Professor Roger Bland; 91-200, Seminar Group Photos; 91-304, Michael Bates Guests; 91-464, Coin Club; 91-394, ANS Computers, Book Illustrations; 91-383, Bullowa Taller; 91-392, Annual Meeting ’91; 91-367, Jr. Lasser; 91-314, Roxana, ANA; 91-313, Roxana, ANA; 91-312, Roxana, ANA; 91-306, Test Filler; 91-305, Exhibition; 91-022, Students in Class; 91-021, The Direction </p>
+                        <p>1992: 92-521, Coin Photographs; 92-020, Student Talk; 92-030, Party; 92-046, Sculpture; 92-029, New Letter; 92-031, Roxana; 92-119, Huntington Medal; 92-164, Stav Talk; 92-232, People at Event; 92-233, People at Event; 92-234, People at Event; No Num. Brazilian Medalist; No Num. UP Vault in the Student Preview; 92-235, Coin Club; 92-252, Party; 92-237, Medal Committee; 92-236, Metcalf’s Students; 92-253, CAR; 92-585, Roxana; 92-282, COAC ‘92; 92-579, People at Party; 92-581, Annual Meeting; 92-580, Bullowa Talk; 92-578, Students; 92-583, People at Party; 92-357, Student Group ’92; 92-358, Steven Ross, John Meloy, Elizabet Koswetatou, Khoury, Braden Friedez, Soleila, Beth Severy, Leah, Stephen Rapp, Steven Cerutti, Brian, Sharon Salvadori; 92-480, Portrait of Weisman, Education; 92-481, Diploma; 92-485, Portrait of Katrina; 92-486, 92-486, Portrait of Mrs. Wieberg; 92-499, Announcements; 92-500, Portrait of Mrs. Weisman; 92-501, Portrait of Katrina; 92-503, Portrait of Mrs. Wieberg; 92-504, Award Ceremony; 92-505, People at Party; 92-578, Young students; 92-582, COAC ’92; 92-579, Annual meeting party; 92-581, Annual meeting party; 92-580, Bullowa Talk </p>
+                        <p>1993: 93-113, Saltus Avol; 93-501, Group pictures; 93-502, A.N.A., 1 Aug.; 93-522, Uptown Treasures, 17 Oct.; 93-523, Bullowa Talk, Sept.; 93-534, University pictures; 93-147, Huntington; 93-157, Huntington; 93-169, Talk Event, coin, 1 May; 93-527, ANS Interior; 93-526, COAC ’93; 93-525, Council Meeting; 93-524, Renaissance Festival, 26 Sept.; 93-536, Exterior; 93-170, Outdoor Event; 93-266, Student Reception, 18 June; 93-242, Portraits of: Bruce M LaForse, Pamela D. Lackie, Kaelyn A. McGregor, William R. Day, Henry S. Kim, Stefan Heidemann, Gavin Sundwall, Noel Lenski, Lee Lowry Brice, Darel Tai Engen, Michael Lovano; 93-451, Hakheum; 93-460, Coins and People; 93-112, Test Film, Roxana; 93-500, Portrait of Kenneth Edlow; 93-111, Portrait of Florence, Pictures of Street, Jul.; 93-114, Connie Weis; 93-110, Roxana Test Film; 93-098, Student Talk, 9 Jan.; 93-091, Portraits; 93-034, Lion side</p>
+                    </scopecontent>
             </c>
             <c id="c_d3617ffda350d2927c88aa76f5712dac" level="otherlevel" otherlevel="Box">
                <did>
@@ -1192,7 +1267,11 @@
                <scopecontent>
                   <head>Contents:</head>
                   <p>ANS Newsletter and other negatives and contact prints, 1994-1997.</p>
-               </scopecontent>
+               <p>1994: 94-298, Saltus ’94; 94-496, Elena, Assistant Curator, 1 Jan.; 94-215, Connie Project; 94-213, Stack’s Tack; 94-212, Portraits of President; 94-136, ANS Inside; 94-217, Seminar; 94-214, Huntington ’94; 94-137, ANS Inside; 94-219, Council Students; 94-630, Portrait of Willy Owens; 94-629, Yale Museum; 94-628, Mrs. Jakob, Event and Talk; 94-627, Portrait of Dale Martin; 94-629, Mrs. Jakob, Event and Talk; 94-625, Annual Meeting; 94-624, Annual Meeting; 94-629, Yale Museum; 94-622, Mrs. Jakob Event and Talk; 94-501, Seminar and Event; 94-499, Ms. Newon Talk, Students; 94-386, Students; 94-387, Portrait of Professor Giovani Gorini; 94-388, Portraits of: Todd Michael Hickney, Aleksandr Naymark, Sarah T. Brooks, Grego Kalas, Byron Nakamura, Gary Farney, Georgia-Constantina Nikolau, Kristina Milnor, Nancy Wicker, Robert G.A. Weir, Amy Smith, Sarah E. Lawrence; 94-497, 50 Years Members; 94-632, COAC 94; 94-631, Children in Museum; 94-621, Children in Museum; 94-620, Willy Owens Party; 94-506, Chair; 94-543, Coins; 94-544, ANA, Mrs. Jakob; 94-502, Party and Event; 94-118, Coins; 94-199, Coins; 94-117, Coins; 94-84, Carmen Buchi Talk; 94-83, Student Talk; 94-82, Portraits; 94-500, Medal Conference; 94-633, Outside of the American Museum of Natural History; 94-498, 50 Years Members; 94-634, Building Exteriors; 94-635, Carmen Talk</p>
+                        <p>1995: 95-725, Dr. Metcalf; 95-726, Student Talk; 95-127, Picture of Women and Coins; 95-455, Portrait of Professor De Callatay; 95-574, Cruise; 95-573, Thai Visitors; 95-133, Etruscan Talk; 95-180, A. Jakob; 95-123, BAG; 95-124, Students, College; 95-572, COAC 95; 95-136, Saltus; 95-454, Portrait of Kelly Swett Schwartz; 95-572, Annual Meeting; 95-562, Annual Meeting; 95-447, Event and Coins; 95-581, Coins; 95-525, Meeting; 95-575, Treasure Walk; 95-576, Boston, A.J.; 95-181, Cristly; 95-577, Bulowa Talk; 95-579, Michael Bates Group; 95-578, Pictures of Arthur; 95-580, Fidem 95; 95-175, Stack; 95-134, Huntington; 95-453, ’95 Graduated Student Group, Portrait of: Eleonora Luciano, Laura Delozier, Rachel Koopmans, Lisa Wolverton, Turaj Daryaee, David Hollander, David Rohrbacher, Judith Nolan, Michael Smith; Peter Franz Mittag, Bradley McLain, Florin Curta, Andrew Kurt; 95-31, Portrait of Stahl</p>
+                        <p>1996: 96-439, People with Medal; 96-325, Portrait of Andrea Saccocci; 96-364, Student Group; 96-36, Portrait of Tim Batery; 96-137, Huntington; 96-25, Coins; 96-33, Bullowa Talk; 96-32, Elderhostel Group; 96-501, Annual Meeting; 96-424, Portrait of Patricia Halplin; 96-498, Kyruit Trip; 96-438, Chicago March 96; 96-499, COAC 96; 96-500, Photos for Newsletter, Dr. Parvaneh Poursmariati and Mr. David Jen; 96-440, Newmon and Students; 96-441, Presentation of Award; 96-220, Dr. Bates Michael; 96-338, Talk; 96-426, Portrait of Isabelle Pafford; 96-425, Portrait of James Frakes; 96-35, Portrait of Diana Whitecage; 96-34, Portrait of T.C.; 96-439, Saltus; 96-427, Portrait of Eric Hanne; 96-434, Portrait of Julian Baker; 96-433, Portrait of Chandreyi Bajer; 96-430, Portrait of Marilyn Higbee; 96-431, Portrait of Harry Bone; 96-432, Portrait of Alexis Castor; 96-429, Portrait of Robert Papp; 96-428, Paul Legut; 96-435, Stach Lecture; 96-436, Etruscan; 96-437, Portrait of Cohen; 96-30, Portrait of Joann McDaniel</p>
+                        <p>1997: 97-106, Portrait of Elena; 97-113, Test, Dr. Metcalf; 97-62, Portrait of Dr. Metcalf; 97-97, Joan Party; 97-184, Wall of Benefactors; 97-94, Dale Girl; 97-65, Students, Portraits of: Martha Jenks, Sarah Phang, Cindy Nimchuk, John Hansen, Cleopatra Papaevan, Krislta Kostis, Mary Fulghum, Joel Allen, Joshua Sosin, Kevin Uhalde; 97-115, Party; 97-105, Conference; 97-114, Conference, Ed Harper; 97-95 Portraits of: Professor, M. Shane Butler, Brian Klinzing, Carlos F. Noreña; 97-63, Students; 97-103, Stach Conference; 97-100</p>
+                    </scopecontent>
             </c>
             <c id="c_e5dc92fc173d35175a5b625d513d40fa" level="otherlevel" otherlevel="Box">
                <did>
@@ -1460,7 +1539,7 @@
                </did>
                <c id="c_02113cd81c31154a789ebcf886010b90" level="item">
                   <did>
-                     <unittitle>Portrait of John Reilly, Jr.&#8232;</unittitle>
+                     <unittitle>Portrait of John Reilly, Jr. </unittitle>
                   </did>
                </c>
                <c id="c_b7cce76d9f9d9c28ebe9fc74963a7408" level="item">
@@ -2296,10 +2375,11 @@
                <genreform authfilenumber="300264354" source="aat">Notebooks</genreform>
                <genreform authfilenumber="300203068" source="aat">Circulars (Fliers)</genreform>
                <genreform source="aat" authfilenumber="300027119">Lists</genreform>
-               <persname authfilenumber="http://numismatics.org/authority/levick" role="xeac:entity">Levick, Joseph N.T. (Joseph Nepoleon Tricot), 1828-1908</persname>
+               
                <persname authfilenumber="http://numismatics.org/authority/robertson" role="xeac:entity">Robertson, Robert, 1869-1937</persname>
                <genreform source="aat" authfilenumber="300202545">Logs (Records)</genreform>
-            </controlaccess>
+            <persname>Levick, Joseph N. T. (Joseph Napoleon Tricot), 1828-1908</persname>
+                </controlaccess>
             <scopecontent>
                <p>Various materials relating to the Society’s publications, membership, and fundraising, including the purchase and distribution of medals and publications and records of publications sent to members. Includes Joseph N.T. Levick’s annotated copy of the first volume of the American Journal of Numismatics (AJN) (1866), along with the original circular announcing the publication’s debut (pasted in) and accounts and lists relating to coin purchases either for him personally or for the Society. (It was Levick who first proposed the publication of AJN and he served as its first editor.) Also of note is correspondence relating to the purchase and distribution of Albert Frey’s Dictionary of Numismatic Names (1917-1918); correspondence regarding the efforts to raise funds to purchase the Swedish coin collection of Robert Robertson (1929.103), and subscription forms and letters for the School for Coin and Medal Designing and Die Cutting and for two of the Society’s earliest medals: Membership (1875-1880) Charles E. Anthon (1884). </p>
                <p>A log book listing members that purchased various medals (1909-1986) is also included. With varying completeness, it lists number of metal type struck, artist, subscriber name, address, metal, date of payment, amount, date of shipment, and method of shipment. Medals included are Hudson-Fulton; Catholic, or Archdiocese of New York; Cleveland; Members; Babelon; Morgan; Lincoln Plaque; New Theatre; Declaration of War; Catskill Aqueduct; French and British War Commission; Belgian; Joan of Arc; Independence Day; Peace; Prince of Wales; Red Cross; Foch; Choate; Washington; Members; 125th Anniversary; and Statue of Liberty. An envelope of circulars for many of the medals is included with the book.</p>
@@ -2341,7 +2421,12 @@
                      <unittitle>ANS Centennial tickets—List of members (bound volume), April 1958</unittitle>
                   </did>
                </c>
-            </c>
+            <c id="c_0fa9ce29c74a0c34dd8359dae20defa4" level="file">
+    <did>
+        <unittitle>ANS membership card and certificates, 1910s</unittitle>
+    </did>
+</c>
+                </c>
             <c id="c_b26bb014717d4cbb61d94137460afa4f" level="otherlevel" otherlevel="Box">
                <did>
                   <unittitle>Box 2 of 4</unittitle>

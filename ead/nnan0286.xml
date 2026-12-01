@@ -1,0 +1,86 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0286</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Alfred Drury letter to J. Morgan Richards, January 17, 1911.</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="1911-01-17">January 17, 1911</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user Zachary Doe.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Alfred Drury letter to J. Morgan Richards</unittitle>
+            <abstract>Handwritten letter from Alfred Drury to J. Morgan Richard concerning a small silver plaquette of their daughter, Pearl Craigie. </abstract>
+            <physloc audience="external">Archives Pamphlet--Box 11, Folder 1</physloc>
+            <physdesc>
+                <extent>1 letter</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="n2006055154" source="lcnaf">Drury, Alfred, 1856-1944</persname>
+            </origination>
+            <unitdate normal="1911-01-17" type="inclusive">January 17, 1911</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <p>Letter from sculptor Alfred Drury to J. Morgan Richards dated January 17, 1911. It concerns a silver portrait plaquette of Richards’s daughter, Pearl Craigie, that Drury sent on approval. He offered it at £12, suggesting that’s what it sold for during the American Numismatic Society’s international medallic exhibition of medalists in 1910, for which the Society requested two of the medals. The letter is handwritten but a typed copy is also included, along with a biographical note on Alfred Drury and a lot description of the letter when it was offered for sale. </p>
+            <head>Scope and Content Note</head>
+        </scopecontent>
+        <controlaccess>
+            
+            
+            
+            <persname authfilenumber="n50064680" source="lcnaf">Hobbes, John Oliver, 1867-1906</persname>
+            
+            
+        <genreform>Correspondence</genreform>
+        <subject>Plaquettes</subject>
+            <subject>Portrait Medals</subject>
+            <persname>Richards, John Morgan, 1841-1918</persname>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Drury, Alfred (1856-1944) was a British sculptor and member of the New Sculpture movement. Born in London, Drury was educated at the New College School in Oxford, followed by the National Art Training School in Paris. Among his works are: “Triumph of Silenus,” 1885; The Gold Medal at the Paris Exhibition, 1900; “Statue of King Edward VII, 1903; the War Memorial for Warrington,1907; and the decorations for the front of the Victoria and Albert Museum, 1909. He was married to Phoebe Maud and died on December 24, 1944.
+</p>
+        <p>J. Morgan Richards (1841-1918) was an American businessman and entrepreneur known for promoting medicines and American cigarettes in Britain. Born in Aurora, New York, to a Presbyterian minister, he spent some time in Boston before permanently moving to London in 1867. He married Laura Hortense Arnold and had a daughter, Pearl Craigie, aka novelist John Oliver Hobbes. Richards served as chairman of the American Society in London. After the death of his daughter in 1906, he retired to Steephill Castle in Isle of Wight where he lived the remainder of his life.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Gift of Jack Benedict, December 6, 1906</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No custodial history on file.</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Alfred Drury letter to J. Morgan Richards, January 17, 1911, Archives, American Numismatic Society</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

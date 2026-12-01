@@ -1,0 +1,76 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0383</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>William Woodside collection photographs of British coins and Irish ring money, 1945</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-06-22">June 22, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>William Woodside collection photographs of British coins and Irish ring money</unittitle>
+            <abstract>Photographs of British and Irish currency</abstract>
+            <physloc>Archives pamphlet--Box 20, Folder 12</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Woodside, William W. (1905-1978)</persname>
+            </origination>
+            <unitdate normal="1945" type="inclusive">1945</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Photographs</genreform>
+            <subject>Coins, British</subject>
+            <subject>Coins, Irish</subject>
+            <subject>Ring money--Ireland</subject>
+            <subject>Stater (coin)</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p> Contains photographs of British coins and Irish ring money from the Woodside collection. Includes images of stater, rings, bracelets, and torcs. 
+</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>William Winterbotham Woodside (1905-1978) was the business manager of the Carnegie Museum of Natural History. Woodside, a numismatist, was critical of the museum's decision to dispose of its collection of coins and medals. He had been honorary curator of the section since 1948. He was a life fellow of the American Numismatic Society, an honorary member and past president of the Western Pennsylvania Numismatic Society, and a member of the Numismatic Society of South Australia. A graduate of the Wharton School of Business of the University of Pennsylvania and of the Harvard Law School, Woodside practiced law for several years before joining the museum staff. He also had been manager of the Pittsburgh Playhouse, a community theater.
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>William Woodside collection photographs of British coins and Irish ring money, 1945, Archives, American Numismatic Society.
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

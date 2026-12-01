@@ -1,0 +1,62 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0380</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Catalog of German thalers and medals, 1850</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-06-10">June 10, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Catalog of German thalers and medals</unittitle>
+            <abstract>Manuscript catalogue of German thalers and medals
+</abstract>
+            <physloc>Archive Pamphlet--Box 20, Folder 3</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="ger">German</language>
+            </langmaterial>
+            <origination><corpname audience="internal">Undefined</corpname></origination>
+            <unitdate normal="1850" type="inclusive">1850</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did><scopecontent><head>Scope and Content Note</head><p>Handwritten manuscript catalog of German thalers and medals, primarily focused around German Kaisers ranging from the 1400’s to the 1800’s. The catalog is written in German. There is a printed description in German adhered to the verso of the front cover. 
+</p></scopecontent><controlaccess><genreform>Inventories</genreform><genreform>Collection catalogs</genreform><subject>Medals, German</subject><subject>Thaler (coin)</subject></controlaccess>
+        <bioghist>
+            
+            
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Catalog of German thalers and medals, 1850, Archives, American Numismatic Society</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

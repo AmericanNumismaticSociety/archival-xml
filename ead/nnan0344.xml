@@ -1,0 +1,76 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0344</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Jeremiah Colburn letter to Andrew Zabriskie, 1881.</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-02-02">February 2, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Jeremiah Colburn letter to Andrew Zabriskie</unittitle>
+            <abstract>Copy of Jeremiah Colburn letter to Andrew Zabriskie
+</abstract>
+            <physloc>Archives Pamphlet File--Box 17, Folder 6</physloc>
+            <physdesc>
+                <extent>1 letter</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Colburn, Jeremiah (1815-1891)</persname>
+            </origination>
+            <unitdate normal="1881" type="inclusive">1881</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Correspondence</genreform>
+            <subject>American Journal of Numismatics</subject>
+        <subject>Numismatic literature</subject><subject>Publishing</subject></controlaccess>
+        <scopecontent>
+            <head>Scope and content note</head>
+            <p>Photocopy of a letter from Jeremiah Colburn to Andrew Zabriskie complaining about financial challenges of the American Journal of Numismatics and complementing the late William DuBois who had recently passed away. Letter dated Oct 15, 1881, on Boston Numismatic Society letterhead. Printed from a Facebook post by Bryce Brown.
+</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Jeremiah Colburn (1815-1891) was a Boston numismatist who co-founded the Boston Numismatic Society and was an editor for the American Journal of Numismatists. 
+</p>
+        <p>Andrew C. Zabriskie was born in New York City in 1853 to one of the largest real estate owning families in that city. After graduating from Columbia University, Zabriskie would help manage the family's real estate business. He was a member of the New York National Guard from 1873 through 1897, and eventually rose to the rank of Captain. (Later in life he would be known as "Captain Zabriskie" due to this service.) A member of the ANS for forty-two years, Zabriskie first joined the ANS in 1874 and became a life member in 1894. He served initially as Third Vice-President from 1880-83 and then as First Vice-President from 1884-96 before finally being elected President of the ANS in 1896. He remained as President until his resignation in December 1904. In 1908, when the Society's constitution was amended to create the office of Honorary President, Zabriskie, along with Daniel Parish, Jr., was elected Honorary President for Life. Zabriskie's tenure as president was marked with a financial crisis that led Zabriskie to advocate for the merger of the ANS with the New-York Historical Society. When that proposal was rejected by the membership of the ANS, Zabriskie resigned from the presidency. He was succeeded by Archer M. Huntington. During his career, Zabriskie amassed a large collection, the most significant of which were Lincoln medals and Polish coins and medals. In 1873 he wrote A Descriptive Catalogue of the Political and Memorial Medals Struck in Honor of Abraham Lincoln that has since become the basis for those collecting Lincoln pieces. Zabriskie died on September 16, 1916.
+
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Jeremiah Colburn letter to Andrew Zabriskie, 1881, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

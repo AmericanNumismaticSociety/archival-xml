@@ -1,0 +1,82 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0216</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>T. V. Buttrey correspondence, 1994</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-06-06">June 6, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>T. V. Buttrey correspondence</unittitle>
+            <abstract>Correspondence concerning T. V. Buttrey’s suspicion that three Spanish gold bars described in an auction catalog may be forgeries.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 3, Folder 39</physloc>
+            <physdesc>
+                <extent>3 letters (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="44312470" source="viaf">Buttrey, Theodore V.</persname>
+            </origination>
+            <unitdate normal="1994-01-13/1994-01-24" type="inclusive">January 13, 1994 - January 24, 1994</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <separatedmaterial>
+            <head>Separated Material</head>
+            <p>This folder originally included a copy of the auction catalog referred to by Buttrey, "Ancient and Foreign Coins of the World in Gold, Silver and Copper: Public Auction Sale December 8, 1993" by Stack's. It has been removed from the collection as it does not contain any archival notes and a copy is already held in the library.</p>
+        </separatedmaterial>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Correspondence between T. V. Buttrey, Harvey Stack, and William Metcalf concerning misleading descriptions of three Spanish colonial gold bars that Buttrey suspects to be forgeries. A letter from Buttrey to Stack, dated January 13, 1994, asks for the source of the information about the gold bars printed in Stack’s 1993-12-08 auction catalog. A letter from Stack to Buttrey, dated January 20, 1994, responds with information about x-ray analyses performed on the gold bars. A letter from Buttrey to Metcalf, dated January 24, 1994, suggests that Stack’s reply was intentionally elusive.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="44312470" source="viaf">Buttrey, Theodore V.</persname>
+            <persname>Stack, Harvey G., 1928-2022</persname>
+            <persname authfilenumber="64034663" source="viaf">Metcalf, William E.</persname>
+            <subject authfilenumber="sh92000298" source="">Gold ingots</subject>
+            
+            <corpname authfilenumber="126085739" source="viaf">American Numismatic Society (1907-)</corpname>
+        <subject authfilenumber="sh85050757" source="">Forgery</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Theodore Vern Buttrey Jr. (1929-2018) was an American classicist and numismatist who served as a professor in the Classics Department at the University of Michigan, as the Director of the Kelsey Museum of Archaeology, and as Keeper of Coins and Medals at the Fitzwilliam Museum. He spent decades identifying counterfeit Mexican and Western American gold bars.</p>
+        <p>Harvey G. Stack (1928-2022) was an American numismatist and coin dealer. He was the proprietor of Stack’s, his family’s coin dealership.</p>
+            <p>William E. Metcalf (1947-) is an American numismatist and classicist. He was a student of T. V. Buttrey’s and served as a curator at the American Numismatic Society.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>T. V. Buttrey correspondence, 1994, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

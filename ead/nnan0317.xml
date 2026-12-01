@@ -1,0 +1,90 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0317</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>R. W. McLachlan manuscripts and typescripts for six published works, 1884-1923</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-11-19">November 19, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>R. W. McLachlan manuscripts and typescripts for six published works</unittitle>
+            <abstract>Seven manuscripts of six published works by Canadian numismatist R.W. McLachlan from 1884-1923.
+</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 14, Folder 18</physloc>
+            <physdesc>
+                <extent>7 manuscripts, 128 pages</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname audience="external">McLachlan, R.W. (Robert Wallace), 1845-1926</persname>
+            </origination>
+            <unitdate normal="1884/1923" type="inclusive">1884 - 1923</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Drafts (Documents)</genreform>
+            
+            <genreform>Typescripts</genreform>
+        <genreform>Manuscripts (Document genre)</genreform>
+        </controlaccess>
+        <scopecontent>
+            <p>The manuscripts were described in Kolbe and Fanning auction sale 168, September 23, 2023, as follows:
+</p>
+            <head>Scope and Content Note</head>
+            <p>Money and Medals of Canada Under the Old Regime (Montreal, 1884). Original holograph manuscript. Unique. Published in the January, April and July 1885 issues of the Canadian Antiquarian and Numismatic Journal and later as an offprint. CNB, page 56: "a documented reconstruction of the history of card money, colonial coins, common medals and counters associated with France's American colonies. The author cites published laws of the period and an 1833 catalogue published by the Musée Monétaire. This is a pioneer work in Canadian numismatic scholarship." Ex Château de Ramezay Library, Montreal, without specific identifying marks; ex Joseph Foster Library; ex Richard Cooper Library. (Lot 192).
+</p>
+            <p>Statistics of the Coinage for Canada and Newfoundland (Montreal 1889). Original holograph manuscript in ink. Unique. Published in the April 1890 issue of Canadian Antiquarian and Numismatic Journal and subsequently as an offprint. A foundational work in many respects on the decimal coinage of Canada and Newfoundland. McLachlan writes, "It has been thought well to publish a list of the number of each denomination struck during each year, and, as this task has been assigned to me, I will make the attempt to enliven the dry columns of figures with such running comments as may seem interesting to me." The first attempt to compile mintage figures for Canadian coins in a numismatic journal. The author closes by suggesting that a mint in Canada will eventually be necessary. Bowman 13. CNB page 39, etc. Ex Château de Ramezay Library, Montreal, without specific identifying marks. (Lot 194).
+</p>
+            <p>A Touch Piece of Henry IX (Montreal 1909). Two original holograph manuscripts in ink. Two drafts of this interesting article on touch-pieces, the “King’s Evil” and Henry Benedict Stuart, the final Jacobite claimant to the throne of Great Britain. Published in the March, 1912 issue of The Numismatist. These manuscripts appear to have been written several years before publication and differ somewhat from the printed work. While both manuscripts are complete, the chipping on the final two leaves of the first one does affect a small number of words. Ex Château de Ramezay Library, Montreal, without specific identifying marks; ex Kolbe Sale 67, lot 2018
+and Kolbe Sale 70, lot 210; ex Joseph Foster Library; ex Richard Cooper Library. (Lot 209).
+</p>
+            <p>The Copper Tokens of Upper Canada (Montreal, 1915). Original typewritten manuscript. Near fine. Unique. Published in 1915 in the American Journal of Numismatics; an edition of 100 copies was issued separately the following year. Apparently edited for publication but still somewhat different from the printed work. Bowman 15. Ex Château de Ramezay Library, Montreal, without specific identifying marks; ex Kolbe Sale 67, lot 2019; ex Joseph Foster Library; ex Richard Cooper Library. (Lot 212).
+</p>
+            <p>The Money of Canada from the Historical Stand Point (Montreal, 1915). Original typescript. The "President's Address," delivered before the Royal Society of Canada at Ottawa in May 1915, published separately with illustrations in the Transactions of the Royal Society of Canada and subsequently reprinted in the December 1915 issue of The Numismatist. Most, though not all, of the manuscript revisions were incorporated into The Numismatist article, with stylistic and occasional other changes. An important overview. (Lot 213).
+</p>
+            <p>Some Notes on German Emergency Money or War Tokens (Montreal, 1923). Original typescript. Published in the November 1923 issue of The Numismatist. Ex Château de Ramezay Library, Montreal, without specific identifying marks; ex Joseph Foster Library; ex Richard Cooper Library. (Lot 214).
+</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Robert Wallace McLachlan (1845-1926) was a Canadian numismatist based in Montreal who published a number of influential works relating mostly to pre-Canadian-confederation coins, tokens, and medals. He was treasurer and curator of “The Canadian Antiquarian and Numismatic Journal.” Noted Canadian numismatist Pierre-Napoleon Breton stated in 1894 that McLachlan’s coin collection was the most extensive in Canada, totalling over 8,000 pieces. His collection was sold to the Canadian Antiquarian and Numismatic Society of Montreal in 1922 and was estimated at 20,000 pieces. </p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Donated to ANS from Kolbe &amp; Fanning Numismatic Booksellers in July 2025. Works appeared in Kolbe and Fanning auction sale 168, September 23, 2023.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>R. W. McLachlan manuscripts and typescripts for six published works, 1884-1923, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

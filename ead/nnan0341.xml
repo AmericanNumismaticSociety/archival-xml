@@ -1,0 +1,76 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0341</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Gabriel Calbetó de Grau auction records, 1962-1965 </titleproper>
+                <author>Danielle Schussel</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-01-27">January 27, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user Danielle Schussel.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Gabriel Calbetó de Grau auction records</unittitle>
+            <abstract>Auction records kept by Gabriel Calbetó de Grau of Puerto Rico in 1962-1965.</abstract>
+            <physloc>Archives Pamphlet -- Box 16, Folder 1</physloc>
+            <physdesc>
+                <extent>0.01 cubic feet (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Calbetó de Grau, Gabriel</persname>
+            
+            </origination>
+            <unitdate normal="1962/1965" type="inclusive">1962 - 1965</unitdate>
+            
+        </did>
+        <controlaccess>
+            <genreform>Bidding documents</genreform>
+            <genreform>Invoices</genreform>
+            <genreform>Correspondence</genreform>
+            <subject>Collectors and collecting</subject>
+            <subject>Auctions</subject>
+        <corpname>Glendining &amp; Co.</corpname></controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains bid sheets, instructions, letters, and a commission form relating to bids that Gabriel Calbetó de Grau made with the Glendining auction firm during 1962-1965. Includes Glendining &amp; Co. invoices, envelopes, and letters notifying Calbetó of the outcome of bids placed on his behalf.
+</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Gabriel Calbetó de Grau was the author of Compendio de las piezas de ocho reales, a two-volume work containing photographs, plates, and a catalog of eight reales coins. Calbeto was a lawyer based in Puerto Rico, a member of the Spanish Numismatic Association, and the president of the Puerto Rican Numismatic Society as well as the numismatic advisor for the Puerto Rican Institute of Culture and the University of Puerto Rico.
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Gabriel Calbetó de Grau auction records, 1962-1965, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

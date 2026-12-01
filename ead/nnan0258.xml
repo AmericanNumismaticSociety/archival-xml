@@ -1,0 +1,75 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0258</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>O. P. Eklund letter to William L. Clark, September 22, 1937</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-07-25">July 25, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>O. P. Eklund letter to William L. Clark</unittitle>
+            <abstract>A letter from O. P. Eklund to William L. Clarke exchanging Swedish proofs and wooden tokens from Amsterdam.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 8, Folder 11</physloc>
+            <physdesc>
+                <extent>1 letter (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="2863673" source="viaf">Eklund, O. P.</persname>
+            </origination>
+            <unitdate normal="1937-09-22" type="inclusive">September 22, 1937</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A letter from O. P. Eklund to William L. Clark at the American Numismatic Society, dated September 22, 1937. Eklund thanks Clark for sending him a Swedish proof set and in return sends him a set of wooden guild pieces from Amsterdam.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="2863673" source="viaf">Eklund, O. P.</persname>
+            <persname>Clark, William Lawrence, 1897-1971</persname>
+            <corpname authfilenumber="126085739" source="viaf">American Numismatic Society (1907-)</corpname>
+            <subject authfilenumber="sh85027869" source="">Coins, Swedish</subject>
+            <subject authfilenumber="sh85027825" source="">Coins, Dutch</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Ole P. Eklund (1873-1950) was a Swedish-born numismatist who immigrated to the United States. He was a member of the American Numismatic Association and built an extensive collection of copper coins from around the world that was auctioned after his death. He also authored a large number of numismatic books and articles primarily concerning copper coins.</p>
+        <p>William Lawrence Clark (1897-1971) was an American surveyor and engineer. He was a member of the American Numismatic Association and the American Numismatic Society, where he served as Assistant Curator from 1937 to 1947, and thereafter Curator of Medieval and Modern Coins until 1962.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>O. P. Eklund letter to William L. Clark, September 22, 1937, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

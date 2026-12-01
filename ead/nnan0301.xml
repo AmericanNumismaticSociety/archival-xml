@@ -1,0 +1,75 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0301</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Antoine Feuardent letter, March 10, 1920</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-13">May 13, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Antoine Feuardent letter</unittitle>
+            <abstract>Letter from Antoine Feuardent relating to the Samuel Pozzi collection</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 12, Folder 1</physloc>
+            <physdesc>
+                <extent>1 leaf</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Feuardent, Félix Antoine, 1872-1937</persname>
+            </origination>
+            <unitdate normal="1920-03-10" type="inclusive">March 10, 1920</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <subject>Pozzi, Samuel</subject>
+            <subject>Coin dealers–France</subject>
+            <genreform>Correspondence</genreform>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Letter (March 10, 1920) from Antoine Feuardent to an unknown recipient in which he notes that his firm Feuardent Frères was involved in the sale of the Samuel Pozzi coin collection to Lucien Naville of Geneva, Switzerland.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Félix Antoine Feuardent (1872-1937) was the son of Félix Bienaimé Feuardent (1819–1907) of the French firms Rollin &amp; Feuardent and Feuardent Frères, which dealt in coins, gems, and antiques.</p>
+        <p>Samuel Pozzi (1846-1918) was a physician and surgeon specializing in gynecology. He assembled a notable collection of ancient Greek coins, which was partially auctioned off in an Ars Classica sale on April 4, 1921. Pozzi was shot and killed by one of his patients, Maurice Machu, in 1918. </p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Gift of Mary Lannin, May 7, 2025. Kolbe and Fanning sale 172, lot 71</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Antoine Feuardent letter, March 10, 1920, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

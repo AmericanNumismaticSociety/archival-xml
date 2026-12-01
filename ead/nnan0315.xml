@@ -1,0 +1,67 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0315</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>George F. Kolbe papers, 1950-2018, bulk 1977-2018</titleproper>
+                <author>William Tew</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-11-18">November 18, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>George F. Kolbe papers</unittitle>
+            <abstract>Correspondence, photographs, periodicals, printed emails, compact discs, and ephemera detailing the career of numismatic bibliophile, George F. Kolbe.</abstract>
+            <physloc>Rare Book Room</physloc>
+            <physdesc>
+                <extent>3.9 cubic feet (11 binders and 4 boxes)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination><persname>Kolbe, George F. (1943-2025)</persname></origination>
+            <unitdate normal="1950/2018" type="inclusive">1950 - 2018</unitdate>
+            <repository>American Numismatic Society</repository>
+        <unitdate normal="1977/2018" type="bulk">1977 - 2018</unitdate></did><controlaccess><genreform>Photographs</genreform><genreform>Correspondence</genreform><genreform>Negatives (Photographic)</genreform><genreform>Typescripts</genreform><genreform>Fliers (Printed matter)</genreform><genreform>Floppy discs</genreform><genreform>Clippings (Information artifacts)</genreform><genreform>Magazines (Periodicals)</genreform><genreform>Compact discs</genreform><genreform>Books</genreform><subject authfilenumber="sh85093259" source="">Numismatics--Private collections</subject><subject authfilenumber="sh85015610" source="">Book collecting</subject></controlaccess><otherfindaid><p>There is a fifty-four page inventory of the contents of this collection on file.
+</p></otherfindaid><scopecontent><head>Scope and Content Note</head><p>This collection contains eleven binders and four boxes of correspondence, photographs, periodicals, printed emails, compact discs, and ephemera detailing George F. Kolbe’s long involvement in the world of numismatic bibliophilia. Highlights of the collection include photographs and correspondence pertaining to major sales undertaken by Kolbe throughout his career, including correspondence and photographs relating to the first sale of the John J. Ford Jr. library and the Harry Bass library sale. Kolbe’s involvement in the Numismatic Bibliomania Society and its journal the Asylum are represented by working materials including faxes, email printouts, and typescripts. This collection also contains correspondence and ephemera relating to his involvement in various numismatic social activities and pranks, including the 1988 “Invasion of Louisville” and the 1992 “M.N. Daycius Caper.” Materials relating to Kolbe’s bibliographic publications include, correspondence regarding the publication of The Reference Library of a Numismatic Bookseller and a 1975 copy of Catalogue One: Numismatic Literature 1636-1970. 
+</p></scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>George F. Kolbe (1943-2025) was a numismatic bookseller. In 1967, he began selling numismatic literature. In 1976 he held his first mail-bid sale and in 1979 his first public auction. He would go on to hold over 160 sales under his own name and alongside David Fanning, following the establishment of their joint venture in 2010. His career as a bookseller included such highlights as the sale of libraries belonging to Harry W. Bass, John J. Ford, and the Stack family. As a lifelong bibliophile, he cofounded the Numismatic Bibliomania Society in 1979 and its journal, the Asylum, in 1980. In 2012 he published a bibliography of his personal library, The Reference Library of a Numismatic Bookseller. Kolbe was associated with the American Numismatic Society from the beginning of his career, becoming a member in 1967. In 1989 he became an ANS fellow and was made a life fellow in 2017 on the occasion of the 50th anniversary of his membership. As a member of the ANS, he was a booster of the Society’s library, making contributions to the Bass Library Fund and the Francis D. Campbell Library Fund. He was awarded the Society’s Trustee Award in 2005 for his dedication to numismatic bibliophilia.  
+</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Lot 525 of Kolbe and Fanning Sale 154, October 26, 2019. Purchased and donated to the Society by John Adams, Dave Stein, Leonard Augsburger, and Tony Terranova. 
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>George F. Kolbe papers, 1950-2018, bulk 1977-2018, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

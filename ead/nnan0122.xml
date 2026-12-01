@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     id="nnan0122"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" id="nnan0122" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
    <eadheader langencoding="iso639-2b">
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0122</eadid>
       <filedesc>
@@ -38,36 +34,21 @@
             <language langcode="eng">English</language>
          </langmaterial>
          <origination>
-            <corpname authfilenumber="http://numismatics.org/authority/american_numismatic_society"
-                      role="xeac:entity">American Numismatic Society</corpname>
+            <corpname authfilenumber="http://numismatics.org/authority/american_numismatic_society" role="xeac:entity">American Numismatic Society</corpname>
          </origination>
-         <unitdate normal="1858/2999">1866-ongoing</unitdate>
+         <unitdate normal="1858/2099">1858 - 2099</unitdate>
          <repository>American Numismatic Society</repository>
          <note>
             <p>PORTIONS OF THE FINDING AID ARE SUPPRESSED FROM PUBLIC VIEW. ANS staff can log into Staff View for the full record group description.</p>
          </note>
          <daogrp>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_s.jpg"
-                    xlink:label="Square"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_q.jpg"
-                    xlink:label="Large Square"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_t.jpg"
-                    xlink:label="Thumbnail"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_m.jpg"
-                    xlink:label="Small"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_n.jpg"
-                    xlink:label="Small 320"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef.jpg"
-                    xlink:label="Medium"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_f38972f561_o.jpg"
-                    xlink:label="Original"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_s.jpg" xlink:label="Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_q.jpg" xlink:label="Large Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_t.jpg" xlink:label="Thumbnail"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_m.jpg" xlink:label="Small"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_n.jpg" xlink:label="Small 320"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef.jpg" xlink:label="Medium"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_f38972f561_o.jpg" xlink:label="Original"/>
          </daogrp>
       </did>
       <prefercite>
@@ -89,7 +70,7 @@
          <c id="c_34b6ecf11bdfd105d48d78dbde56fb38" level="series">
             <did>
                <unittitle>Series 1: Account books</unittitle>
-               <unitdate normal="1885/2005">1885-2005</unitdate>
+               <unitdate normal="1885/2005">1885 - 2005</unitdate>
                <physloc audience="internal">Vault</physloc>
                <physdesc>
                   <extent>4 cubic foot (1 box and 14 loose books)</extent>
@@ -105,7 +86,7 @@
                <p>Most materials are open to all researchers.</p>
             </accessrestrict>
             <scopecontent>
-               <p>Contains notebooks and ledgers of ANS income and expenditures, including those relating to the ANS library. Includes a record of membership dues, subscriptions for medals such as those honoring Charles E. Anthon (1885) and Prince Henry of Prussia (1902), and donations to special funds such as those for purchasing library materials and for building a headquarters building at Audubon Terrace on land donated by Archer M. Huntington in 1906. One notebook contains the subscription list and accounts for the Society’s School for Coin and Medal Designing and Die-Cutting, which operated from 1901 to 1905, with Victor David Brenner serving briefly as an instructor, and another contains a record of payment of purchasers of the Paul Revere medal (1925). Also present are 13 loose and oversized ledgers and notebooks of financial statements (1909-1974) documenting ANS cash disbursements and receipts, including investments, funds, and expenditures such as Avery, Saltus, Sullivan, salaries, building addition, dues, stationary and supplies, lights and fuel, telephone and telegrams, and postage. The ledger “Disbursements and receipts, 1909-1922” has yearly lists of associate members and dues (1911-1921), with home addresses through 1919</p>
+               <p>Contains notebooks and ledgers of ANS income and expenditures, including those relating to the ANS library. Includes a record of membership dues, subscriptions for medals such as those honoring Charles E. Anthon (1885) and Prince Henry of Prussia (1902), and donations to special funds such as those for purchasing library materials and for building a headquarters building at Audubon Terrace on land donated by Archer M. Huntington in 1906. One notebook contains the subscription list and accounts for the Society’s School for Coin and Medal Designing and Die-Cutting, which operated from 1901 to 1905, with Victor David Brenner serving briefly as an instructor, and another contains a record of payment of purchasers of the Paul Revere medal (1925). Also present are 13 loose and oversized ledgers and notebooks of financial statements (1909-1974) documenting ANS cash disbursements and receipts, including investments, funds, and expenditures such as Avery, Saltus, Sullivan, salaries, building addition, dues, stationery and supplies, lights and fuel, telephone and telegrams, and postage. The ledger “Disbursements and receipts, 1909-1922” has yearly lists of associate members and dues (1911-1921), with home addresses through 1919</p>
             </scopecontent>
             <c id="c_501b0826fdd68c21987166bcbc07c8b8" level="otherlevel" otherlevel="Part">
                <did>
@@ -600,7 +581,12 @@
                      <unittitle>Accounts--Oscar D. Dike, R.S. Wein, 1903</unittitle>
                   </did>
                </c>
-               <c id="c_ff95b32563d6d531abdf3dffe99ecce3" level="file">
+               <c id="c_3d840b2a4e564e08acfa947ac7c7e810" level="file">
+    <did>
+        <unittitle>Receipts--Knickerbocker Press printing, 1903</unittitle>
+    </did>
+</c>
+                    <c id="c_ff95b32563d6d531abdf3dffe99ecce3" level="file">
                   <did>
                      <unittitle>Receipts--Includes new ANS seal by Victor David Brenner made by Tiffany, 1903-1907</unittitle>
                   </did>
@@ -670,12 +656,13 @@
                      <unittitle>Canceled checks--Bankers Trust Company, 1908</unittitle>
                   </did>
                </c>
-            </c>
+            
+                </c>
          </c>
          <c id="c_1c742d83114c8a6c470d637507097a18" level="series">
             <did>
                <unittitle>Series 3: Building fund financial correspondence and receipts</unittitle>
-               <unitdate normal="1901/1908">1901-1908</unitdate>
+               <unitdate normal="1901/1908">1901 - 1908</unitdate>
                <physdesc>
                   <extent>0.5 cubic feet (1 box)</extent>
                </physdesc>
@@ -705,7 +692,12 @@
                <did>
                   <unittitle>Box 1 of 1</unittitle>
                </did>
-               <c id="c_f18763ec254f160529414d3df85be6dd" level="file">
+               <c id="c_59aabc7160e3036ce5f3d7cb60128e80" level="file">
+    <did>
+        <unittitle>Building fund envelopes, 1891</unittitle>
+    
+    </did>
+</c><c id="c_f18763ec254f160529414d3df85be6dd" level="file">
                   <did>
                      <unittitle>Building fund, undated</unittitle>
                   </did>
@@ -730,8 +722,99 @@
                      <unittitle>Building fund, 1908</unittitle>
                   </did>
                </c>
-            </c>
+            
+                </c>
          </c>
-      </dsc>
+      <c id="c_919f32b44c07cfb45224e6dcf5ca005f" level="series">
+    <did>
+        <unittitle>Series 4: Miscellaneous financial records</unittitle>
+    
+    </did>
+<c id="c_07ef7d928cbec44f5f270d42a34032eb" level="otherlevel" otherlevel="Box">
+    <did>
+        <unittitle>Box 1 of 1</unittitle>
+    
+    </did>
+<c id="c_6829d3e83741698cd7b7164c629b932e" level="file">
+    <did>
+        <unittitle>Invoices—Abraham Lincoln Medal and ANS incorporation, 1865</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_9de697782a4907eb9ceccaf8d8864388" level="file">
+    <did>
+        <unittitle>Invoices—Printing and Historical Magazine subscription, 1865</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_f5e1167b3772a6f0d7d3e5b8b288d1b1" level="file">
+    <did>
+        <unittitle>Invoices—Printing American Journal of Numismatics, 1866</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_631e511e5ff25519344063706a439f13" level="file">
+    <did>
+        <unittitle>Accounting and subscription lists—Ulysses Grant medal, 1897</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_ee482f276d4383c5e81e5c9f01e0f9b7" level="file">
+    <did>
+        <unittitle>Invoices—Tiffany and Co. relating to Ulysses Grant medal, 1897-1898</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_9c8776b92a39f01b58ac64ac4bb82f5c" level="file">
+    <did>
+        <unittitle>Notebook—Register of payment for ANS publications and medals, ca. 1912-1916</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_d6b29904c49695cc457a3320888f940b" level="file">
+    <did>
+        <unittitle>Investment—Lawyers Title and Guaranty Co., 1929</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_706ff7518336b02096d8c09bbbc7feee" level="file">
+    <did>
+        <unittitle>Notebook—Bills on Huntington Library Fund, 1931-1935</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_d194230f94b2fb084db99ab3bae35430" level="file">
+    <did>
+        <unittitle>Coin fund accounts—Newell, Noe, Avery, Clapp, Groh, Sullivan, and transit accounts, 1949-1963</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_18c446a9be7d1baca9840694337c9714" level="file">
+    <did>
+        <unittitle>New accounting system effective Oct. 1, 1967</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_b5222c941945e412735afd90141c3845" level="file">
+    <did>
+        <unittitle>Manufactures Hannover Trust Company—Custody account, 1974-1984</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_1956611893f61f52edd77416be22e5f1" level="file">
+    <did>
+        <unittitle>Profit and loss, balances, spreadsheets, 1978</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_df76ac3f60a1903934dfcbb47f5ee4fb" level="file">
+    <did>
+        <unittitle>ANS chart of accounts, 1982</unittitle>
+    
+    </did>
+</c>
+                </c>
+            </c>
+        </dsc>
    </archdesc>
 </ead>

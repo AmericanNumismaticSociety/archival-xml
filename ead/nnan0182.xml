@@ -1,0 +1,73 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0182</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>E. J. Cleveland correspondence to Charles Frasick, 1880</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-23">May 23, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>E. J. Cleveland correspondence to Charles Frasick</unittitle>
+            <abstract>Letters from E. J. Cleveland containing values and prices of American coins.</abstract>
+            <physloc>Archives Pamphlet--Box 3, Folder 13</physloc>
+            <physdesc>
+                <extent>2 letters (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="56202998" source="viaf">Cleveland, Edmund Janes, 1842-1902</persname>
+            </origination>
+            <unitdate normal="1880" type="inclusive">1880</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="56202998" source="viaf">Cleveland, Edmund Janes, 1842-1902</persname>
+            <subject>Coins, American</subject>
+            <persname>Frasick, Charles</persname>
+            <subject>Coins--Prices</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Two letters from E. J. Cleveland at Elizabeth &amp; Newark Horse Railroad Company to Charles Frasick dated March 3 and February 28, 1880 regarding the value and sale of sets of American coins.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Edmund Janes Cleveland (1842-1902) was an accountant and served as secretary to the Elizabeth &amp; Newark Horse Railroad Company. He was a member of the New Jersey Historical Society and held an extensive collection of coins and medals.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>E. J. Cleveland correspondence to Charles Frasick, 1880, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

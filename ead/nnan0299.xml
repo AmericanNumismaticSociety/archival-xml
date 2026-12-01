@@ -1,0 +1,75 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0299</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Civil War token catalog and related correspondence, 1861-1865, 1924</titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-07">May 7, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Civil War token catalog and related correspondence</unittitle>
+            <abstract>Edward Groh’s handwritten list of Civil War tokens and a letter related to its donation to the ANS.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 13, Folder 7</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="http://numismatics.org/authority/groh" role="xeac:entity">Groh, Edward, 1837-1905</persname>
+            </origination>
+            <unitdate normal="1861/1865" type="inclusive">1861 - 1865</unitdate>
+            
+        </did>
+        <controlaccess>
+            <subject>Civil War tokens</subject>
+            <subject>Collectors and collecting</subject>
+            <genreform>Inventories</genreform>
+            <genreform>Correspondence</genreform>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A handwritten list of what is thought to be Edward Groh’s collection of Civil War tokens along with a letter from George Hetrich to Howland Wood offering the list to the American Numismatic Society in 1924. </p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>One of the founding members of ANS, Edward Groh was an authority on American tokens and store cards and an avid collection of rebellion tokens, or copper-heads, issued during the American Civil War, as well as a connoisseur of ancient coins. In 1900, he presented his collection of more than 5,000 civil war tokens to the ANS. He also gave the ANS his invitation to the society’s first meeting in 1858. </p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Discovered uncataloged in the rare book room, 2024. </p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Civil War token catalog and related correspondence, 1861-1865, 1924, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

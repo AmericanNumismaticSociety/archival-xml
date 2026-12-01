@@ -1,0 +1,79 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0361</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Godefroid Devreese photographs of his sculptures, 1913</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-03-16">March 16, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Godefroid Devreese photographs of his sculptures</unittitle>
+            <abstract>Images of Godefroid Devreese sculptures.
+</abstract>
+            <physloc>Rare Book Room</physloc>
+            <physdesc>
+                <extent>9 photographs</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="fre">French</language>
+            </langmaterial>
+            <origination>
+                <persname>Devreese, Godefroid (1861-1941)</persname>
+            </origination>
+            <unitdate normal="1913" type="inclusive">1913</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Nine photographs of Belgian statues by Godefroid Devreese mounted on numbered cardstock, with handwritten titles and signatures by the sculptor. Includes two images of ‘Chais’ (10x14 in.), three images of his monument to the Battle of the Golden Spurs (12x20 in.), one image of his fountain at Mont des Artes (13x16 in.), one image of a bronze bacchanale vase in Schaerback (12x20 in.), and two images of bronze chimeras in Anspach (12x20 in.). One photograph shows a man posing next to the fountain. Notes on original package said only “Gift of Mr. Devreese, photographs of statuary by him, April 28, 2013” and “Belgian monuments.”
+</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform>Photographs</genreform>
+            <subject>Marble sculptures--Belgium</subject>
+            <subject>Bronze sculptures--Belgium</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Godefroid Devreese (1861-1941) was a Belgian sculptor and medalist known for monumental sculptures and for designing over 400 medals and several Belgian francs for the Royal Belgian Mint.
+</p>
+        </bioghist>
+        <acqinfo>
+            <head>Provenance</head>
+            <p>Donated by Devreese on April 28, 1913.
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Godefroid Devreese photographs of his sculptures, 1913, Archives, American Numismatic Society.
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

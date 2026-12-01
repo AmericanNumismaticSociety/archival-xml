@@ -1,0 +1,82 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0334</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Robert Hewitt card catalog of numismatic Lincolnalia, ca 1900</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-12-31">December 31, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Robert Hewitt card catalog of numismatic Lincolnalia, circa 1900</unittitle>
+            <abstract>Robert Hewitt’s card catalog of Lincolnalia containing over six hundred descriptions of the obverse and reverse sides of coins, medals, medallions, and plaques.
+</abstract>
+            <physloc>Rare Book Room</physloc>
+            <physdesc>
+                <extent>1 box</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Hewitt, Robert Jr.</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">ca 1900</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <persname>Robert Hewitt, Jr.</persname>
+            <subject authfilenumber="sh2009120563" source="">Coins, American--Collectors and collecting</subject>
+            <subject authfilenumber="sh92000418" source="">Medals--United States</subject>
+            <genreform authfilenumber="300026612" source="aat">card catalogs</genreform>
+            <subject>Lincolnalia</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Description</head>
+            <p>Contains numbered, typed, and handwritten cards detailing the obverses and reverses of 689 medals, medallions, plaques, and coins all containing Abraham Lincoln as the subject. Included are rubbings, sketches, and descriptions detailing high-relief busts and inscriptions.
+</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Robert Hewitt Jr. was a New York City real estate investor and a notable numismatist. Hewitt began collecting coins as a young man while serving a mercantile apprenticeship and compiled a comprehensive Abraham Lincoln medal collection considered one of the greatest of its kind. In 1908 he commissioned French-American sculptor and medallist Jules Edouard Roiné to design a medal to commemorate the centennial birth of Abraham Lincoln. In addition, Hewitt founded the Circle of Friends of the Medallion in 1909 with other medal enthusiasts and produced the first privately created medal series in America. Also, Hewitt served as the corresponding secretary of the American Numismatic and Archaeological Society (now the American Numismatic Society) in 1868-1869 and second vice president in 1880-1884.
+</p>
+        </bioghist>
+        <acqinfo>
+            <head>Provenance</head>
+            
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist>
+            <head>Custodial History</head>
+            
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

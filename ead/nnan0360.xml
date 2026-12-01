@@ -1,0 +1,80 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0360</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Herbert Erlanger notes on medals, haller, and pfennigs from Nuremberg, 1981?</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-03-16">March 16, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Herbert Erlanger notes on medals, haller, and pfennigs from Nuremberg</unittitle>
+            <abstract>Herbert Erlanger notebooks on coins and medals from Nuremberg.
+</abstract>
+            <physloc>Rare Book Room</physloc>
+            <physdesc>
+                <extent>1 cubic foot (1 flat box)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="ger">German</language>
+            </langmaterial>
+            <origination>
+                <persname>Erlanger, Herbert Justin (1906-1988)</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate"> 1981?</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Notes</genreform>
+            <genreform>Photographs</genreform>
+            <genreform>Newspaper clippings</genreform>
+            
+            
+            
+            
+            
+        <subject>Coins, German--Nuremberg</subject><subject>Pfennig (coin)--Germany</subject><subject>Heller (coin)--Germany</subject><subject>Ducat (coin)--Germany</subject><subject>Medals, German</subject></controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Eleven handwritten notebooks arranged by year from 1180 to 1981 detailing medals, haller, and pfennigs from Nuremberg, Germany. Each description has a footnote detailing the item’s collection or auction house, many also showing date of appraisal and worth. Also contains an explanation of a Martin Luther token from 1817, a description of a commemorative coin for the Ludwig canals from 1845, photos of a medal from the 1631 battle of Breitenfeld, an article about a 1526 Nuremberg ducat, photos of busts on medals with no description, and an extract from a Viktur Katz book about countermarks on Nurnberg coins. 
+</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Numismatist Herbert J. Erlanger (1906-1988) was born in Nuremberg, Germany, and became an expert in the coins of that city, publishing articles on the topic in The Numismatist and other publications, and in the books Die Reichsmünzstätte in Nürnberg and Nürnberger Medaillen. Erlanger was trained as an attorney at the University of Munich, and went on to represent motion picture companies such as Warner Brothers on the world market. He became an associate member of the American Numismatic Society in 1940 and a fellow in 1941. Stationed in Germany during World War II as a lieutenant in the United States Army, he acted as a liaison between the Society and German numismatists such as Max Bernhart, director of the numismatic cabinet of the Bavarian Academy of Science and recipient of the Huntington Medal (1946).
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Herbert Erlanger notes on medals, haller, and pfennigs from Nuremberg, 1180-1981, Archives, American Numismatic Society. 
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

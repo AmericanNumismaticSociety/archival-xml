@@ -1,0 +1,64 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0393</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Certificates of honor, 1816-1951</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-07-15">July 15, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Certificates of honor</unittitle>
+            <abstract>Certificates of honor
+</abstract>
+            <physloc>Archives pamphlet--Box 21, Folder 1 and Oversize box 3</physloc>
+            <physdesc>
+                <extent>2 folders</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            <language langcode="fre">French</language><language langcode="ger">German</language></langmaterial>
+            <origination><corpname audience="internal">Various</corpname></origination>
+            <unitdate normal="1816/1951" type="inclusive">1816 - 1951</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did><scopecontent><head>Scope and Content Note</head><p>Contains original awards and certificates of high honors and inductions into societies and orders of Germany, France, Belgium, and the US. Includes: one decoration certificate for the Knights of the Belgian Lion, 1816; an honorary certificate for the Belgian commemorative cross of 1830; an award of a military medal from the French Legion of Honor with handwritten note ‘medal on exhibition’ and a letter of recognition from the French Ministry of War, 1861; a handwritten recommendation for the Royal Order of the Crown, fourth class, Hanover, 1872, and the official award of the Royal Order, 4th class, 1872; a certificate of honor from the Archduke of Saxony, 1872, with handwritten note ‘medal on exhibition’; an honor of induction to the Royal Guelphic Order, Hanover, 1863 (all honors from the Hanover court seem to be for the same individual, Georg Heye [sic]); a portrait of Matthew Duane Esq. of Lincoln’s Inn published in London, 1798; an award for The Gorgas Medal from the Association of Military Surgeons, 1948; an award certificate for the Selective Service Medal from the United States Congress; and a certificate of membership to the Institute for Ibero-American Numismatic Studies awarded to David Bullowa, 1951.  
+
+</p></scopecontent><controlaccess><genreform>Certificates</genreform><genreform>Correspondence</genreform><genreform>Illustrations</genreform><persname>Bullowa, David Marks (1912-1953)</persname><subject>National order of the legion of honour--France</subject><subject>Military cross</subject><subject>Orders, Military</subject></controlaccess>
+        <bioghist>
+            
+            
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Certificates of honor, 1816-1951, Archives, American Numismatic Society
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

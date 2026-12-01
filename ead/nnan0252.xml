@@ -1,0 +1,90 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0252</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Anonymous history and numismatic notebook</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-07-18">July 18, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Anonymous history and numismatic notebook</unittitle>
+            <abstract>A notebook of unknown origin containing notes about history and numismatics.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 8, Folder 1</physloc>
+            <physdesc>
+                <extent>1 notebook (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            <language langcode="heb">Hebrew</language>
+                <language langcode="ara">Arabic</language>
+                <language langcode="chi">Chinese</language>
+                <language langcode="jpn">Japanese</language>
+                <language langcode="grc">Greek, Ancient (to 1453)</language>
+                <language langcode="lat">Latin</language>
+                <language langcode="egy">Egyptian</language>
+            </langmaterial>
+            <origination>
+                <corpname authfilenumber="126085739" source="viaf">American Numismatic Society (1907-)</corpname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">undated</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>An anonymous notebook containing notes on physics calculations; Egyptian history and mythology; European history; Persian history; and Jewish, Islamic, Indian, Parthian, Chinese, and Japanese currency. Includes some sketches of coins and iconography.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300264354" source="aat">notebooks</genreform>
+            <subject authfilenumber="sh85101653" source="">Physics</subject>
+            <subject authfilenumber="sh85041284" source="">Egypt--History</subject>
+            <subject authfilenumber="sh85041328" source="">Egypt--Religion</subject>
+            <subject authfilenumber="sh85045687" source="">Europe--History</subject>
+            <subject authfilenumber="sh85067895" source="">Iran--History</subject>
+            <subject authfilenumber="sh85027840" source="">Jewish coins</subject>
+            <subject authfilenumber="sh85027837" source="">Islamic coins</subject>
+            <subject authfilenumber="sh93007604" source="">Coins, Parthian</subject>
+            <subject authfilenumber="sh85027818" source="">Coins, Chinese</subject>
+            <subject authfilenumber="sh85027839" source="">Coins, Japanese</subject>
+            <subject>Coins, Indian</subject>
+        </controlaccess>
+        <bioghist>
+            
+            
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Found on a shelf in the back corner of the library office (2023-03-02).</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Anonymous history and numismatic notebook, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

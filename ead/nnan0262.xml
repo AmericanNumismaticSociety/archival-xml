@@ -1,0 +1,1099 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0262</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Mark Salton papers, 1931-2020</titleproper>
+                <author>Harriet Williams</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2024-01-26">January 26, 2024</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Mark Salton papers</unittitle>
+            <abstract>Documents from Mark Salton's personal and business files, including research papers regarding medals and coins, records of purchases and sales of coins and medals, and documents relating to efforts to reclaim family property taken by the Nazis.</abstract>
+            <physloc>Archives</physloc>
+            <physdesc>
+                <extent>14 cubic feet (14 boxes)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Salton, Mark M., 1914-2005</persname>
+            </origination>
+            <unitdate normal="1931/2020" type="inclusive">1931 - 2020</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <persname>Salton, Lottie, 1924-2020</persname>
+            <genreform>Notes</genreform>
+            <genreform>Notebooks</genreform>
+            <genreform>Correspondence</genreform>
+            <genreform>Inventories</genreform>
+            <genreform>Photographs</genreform>
+            <genreform>Auction catalogs</genreform>
+            <genreform>Legal documents</genreform>
+            <genreform>Financial documents</genreform>
+            <genreform>Notebooks</genreform>
+            <corpname>Omnia Treuhandgesellschaft</corpname>
+            <subject authfilenumber="sh85027779" source="">Coin dealers</subject>
+            <subject authfilenumber="sh89001811" source="">Holocaust, Jewish (1939-1945)--Reparations</subject>
+            <subject authfilenumber="sh85027798" source="">Coins--Collectors and collecting</subject>
+        <genreform>Posters</genreform>
+            <genreform>Certificates</genreform>
+        </controlaccess>
+        <bibliography>
+            <head>Materials consulted for:</head>
+            <p>David Hill, "Schlessinger to Salton: Details of a Life Preserved in Papers," ANS Magazine 20, no. 3 (2021), 42-51.</p>
+        </bibliography>
+        <separatedmaterial>
+            <head>Separated Material</head>
+            <p>Four unannotated Salton-Schlessinger fixed price lists (FPL) #15, #16, #17, #24 to library’s FPL collection; Max Schlessinger unannotated catalog #2, two copies, one with plate inserted, to library’s FPL collection; one unannotated Salton-Schlessinger catalog of numismatic literature to FPL collection. Two posters, Salton collection, Bowdoin College 1965, to oversized Box 2; one framed certificate given to Mark Salton by the ANS on his 80th birthday in 1994 (placed with framed items in Rare Book Room).</p>
+        <p>Two silver dollars, intended by Lottie Salton to be given as a token of thanks, removed to curatorial department, accession numbers 0000.999.57589 and 0000.999.57588.</p>
+        </separatedmaterial>
+        <scopecontent>
+            <head>Scope Note</head>
+            <p>The earliest of the materials are annotated bid books of Felix Schlessinger’s auction firm. Other early items include documents of the Omnia Treuhandgesellschaft, the “trust company” the Nazis established to control or liquidate Jewish companies. In addition, the collection includes: research papers, such as Mark Salton’s notes on diverse topics, including Italian, French and German Renaissance medals, medallions, and coins; business papers relating to purchases and other personal and business financial documents relating to taxes, joint ventures, expenses, commissions, and sales; and materials documenting the Saltons’ donations of coins and money to Bowdoin College, Princeton, Harvard, Wooster, Mount Holyoke, Cornell and the American Numismatic Society. Also included is documentation relating to the buying, selling, and collecting of coins and medals.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Mark Salton was a coin dealer and collector (1914-2005). He was born as Max Schlessinger in 1914 in Frankfurt in an established Jewish coin dealer family. His father, Felix Schlessinger had his own coin dealership. The family and business moved to Berlin in 1928 to improve their business opportunities, Max/Mark attended gymnasium in Berlin, and then the Berlin School of Economics. He also completed an internship in a private bank, E.G. Kaufman. As a teenager he started attending his father’s auctions and became familiar with the numismatic world. In the early 1936 antisemitism from the rising Nazi party made Felix move his company and family to the Netherlands. Upon arriving in Amsterdam at age, Mark/Max soon set up his own coin dealership and was issuing fixed price lists. The Germans invaded the Netherlands in May 1940. In February 1941, the Nazis seized all the assets of Felix Schlessinger. Sometime in the summer of 1942, Mark/Max and a friend went into hiding with the aid of a Calvinist acquaintance in Amsterdam. A few months later Mark and his friend crossed into Belgium, then occupied France, then unoccupied France, then across the Pyrenees into Spain where he was held in a concentration camp set up by Franco. His release was engineered by the Dutch consul and he was sent on to Portugal. He worked at the Dutch embassy in Lisbon until the end of the war. Hearing of his parents’ death and his brother’s move to Palestine he decided to immigrate to the US in 1946. He moved to New York and began working at Manufacturers Hanover. He enrolled in NYU business school and got a masters in international banking. In 1948 he married Lottie Aronstein. While working at Manufacturers Hanover, Mark began publishing fixed price lists under the name Mark M. Salton/Schlessinger, but was more of a collector than a dealer. He also made efforts to recover his father’s possessions stolen by the Nazis. He did receive money from a Swiss bank settlement in 2002, but he had to buy back many of his father’s possessions.  As a collector, Mark became increasingly interested in Renaissance medals, and his and Lottie’s collection was displayed at Bowdoin Museum of Art in 1965. In 1981 Mark retired from Manufacturers Hanover and for the next 25 years he focused mostly on numismatics, collecting, and researching, and was an active member of the American Numismatic Society. He died in 2005.
+</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Lottie Salton bequest, 2021.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>Papers received in 2021 directly from the Salton estate following the death of Lottie Salton. </p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Mark Salton papers, Archives, 1931-2020, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    <dsc>
+            <c id="c_5421daf4d64ff4433d85929ce6e21f66" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 1</unittitle>
+    </did>
+                <scopecontent>
+                    <head>Contents:</head>
+                    <p>Early papers related to the confiscation of the business and inventory of Felix Schlessinger by the Nazis and Salton’s efforts to get them back.</p>
+                </scopecontent>
+<c id="c_1823ed23cd5b4d50914e3f8c3488b5ed" level="file">
+    <did>
+        <unittitle>1. Confiscation and sale of the library and stock of Felix Schlessinger 1940-1999</unittitle>
+    </did>
+
+                </c>
+            <c id="c_a89f205b653cbf8332ef44fec3e9f2e2" level="file">
+    <did>
+        <unittitle>2. Papers re liquidation of Schlessinger Company including ANS correspondence</unittitle>
+    </did>
+</c>
+                <c id="c_0cbe05819da438b41d48974b8fc6b69e" level="file">
+    <did>
+        <unittitle>3. Correspondence between Salton and Schulman 1945-51</unittitle>
+    </did>
+</c>
+            <c id="c_add738f2adabdc09da2ce3b5c5ec3921" level="file">
+    <did>
+        <unittitle>4. Correspondence re Nederlandsche Handel-Maatschappij N.V. bank account for Mark and Paul Salton 1949-62</unittitle>
+    </did>
+</c>
+                <c id="c_607faf6a8821036722b0cde21bbc693a" level="file">
+    <did>
+        <unittitle>5. Papers related to Nazi confiscation and restitution, 1943-1963</unittitle>
+    </did>
+</c>
+                <c id="c_08b869e9846bac6c80ce9421cacac7d5" level="file">
+    <did>
+        <unittitle>6. Papers related to Nazi confiscation and restitution, 1964-1975</unittitle>
+    </did>
+</c>
+                <c id="c_a6c19b4f886a98c69ec290889194ade8" level="file">
+    <did>
+        <unittitle>7. Papers related to Nazi confiscation and restitution, 1976-2003</unittitle>
+    </did>
+</c>
+                <c id="c_67c691d6d63992c6f4a4dc32da837ef4" level="file">
+    <did>
+        <unittitle>8. Correspondence between Salton and reclamation groups; Central Meldpunt Joodse Oorlogsclams and Maror, 2001</unittitle>
+    </did>
+</c>
+                <c id="c_55453aa6fcc7164a38d1c5c03287ad4d" level="file">
+    <did>
+        <unittitle>9. Royal Netherland Legation in Portugal, Medal of Honor 1946</unittitle>
+    </did>
+</c>
+                <c id="c_159870431248f59af6e9b0faf4d952ab" level="file">
+    <did>
+        <unittitle>10. Numismatic correspondence 1960-1970s</unittitle>
+    </did>
+</c>
+                <c id="c_135743f6ead8b032d5d22d2ea4d52732" level="file">
+    <did>
+        <unittitle>11. Numismatic correspondence 1980s</unittitle>
+    </did>
+</c>
+                <c id="c_74c91203fe4ed233435cca1f6c543b60" level="file">
+    <did>
+        <unittitle>12. Numismatic correspondence 1990s</unittitle>
+    </did>
+</c>
+                <c id="c_ae2688f0252e89952d5e1fcc58b4f30a" level="file">
+    <did>
+        <unittitle>13. Numismatic correspondence 1990s-2000s</unittitle>
+    </did>
+</c>
+                <c id="c_05a81856cc8d5bc061c52a704d1ac99f" level="file">
+    <did>
+        <unittitle>14. Membership certificates</unittitle>
+    </did>
+</c>
+                <c id="c_4f07879280a8a01b1447568089eaab78" level="file">
+    <did>
+        <unittitle>15. German real estate 2000s</unittitle>
+    </did>
+</c>
+                <c id="c_d3c1d3b413bf90380d4721e68ab6cc9f" level="file">
+    <did>
+        <unittitle>16. Sunheimer estate (Salton as executor) 1970-1980</unittitle>
+    </did>
+</c>
+            
+            </c>
+        <c id="c_7745707bf6082d9b3e4dd47793bdb913" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 2</unittitle>
+    </did>
+                <scopecontent>
+                    <head>Contents:</head>
+                    <p>Documents related to the purchase of coins and medals made by Mark Salton.</p>
+                </scopecontent>
+<c id="c_37b757568b9b90333f3a67df9c150270" level="file">
+    <did>
+        <unittitle>1. King Farouk sale, 1954</unittitle>
+    </did>
+</c>
+                <c id="c_833a1a16cab215cd3e75ed71aaaa7183" level="file">
+    <did>
+        <unittitle>2. Purchases: 1948-50</unittitle>
+    </did>
+</c>
+            <c id="c_d2b3f9d9f0434181fadebc490cf98efe" level="file">
+    <did>
+        <unittitle>3. Purchases: 1951</unittitle>
+    </did>
+</c>
+                <c id="c_f2e89b1c80303c332e5c2a06f9a84a62" level="file">
+    <did>
+        <unittitle>4. Purchases: 1952</unittitle>
+    </did>
+</c>
+                <c id="c_8ae9d79611ec972c717eff0470d0420f" level="file">
+    <did>
+        <unittitle>5. Purchases: 1953</unittitle>
+    </did>
+</c>
+                <c id="c_5b4dece8dc021e8fba762304d4b41f8c" level="file">
+    <did>
+        <unittitle>6. Purchases: 1954-55</unittitle>
+    </did>
+</c>
+                <c id="c_8a067045fe1cdfc52962efb8be7d66e3" level="file">
+    <did>
+        <unittitle>7. Purchases: 1956</unittitle>
+    </did>
+</c>
+                <c id="c_ed3c9e6a55db44a64cd1b7184f47b6b0" level="file">
+    <did>
+        <unittitle>8. Purchases: 1957</unittitle>
+    </did>
+</c>
+                <c id="c_b94533740e3ae031b1c11f040b8ca854" level="file">
+    <did>
+        <unittitle>9. Purchases: 1958</unittitle>
+    </did>
+</c>
+                <c id="c_1cddd17fd2a134686589918a7dd2e80d" level="file">
+    <did>
+        <unittitle>10. Purchases: 1959</unittitle>
+    </did>
+</c>
+                <c id="c_fd513aa361c67ee58034edca5a2abac2" level="file">
+    <did>
+        <unittitle>11. Purchases: 1960-61</unittitle>
+    </did>
+</c>
+                <c id="c_ccd569b7c5515beb001fd5e50b193f25" level="file">
+    <did>
+        <unittitle>12. Purchases: 1961 cont.</unittitle>
+    </did>
+</c>
+                <c id="c_a87ab7216b5eaa189fcc3ddda71cc566" level="file">
+    <did>
+        <unittitle>13. Purchases: 1962</unittitle>
+    </did>
+</c>
+                <c id="c_6eb6eff8923152732b43d6816fe88105" level="file">
+    <did>
+        <unittitle>14. Purchases: 1963</unittitle>
+    </did>
+</c>
+                <c id="c_80597df38dd0c7cbd7873a70ef2055fa" level="file">
+    <did>
+        <unittitle>15. Purchases: 1964</unittitle>
+    </did>
+</c>
+                <c id="c_3a5d77e42b7acf605c299826b20db2ad" level="file">
+    <did>
+        <unittitle>16. Purchases: 1965</unittitle>
+    </did>
+</c>
+                <c id="c_18ae3c157152eddf720bd7a2c60e6cf5" level="file">
+    <did>
+        <unittitle>17. Purchases: 1966-69</unittitle>
+    </did>
+</c>
+                <c id="c_33b87e998f8b0b6cb079d7cd6d1d933b" level="file">
+    <did>
+        <unittitle>18. Inventory 1958-1977</unittitle>
+    </did>
+</c>
+            <c id="c_19f69c100539eb45c6f2caeb7a74db7f" level="file">
+    <did>
+        <unittitle>19. Business cards, tickets</unittitle>
+    </did>
+</c>
+            </c>
+        <c id="c_bcba44ab59b88468baf927d1fd31e394" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 3</unittitle>
+    </did>
+                <scopecontent>
+                    <head>Contents:</head>
+                    <note>
+                        <p>Documents related to purchases and other personal and business financial documents, including taxes, joint ventures, expenses, commissions and sales. </p>
+                    </note>
+                </scopecontent>
+<c id="c_ae9650eb6b8d642364efae31a940db4e" level="file">
+    <did>
+        <unittitle>1.Purchases: 1970-72</unittitle>
+    </did>
+</c>
+                <c id="c_03a5f7ec6c8143687dc2f5c633c6a007" level="file">
+    <did>
+        <unittitle>2. Purchases: 1973-75</unittitle>
+    </did>
+</c>
+                <c id="c_036b148693d03fac9dcfcf52d4d36b2e" level="file">
+    <did>
+        <unittitle>3. Purchases: 1976-79</unittitle>
+    </did>
+</c>
+                <c id="c_9d9b51272fd7db21b0853937b62785fd" level="file">
+    <did>
+        <unittitle>4. Purchases: 1980-82</unittitle>
+    </did>
+</c>
+                <c id="c_e25f9b8dc2b9ece6f8d4b5d000774a9a" level="file">
+    <did>
+        <unittitle>5. Purchases: 1983-89</unittitle>
+    </did>
+</c>
+                <c id="c_35f5852160975f02ce0663e6c19a8070" level="file">
+    <did>
+        <unittitle>6. Purchases: 1990s</unittitle>
+    </did>
+</c>
+                <c id="c_0ba87e5bc2f5a03bc38b95a23b24b692" level="file">
+    <did>
+        <unittitle>7. Purchases: 2000s</unittitle>
+    </did>
+</c>
+                <c id="c_38b67c6e311e2b96268819df49de1ee8" level="file">
+    <did>
+        <unittitle>8. Auction notes</unittitle>
+    </did>
+</c>
+                <c id="c_5082c6f1dd43f09be783c337f34a6908" level="file">
+    <did>
+        <unittitle>9. Insurance policies 1950s</unittitle>
+    </did>
+</c>
+                <c id="c_c1e7e5d39f52375ad442b7b1b8c4c301" level="file">
+    <did>
+        <unittitle>10. Tax information 1980s</unittitle>
+    </did>
+</c>
+                <c id="c_ad7e8aec1b2407ed90f39d5ba89f8405" level="file">
+    <did>
+        <unittitle> 11. Taxes, German 2013</unittitle>
+    </did>
+</c>
+                <c id="c_0d970b81aafff33eeb3a7989bcb2edd2" level="file">
+    <did>
+        <unittitle>12. Taxes miscellaneous</unittitle>
+    </did>
+</c>
+                <c id="c_a3e3478e868b5f2cb56fa2d3f90e434b" level="file">
+    <did>
+        <unittitle>13. Ledger books, 1950s, 1960s, 1970s</unittitle>
+    </did>
+</c>
+                <c id="c_bf2e2bd89e1e1e38093363ebb43ed05c" level="file">
+    <did>
+        <unittitle>14. Check stubs, 1962-66</unittitle>
+    </did>
+</c>
+                <c id="c_a341cfb430801af4b241c9ae8fb2a2e3" level="file">
+    <did>
+        <unittitle>15. Expenses: 1962</unittitle>
+    </did>
+</c>
+                <c id="c_d1971084364fcde802d08ae78f202ff0" level="file">
+    <did>
+        <unittitle>16. Expenses: 1963-64</unittitle>
+    </did>
+</c>
+                <c id="c_9cb27d4db75a0c1ada4445c583e7f58a" level="file">
+    <did>
+        <unittitle>17. Expenses: 1966-71</unittitle>
+    </did>
+</c>
+                <c id="c_d7037e33695932346e8ec1aa7b67fb85" level="file">
+    <did>
+        <unittitle>18. Expenses: 1972-78</unittitle>
+    </did>
+</c>
+                <c id="c_a3c33b5afbdfd117ed337289cd641561" level="file">
+    <did>
+        <unittitle>19. Gulla correspondence/ partnership 1963-64</unittitle>
+    </did>
+</c>
+                <c id="c_04a98ba020057a9cc7347f064c8fa5c1" level="file">
+    <did>
+        <unittitle>20. Falco joint venture, 1963</unittitle>
+    </did>
+</c>
+                <c id="c_b4e17f366b9c2015f15a3d21fdf30ad1" level="file">
+    <did>
+        <unittitle>21. Commissions: 1954-55</unittitle>
+    </did>
+</c>
+                <c id="c_9d8638c1e38f61668b3d2a97d67ac418" level="file">
+    <did>
+        <unittitle>22. Commissions: 1963-64</unittitle>
+    </did>
+</c>
+                <c id="c_2c4232ab4a393e53a147af58c18994d5" level="file">
+    <did>
+        <unittitle>23. Commissions: 1965</unittitle>
+    </did>
+</c>
+                <c id="c_ef370bc8d71c1de5d8eef0d196fa6dff" level="file">
+    <did>
+        <unittitle>24. Sales: 1949</unittitle>
+    </did>
+</c>
+                <c id="c_965a9de3fb024c147d0e60c06d17843b" level="file">
+    <did>
+        <unittitle>25. Sales: 1962</unittitle>
+    </did>
+</c>
+                <c id="c_95b7711f602eb8db5c56faf07a41a99f" level="file">
+    <did>
+        <unittitle>26. Sales: 1963</unittitle>
+    </did>
+</c>
+                <c id="c_88d7a1c45d41169a57614b13208295b0" level="file">
+    <did>
+        <unittitle>27. Sales: 1964</unittitle>
+    </did>
+</c>
+                <c id="c_06fd63cf88124661095eac35b25621a6" level="file">
+    <did>
+        <unittitle>28. Sales: 1965</unittitle>
+    </did>
+</c>
+                <c id="c_d7d27ca24a10574c4d9d548c659a5e39" level="file">
+    <did>
+        <unittitle>29.  Sales: 1966-1969</unittitle>
+    </did>
+</c>
+                <c id="c_53ae2044d7243c7ef2c6cc1a07736f01" level="file">
+    <did>
+        <unittitle>30. Superior Stamp sale, 1972</unittitle>
+    </did>
+</c>
+            <c id="c_14b5efc50aa1505aa6b56898b9d8e149" level="file">
+    <did>
+        <unittitle>31. Sale of autographs 1990-2010</unittitle>
+    </did>
+</c>
+            </c>
+            <c id="c_157e1898ea67dad424796b800de4df24" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 4</unittitle>
+    </did>
+                <scopecontent>
+                    <head>Contents:</head>
+                    <note>
+                        <p>Writings and research materials</p>
+                    </note>
+                </scopecontent>
+<c id="c_a36cca66bb3173b8a1939f1dbc4c6efa" level="file">
+    <did>
+        <unittitle>1. Salton’s master's thesis for NYU MBA, “The Financing of the Italian South,” 1966</unittitle>
+    </did>
+</c>
+                <c id="c_ba5b380f0a413b857adc96f68b8e9022" level="file">
+    <did>
+        <unittitle>2. Draft copy of Salton’s “Medals and Coins of Leone Leoni”</unittitle>
+    </did>
+</c>
+                <c id="c_9063402cebaa2afd745076eaad32f265" level="file">
+    <did>
+        <unittitle>3. Latin American Coin display at Manufacturers Hanover Bank, 1</unittitle>
+    </did>
+</c>
+                <c id="c_c5de91cfd676caf7115519fd14e7dea3" level="file">
+    <did>
+        <unittitle>4. E. Wronker inventory of medals</unittitle>
+    </did>
+</c>
+                <c id="c_fbe974565f493b6edee5449822fc6745" level="file">
+    <did>
+        <unittitle>5. Articles on coins and medals</unittitle>
+    </did>
+</c>
+                <c id="c_beab85bb70fa06db9c0dccf144ac12c5" level="file">
+    <did>
+        <unittitle>6. Notes and correspondence on Italian Renaissance medals</unittitle>
+    </did>
+</c>
+                <c id="c_ddd4bd4bbeddf30cc3a9b72a4ff924d9" level="file">
+    <did>
+        <unittitle>7. Miscellaneous notes</unittitle>
+    </did>
+</c>
+                <c id="c_931681519e729b8fcde5baea2bd6ad28" level="file">
+    <did>
+        <unittitle>8. Exhibition/museum loans</unittitle>
+    </did>
+</c>
+                <c id="c_5f0cb79992df82cad35cb39b49bccf5a" level="file">
+    <did>
+        <unittitle>9. Publications by Salton</unittitle>
+    </did>
+</c>
+                <c id="c_a84e7ea5eb0fc998e3a5b422a86b8502" level="file">
+    <did>
+        <unittitle>10. Salton’s contribution to the Dictionary of Art, 1980s-1993</unittitle>
+    </did>
+</c>
+                <c id="c_d6a0d90c3771482bf182dc5131ba77fd" level="file">
+    <did>
+        <unittitle>11. Salton’s contribution to the Dictionary of Art, 1994-2003</unittitle>
+    </did>
+</c>
+                <c id="c_5f2df75452fa7074fafea6a5f711741d" level="file">
+    <did>
+        <unittitle>12. Lottie Salton’s notes/thank yous re coins</unittitle>
+    </did>
+</c>
+                <c id="c_2b5635d495117b12fa6f13738b377a25" level="file">
+    <did>
+        <unittitle>13. Medal collection notes: Cromwell medal, Golden Bulla of Charles IV, Moses medal, Lincoln medal.</unittitle>
+    </did>
+</c>
+                <c id="c_067d37fce2bc1b37bde693f0c7ffd9c9" level="file">
+    <did>
+        <unittitle>14. Medal collection notes cont.: Phillip II, Venetian Gold Bulla</unittitle>
+    </did>
+</c>
+                <c id="c_c39122418466bf5916355aafafb2a127" level="file">
+    <did>
+        <unittitle>15. Exhibit at the Frick and National Gallery, “Renaissance Portrait Medals” 1992</unittitle>
+    </did>
+</c>
+                <c id="c_d0a033f2fcd03b94e344fdf0a23b026a" level="file">
+    <did>
+        <unittitle>16. Correspondence re coins owned by Salton 1990s</unittitle>
+    </did>
+</c>
+                <c id="c_86f0bc05a01b6f1004bcfd6ad3070012" level="file">
+    <did>
+        <unittitle>17. Insotta medal</unittitle>
+    </did>
+</c>
+                <c id="c_15bf1c154b659baf8d024fa2c6eec1ef" level="file">
+    <did>
+        <unittitle>18. Correspondence re Amphora(s), 1959</unittitle>
+    </did>
+</c>
+                <c id="c_e847583a46b977e136a0da43f2b87826" level="file">
+    <did>
+        <unittitle>19. Personal inventory, undated</unittitle>
+    </did>
+</c>
+                <c id="c_cfca92d525c6eb8f9a616aec092ba1d1" level="file">
+    <did>
+        <unittitle>20. Living room items/inventory</unittitle>
+    </did>
+</c>
+                <c id="c_c1d867c78182d964048621685684acad" level="file">
+    <did>
+        <unittitle>21. Provenance materials</unittitle>
+    </did>
+</c>
+                <c id="c_a8d433de7e7ea8788de7595d7b12befb" level="file">
+    <did>
+        <unittitle>22. 23. Write up of plaquettes and plaques</unittitle>
+    </did>
+</c>
+                <c id="c_de660d02cf0ea2722db336ea6335a4b7" level="file">
+    <did>
+        <unittitle>23. Research on Islamic coins</unittitle>
+    </did>
+</c>
+                <c id="c_8455504521097bf521ef07da24285e1a" level="file">
+    <did>
+        <unittitle>24. Notes on French portrait medals and Pisanello Paleologus medal</unittitle>
+    </did>
+</c>
+                <c id="c_9f4cdfc56352c102ae3f2db6ec707d03" level="file">
+    <did>
+        <unittitle>25. Research on German and French medals</unittitle>
+    </did>
+</c>
+                <c id="c_a957d04e992265959442a288da8adb50" level="file">
+    <did>
+        <unittitle>26. Research on Italian medals</unittitle>
+    </did>
+</c>
+                <c id="c_529238b678ecf2325601da56cd76799a" level="file">
+    <did>
+        <unittitle>27. Miscellaneous research and articles. </unittitle>
+    </did>
+</c>
+            <c id="c_7b5d2471371012b73390b6b58545b3b9" level="file">
+    <did>
+        <unittitle>28. Roman Marble head</unittitle>
+    </did>
+</c>
+                <c id="c_1cb9764b72c293e05a0e35170f7ab871" level="file">
+    <did>
+        <unittitle>Lists and notes on Salton's collection</unittitle>
+    </did>
+</c>
+            </c>
+            <c id="c_3b631755f0c466706f94f5b31676bece" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 5</unittitle>
+    </did>
+                <scopecontent>
+                    <head>Contents:</head>
+                    
+                <p>Papers relating to research and Salton’s donations of coins and money to various institutions. </p>
+                </scopecontent>
+
+                
+                
+                
+                
+                
+                
+                <c id="c_ee52203757eaa1d8ef59c5d18f595d1b" level="file">
+    <did>
+        <unittitle>1. Articles by Waldman</unittitle>
+    </did>
+</c>
+                <c id="c_87289f96ef751d62d44b4db70ec595ae" level="file">
+    <did>
+        <unittitle>2. Research: Mola</unittitle>
+    </did>
+</c>
+                <c id="c_19d066bdbfd00c4634d4440e480ac3d1" level="file">
+    <did>
+        <unittitle>3. Research: Talpa medal 1990s</unittitle>
+    </did>
+</c>
+                <c id="c_00068bd3ab3fc3304fc1a99e28624d12" level="file">
+    <did>
+        <unittitle>4. Research:  Lehre 1980s-1990s</unittitle>
+    </did>
+</c>
+                <c id="c_82c78d25a22e17a9fe11b570c7b87c33" level="file">
+    <did>
+        <unittitle>5. Research:  Rudulf II</unittitle>
+    </did>
+</c>
+                <c id="c_96c6e2e4d40ea56a430aa0c9564621a7" level="file">
+    <did>
+        <unittitle>6. Research:  Wax medallion</unittitle>
+    </did>
+</c>
+                <c id="c_577cd114d00710a894728decabe1be98" level="file">
+    <did>
+        <unittitle>7. Research: Granvella</unittitle>
+    </did>
+</c>
+                <c id="c_b35675b2d26021edfb9ae852af3900d7" level="file">
+    <did>
+        <unittitle>8. Research: Croce on FERT, 1990s</unittitle>
+    </did>
+</c>
+                <c id="c_6ffe47ce9f43172d62ca2dd0134249ba" level="file">
+    <did>
+        <unittitle>9. Research: Leoni</unittitle>
+    </did>
+</c>
+                <c id="c_b8bd5beb8c82db19f203b3af7168bae0" level="file">
+    <did>
+        <unittitle>10. Research: Bronze medal Constantius II, 1980s</unittitle>
+    </did>
+</c>
+                <c id="c_773098cb38aa324e9367e450a360fecc" level="file">
+    <did>
+        <unittitle>11. Research:  Schwartz correspondence and research on intaglios, 1980s</unittitle>
+    </did>
+</c>
+                <c id="c_435af0348c1343011f27b7b416b43091" level="file">
+    <did>
+        <unittitle>12. Salton’s notebook of the provenance of diverse coins and medals (from his own collection?), handwritten</unittitle>
+    </did>
+</c>
+                <c id="c_da3fe6206fe979b11d68ee7b87947460" level="file">
+    <did>
+        <unittitle>13. Salton’s notebook of the provenance of roman coins, handwritten</unittitle>
+    </did>
+</c>
+                <c id="c_ed21a045d0c66a846cf791c28e8d28de" level="file">
+    <did>
+        <unittitle>14. Salton’s notebook of the provenance of English silver coins, handwritten</unittitle>
+    </did>
+</c>
+                <c id="c_f0aaf0947911b16598676aa655f043ac" level="file">
+    <did>
+        <unittitle>15. Booklet: notes on Russian coins, Pansner, Mayer &amp; Plage</unittitle>
+    </did>
+</c>
+                
+            <c id="c_6e0ce9dbcd75e47ce1a67cb8b8daa491" level="file">
+    <did>
+        <unittitle>16.  Coin donations: Wooster Art Museum </unittitle>
+    </did>
+</c>
+                <c id="c_bdb081dc4591d266679ae3b3a1c92fdb" level="file">
+    <did>
+        <unittitle>17. Coin donations: Newark Art Museum</unittitle>
+    </did>
+</c>
+                <c id="c_aeb4888bc96c521a427c1df053d4cf58" level="file">
+    <did>
+        <unittitle>18.  Coin donations : Mount Holyoke</unittitle>
+    </did>
+</c>
+                <c id="c_c94fa560bd03c2ac35a105835de3646a" level="file">
+    <did>
+        <unittitle>19.  Coin donations: Harvard</unittitle>
+    </did>
+</c>
+                <c id="c_a93a65372b4af18f05d790bf42c183ff" level="file">
+    <did>
+        <unittitle>20. Coin donations: Cornell</unittitle>
+    </did>
+</c>
+                <c id="c_1d02e9a0d5ba1274530faf816a4044a3" level="file">
+    <did>
+        <unittitle>21. Coin donations: Princeton 1990-1996</unittitle>
+    </did>
+</c>
+                <c id="c_5be846becca2bc1a0ff394d342e227f1" level="file">
+    <did>
+        <unittitle>22. Coin donations: Princeton, 1997-2000</unittitle>
+    </did>
+</c>
+                <c id="c_dc4b8257313ccc4239988a48967390be" level="file">
+    <did>
+        <unittitle>23. Bound notebook, notes on Hill’s Italian renaissance medals, and Habitch’s notes on Italian medals, with F Schlesinger and Salton personal stamps. </unittitle>
+    </did>
+</c>
+            </c>
+            <c id="c_582dcfd48e9c62f155cc95dba101b56a" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 6</unittitle>
+    </did>
+                <scopecontent>
+                    <head>Contents:</head>
+                    <p>Papers relating to Salton’s donations of coins and money to Bowdoin College and the American Numismatic Society </p>
+                </scopecontent>
+<c id="c_c340ca3ca4bf333adb9d37f7cc9a1321" level="file">
+    <did>
+        <unittitle>1. Publicity and correspondence for Bowdoin Exhibit, 1965-1974</unittitle>
+    </did>
+</c>
+                <c id="c_fcb966318dafd51628086f971d95ff2e" level="file">
+    <did>
+        <unittitle>2. Bowdoin correspondence re catalog of 1969</unittitle>
+    </did>
+</c>
+                <c id="c_c2a347c7a96ba8d4bd9ad89187de27df" level="file">
+    <did>
+        <unittitle>3. Photos of renaissance medals and plaquettes probably for Bowdoin exhibit</unittitle>
+    </did>
+</c>
+                <c id="c_734242e6c8db11dff5a073b82ff07369" level="file">
+    <did>
+        <unittitle>4. 2 copies of catalog of “The Salton Collection: Renaissance and Baroque Medals and Plaquettes” at Bowdoin Museum of Art, 1969.</unittitle>
+    </did>
+</c>
+                <c id="c_12743ccb5e220932f699033804e52214" level="file">
+    <did>
+        <unittitle>5. Bowdoin donations 1980s</unittitle>
+    </did>
+</c>
+                <c id="c_48865f4718fcef1271dbefc76a233e71" level="file">
+    <did>
+        <unittitle>6. Bowdoin donations 1990s</unittitle>
+    </did>
+</c>
+                <c id="c_bc2ff751e872a8f7484f16f9c404675e" level="file">
+    <did>
+        <unittitle>7. Cologne Guldener 1512, donated to ANS</unittitle>
+    </did>
+</c>
+                <c id="c_ceadf28f362b4dd86ee10a7f27a55626" level="file">
+    <did>
+        <unittitle>8. Appraisals for ANS coin donations 1978</unittitle>
+    </did>
+</c>
+                <c id="c_93ae9181432d8aed4bfd27329897375b" level="file">
+    <did>
+        <unittitle>9. ANS coin donations and supporting documents for tax years 1982, 1983</unittitle>
+    </did>
+</c>
+                <c id="c_0edf44647a82a41c586c0c11c4132229" level="file">
+    <did>
+        <unittitle>10. ANS coin donations and supporting documents regarding value 1983</unittitle>
+    </did>
+</c>
+                <c id="c_9cf290894060e62628aa5131204463df" level="file">
+    <did>
+        <unittitle>11. ANS donations 1986</unittitle>
+    </did>
+</c>
+                <c id="c_4124ba5b633f011d38e90cdf176e48b1" level="file">
+    <did>
+        <unittitle>12. ANS and SUNY Purchase donations 1987</unittitle>
+    </did>
+</c>
+                <c id="c_24adf71a641a884616a2209b25791e34" level="file">
+    <did>
+        <unittitle>13. ANS donations 1988</unittitle>
+    </did>
+</c>
+                <c id="c_d000ba242f92e2442d8c2179cc282f42" level="file">
+    <did>
+        <unittitle>14. ANS donations 1989</unittitle>
+    </did>
+</c>
+                <c id="c_a024f89abdca95a639a6775033f49bf2" level="file">
+    <did>
+        <unittitle>15. ANS donations 1990-91</unittitle>
+    </did>
+</c>
+                <c id="c_5843245d8f11121ccc104109f9ed68b3" level="file">
+    <did>
+        <unittitle>16. ANS donations 1993-98</unittitle>
+    </did>
+</c>
+                <c id="c_0e5018153c505bf9b62ff8384bcd3d71" level="file">
+    <did>
+        <unittitle>17. ANS donations 2000s</unittitle>
+    </did>
+</c>
+                <c id="c_932045dbee1de6c72a373c190f9d27c4" level="file">
+    <did>
+        <unittitle>18. ANS coin inventory 1980s and lists of coins missing from collection </unittitle>
+    </did>
+</c>
+                <c id="c_e15a13e4c699653e0df5095a92f432c8" level="file">
+    <did>
+        <unittitle>19. ANS coin inventory and lists of coins missing from collection (cont.)</unittitle>
+    </did>
+</c>
+                <c id="c_e09c97b0189040c87c1d393d590fdd96" level="file">
+    <did>
+        <unittitle>20. ANS coin inventory and lists of coins missing from collection (cont.)</unittitle>
+    </did>
+</c>
+                <c id="c_2695b51f497a69b4004679614957abf8" level="file">
+    <did>
+        <unittitle>21. Huntington Award papers, 1990s</unittitle>
+    </did>
+</c>
+            </c>
+            <c id="c_0c775e4c312aa09ca3b8fd744f7aed0d" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 7</unittitle>
+    </did>
+                <scopecontent>
+                    <head>Contents:</head>
+                    <p>Photographs, slides, pictures, and plates of coins and medals.</p>
+                </scopecontent>
+</c>
+            <c id="c_a627b31bec97b79c78096bf56eeafea4" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 8</unittitle>
+    </did>
+                <scopecontent>
+                    <head>Contents:</head>
+                    <p>Five card file boxes</p>
+                </scopecontent>
+<c id="c_87c408eb3ad77053b7b419c538edd96c" level="item">
+    <did>
+        <unittitle>Card file box 1: “Books, catalogues, medals”</unittitle>
+    </did>
+</c>
+                <c id="c_e41c0d66832721563e2b64812aa2894b" level="item">
+    <did>
+        <unittitle>Card file box 2: Salton’s rolodex of business cards, addresses and phone numbers</unittitle>
+    </did>
+</c>
+                <c id="c_849c7b90674c8abd9a91382df763b8df" level="item">
+    <did>
+        <unittitle>Card file box “N”: coin notes by country</unittitle>
+    </did>
+</c>
+                <c id="c_9f54e3183b19bcfb86490f5afe8f91a1" level="item">
+    <did>
+        <unittitle>Card file box “AR”: coin notes by country</unittitle>
+    </did>
+</c>
+            <c id="c_5caab253e5892559a3843b3eb8bd4792" level="item">
+    <did>
+        <unittitle>Card file box "Ancient"</unittitle>
+    
+    </did>
+</c></c>
+            <c id="c_2b27ccbdde39ff06cc510960dba18f46" level="otherlevel" otherlevel="Container ">
+    <did>
+        <unittitle>Box 9</unittitle>
+    </did>
+                <scopecontent>
+                    <head>Contents:</head>
+                    <p>Catalogs, bid books, and fixed price lists of Felix Schlessinger, Max Schlessinger, Mark Salton-Schlessinger, and Shulman companies. Some are annotated and some are not. </p>
+                </scopecontent>
+<c id="c_305ba4340e7042ad90ca6c07e539e4bd" level="file">
+    <did>
+        <unittitle>1.	Felix Schlessinger’s FPLs (Berlin and Amsterdam) duplicates and unannotated, 1928 1939, includes Berliner Munzverkehr, Nummer 1: July 1928, Nummer 2 : December 1928, Nummer 3: August 1929,Nummer 4: August 1929, Nummer 5: December 1929, Nummer 6: July 1930, Nummer 7: December 1930,  Nummer 8: April 1931, Nummer 10: September 1931, Nummer 12: May 1932 (2 copies), Nummer 14: 1933, Nummer 16: 1934, and Felix Schlessinger , Numismate,  Liste 4: 1936 (Amsterdam), Liste 5: 1937, Liste 6: 1937, Liste 8: 1938, Liste 11: 1938, Liste 13:1939.</unittitle>
+    </did>
+                    
+                    <note>
+                        <p>Books on Lottie Salton's hometown in Germany: Wir waren Nachbarn: Spuren jüdischen Lebens in der Stadt Wünnenberg (2 copies); We Were Neighbors: Traces of Jewish Life in the City of Wünnenberg (1 copy), 2014, Editor Gertrud Tolle. </p>
+                    </note>
+                    <note>
+                        <p>Origins of the German coin trade: the Hamburger and Schlessinger families, published by Stacks &amp; Bowers, 2022</p>
+                    </note>
+                    <note>
+                        <p>Felix Schlessinger’s FPLs (Berlin and Amsterdam) duplicates and unannotated, 1928-1939, includes Nummer 1: July 1928, Nummer 2 : December 1928, Nummer 3: August 1929,Nummer 4: August 1929, Nummer 5: December 1929, Nummer 6: July 1930, Nummer 7: December 1930,  Nummer 8: April 1931, Nummer 10: September 1931, Nummer 12: May 1932 (2 copies), Nummer 14: 1933, Nummer 16: 1934, Liste 4: 1936 (Amsterdam), Liste 5: 1937, Liste 6: 1937, Liste 8: 1938, Liste 11: 1938, Liste 13:1939.</p>
+                    </note>
+                    <note>
+                        <p>Max Schlessinger’s FPLS (Amsterdam, New York) duplicates and unannotated, Liste 1: 1936, Bulletin 30: 1960. </p>
+                    </note>
+                    <note>
+                        <p>Mark Salton-Schlessinger Auction Catalogs (New York) duplicates and unannotated, No. 18: October 18, 1952, No. 19: February 17, 1953, No. 20: February 2nd 1954, No. 21: October 5th, 1954, No. XXII: February 28th, 1955, No. XXIII: November 22, 1955.</p>
+                    </note>
+                    <note>
+                        <p>Felix Schlessinger catalog March 31, 1930, duplicate and unannotated</p>
+                    </note>
+                    <note>
+                        <p>3 Hans Schulman catalogs: May 20-21, 1966: in two volumes, March 19-21, 1968: with letters regarding sale of lot 89, a Regensburg coin from Mark Salton, February 6-8, 1969, duplicates and unannotated.</p>
+                    </note>
+                    <note>
+                        <p>Mark Salton -Schlessinger FPLS (small booklets approximately 20 pages, annotated): list 15 (2 copies), list 16, list 17, list 24: winter 1956, list 25: winter 1957/58 (2 copies), list 27: fall 1958, list 28: spring 1959, list 29: winter 1959, list 30: winter 1960/61, 4 page pamphlet with handwritten note “31, 1961”, list 33: winter 1961/62,.</p>
+                    </note>
+                    <note>
+                        <p>FPLS “Coins of Bible Days” undated with note 4/9/57, annotated, 2 copies and no mention of Salton/ Schlesinger.</p>
+                    </note>
+                    <note>
+                        <p>Mark Salton -Schlessinger FPLS for South American, Hispanic and Spanish coins (1 page, double sided, in Spanish, annotated) undated “from the Potosi mint”/De la ceca de Potosi, undated including gold Hispanic and South American coins, roman gold coins and medals of Charles V., undated including South American gold and silver coins, August 1954, June 1955, March 1956 (2 copies), No. 46: 1957 (2 copies), No. 47: 1957 (2 copies), No. 48/1958 (2 copies).</p>
+                    </note>
+                    <note>
+                        <p>Mark Salton -Schlessinger FPLS for Numismatic literature, annotated, undated 1 page/ 2 sided, 1958 list (3 copies).</p>
+                    </note>
+                    <note>
+                        <p>7 Hans Schulman catalogs, annotated: King Farouk sale -February 4, 1950, March 23-24, 1956, MANA 7th convention sale - October 23-24, 1959, February 4-6, 1960,  Acosta y Lara universal sale - March 18-19, 1960, February 16-18, 1961, Atomic collection _ June 20-23, 1961. </p>
+                    </note>
+                    <note>
+                        <p>Mark Salton- Schlessinger auction catalogs, annotated: Empire State Numismatic Association sale - October 18, 1952, Mail bid sale -February 17, 1953, Mail auction sale -October 5, 1954 (2 copies), Mail auction sale XXII- February 28, 1955 (3 copies), Mail auction sale XXIII- November 22, 1955 (2 copies). </p>
+                    </note>
+                    
+
+                </c>
+            <c id="c_250cff2d47e76ba3618fb07c953a4f8d" level="file">
+    <did>
+        <unittitle>2.	Max Schlessinger’s FPLS (Amsterdam, New York) duplicates and unannotated, Liste 1: 1936, Mark Salton-Schlessinger FPL Bulletin 30: 1960. </unittitle>
+    </did>
+</c>
+                <c id="c_8e914549bf819347f7fe235a236dc85b" level="file">
+    <did>
+        <unittitle>3.	Mark Salton-Schlessinger Auction Catalogs (New York) duplicates and unannotated, No. 18: October 18, 1952, No. 19: February 17, 1953, No. 20: February 2nd 1954, No. 21: October 5th, 1954, No. XXII: February 28th, 1955, No. XXIII: November 22, 1955. 	Felix Schlessinger catalog March 31, 1930, duplicate and unannotated.</unittitle>
+    </did>
+</c>
+                <c id="c_4e44674c6995e7c56a5d740d5b2b4ade" level="file">
+    <did>
+        <unittitle>4.	Hans Schulman catalogs: May 20-21, 1966: in two volumes, March 19-21, 1968: with letters regarding sale of lot 89, a Regensburg coin from Mark Salton, February 6-8, 1969, duplicates and unannotated.</unittitle>
+    </did>
+</c>
+                <c id="c_b8f88aadc09beab4e64d35800b9ebf3e" level="file">
+    <did>
+        <unittitle>5.	Mark Salton -Schlessinger FPLS (small booklets approximately 20 pages, annotated): list 15 (2 copies), list 16, list 17, list 24: winter 1956, list 25: winter 1957/58 (2 copies), list 27: fall 1958, list 28: spring 1959, list 29: winter 1959, list 30: winter 1960/61, 4 page pamphlet with handwritten note “31, 1961”, list 33: winter 1961/62,.</unittitle>
+    </did>
+</c>
+                <c id="c_bce91b8d280738b1981dd1e94943476f" level="file">
+    <did>
+        <unittitle>6.	FPLS “Coins of Bible Days” undated with note 4/9/57, annotated, 2 copies and no mention of Salton/ Schlesinger.</unittitle>
+    </did>
+</c>
+                <c id="c_067abcb427c919d84e842dce07bf586d" level="file">
+    <did>
+        <unittitle>7.	Mark Salton -Schlessinger FPLS for South American, Hispanic and Spanish coins (1 page, double sided, in Spanish, annotated) undated “from the Potosi mint”/De la ceca de Potosi, undated including gold Hispanic and South American coins, roman gold coins and medals of Charles V., undated including South American gold and silver coins, August 1954, June 1955, March 1956 (2 copies), No. 46: 1957 (2 copies), No. 47: 1957 (2 copies), No. 48/1958 (2 copies).</unittitle>
+    </did>
+</c>
+                <c id="c_5372937f4f5d8f94b3abc61e0cf16a14" level="file">
+    <did>
+        <unittitle>8.	Mark Salton -Schlessinger FPLS for Numismatic literature, annotated, undated 1 page/ 2 sided, 1958 list (3 copies).</unittitle>
+    </did>
+</c>
+                <c id="c_b28c18f08888ccf68bbc0abf7e65c398" level="file">
+    <did>
+        <unittitle>9.	Hans Schulman catalogs, annotated: King Farouk sale -February 4, 1950, March 23-24, 1956, MANA 7th convention sale - October 23-24, 1959, February 4-6, 1960,  Acosta y Lara universal sale - March 18-19, 1960, February 16-18, 1961, Atomic collection _ June 20-23, 1961. </unittitle>
+    </did>
+</c>
+                <c id="c_2f7e65c3e4ebfc921e287ccef69968e4" level="file">
+    <did>
+        <unittitle>10.	Mark Salton- Schlessinger auction catalogs, annotated: Empire State Numismatic Association sale - October 18, 1952, Mail bid sale -February 17, 1953, Mail auction sale -October 5, 1954 (2 copies), Mail auction sale XXII- February 28, 1955 (3 copies), Mail auction sale XXIII- November 22, 1955 (2 copies). </unittitle>
+    </did>
+</c>
+                <c id="c_205be49d30e19272a81484b3e34d0eb5" level="file">
+    <did>
+        <unittitle>11.	Felix Schlessinger catalog March 31, 1930, duplicate and unannotated.</unittitle>
+    </did>
+</c>
+                <c id="c_0227259239c2f638386a41acd4ef4197" level="file">
+    <did>
+        <unittitle>12.	Felix Schlessinger Auction catalog: Sammlung Kirsten:  Hamburg coins and medals: March 16, 1931, annotated</unittitle>
+    </did>
+</c>
+                <c id="c_9a2953134fb94c8bf4233c8f694b1ef0" level="file">
+    <did>
+        <unittitle>13.	Felix Schlessinger Auction catalog: Sammlung Sune Eberhard Crona: October 27, 1937, annotated</unittitle>
+    </did>
+</c>
+                <c id="c_ae90aca40f03abd87145501b65cbd97c" level="file">
+    <did>
+        <unittitle>14.	Felix Schlessinger Auction catalog Sammlung aus auslandischer Museumsbesitz: February 26, 1934,annotated</unittitle>
+    </did>
+</c>
+                <c id="c_484ef245da50484ece2b0f0cc5027fe0" level="file">
+    <did>
+        <unittitle>15.	Felix Schlessinger Auction catalog: Sammlung Griechischer Munzen: February 4,1935 (2 copies), both annotated</unittitle>
+    </did>
+</c>
+                <c id="c_f07b096ee6bcc0637face800c9edfddd" level="file">
+    <did>
+        <unittitle>Felix Schlessinger Auction catalog:Collection of Baron Albert de la Chapelle, Russian, Greek and Roman Gold coins: January 31-February 1, 1939 (3 copies, two of which are annotated)</unittitle>
+    </did>
+</c>
+                <c id="c_41795e7ea22815ce1952b6290f503eef" level="file">
+    <did>
+        <unittitle>17.	Wir waren Nachbarn: Spuren jüdischen Lebens in der Stadt Wünnenberg (2 copies); We Were Neighbors: Traces of Jewish Life in the City of Wünnenberg (1 copy), 2014, Editor Gertrud Tolle. 3 copies of booklets on Lottie Salton's hometown in Germany</unittitle>
+    </did>
+</c>
+                <c id="c_4a701d1b1ee1e5564e9ef68f553d6714" level="file">
+    <did>
+        <unittitle>18.	Origins of the German coin trade: the Hamburger and Schlessinger families, published by Stacks &amp; Bowers, 2022</unittitle>
+    </did>
+</c>
+            </c>
+            <c id="c_5bd1ffd4bff43ca17f295f9ac5103e28" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 10</unittitle>
+    </did>
+                <scopecontent>
+                    <p>Various catalogs with annotations by Mark Salton including Glendinging, 1930s, Sotheby’s 2000s, Munzen &amp; Medaillen 1990s, Classical Numismatic Group, 1990s-2000s, Mario Matto, 1960s</p>
+                <head>Contents:</head>
+                </scopecontent>
+</c>
+            <c id="c_0b0f170039b20cfe0bbd9f3e6c3ec2a6" level="otherlevel" otherlevel="Container ">
+    <did>
+        <unittitle>Box 11</unittitle>
+    </did>
+                <scopecontent>
+                    <p>Various catalogs with annotations by Mark Salton including Leu Numismatics, 1980s-2000</p>
+                <head>Contents:</head>
+                </scopecontent>
+</c>
+            <c id="c_d0dcfba704372f2565dd05158ca14bf8" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 12</unittitle>
+    </did>
+                <scopecontent>
+                    <p>Various catalogs with annotations by Mark Salton including Hess-Divo, 1990s-2000s, Credit de la Bourse, 2000s, Stacks, 1960s-1980s. Christies, 2000s</p>
+                <head>Contents:</head>
+                </scopecontent>
+</c>
+            <c id="c_48d65fad7a207864b32e97eea154ed5a" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 13</unittitle>
+    </did>
+                <scopecontent>
+                    <p>Various catalogs with annotations by Mark Salton including Sotheby’s 1970s-1990s, Spink, 1980s-1990s. Leu Numismatics, 1980s-1990s
+
+</p>
+                <head>Contents:</head>
+                </scopecontent>
+</c>
+            <c id="c_82136c48a1f806ae5c8ca5d1207d3c26" level="otherlevel" otherlevel="Container ">
+    <did>
+        <unittitle>Box 14</unittitle>
+    </did>
+                <scopecontent>
+                    <p>Various catalogs with annotations by Mark Salton including Stacks, 1990-2010, Hess-Divo 1990-2000, Parke-Bernet, 1980s
+
+</p>
+                    <head>Contents:</head>
+                </scopecontent>
+</c>
+        </dsc>
+    </archdesc>
+</ead>

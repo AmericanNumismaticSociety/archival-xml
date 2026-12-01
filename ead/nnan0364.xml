@@ -1,0 +1,308 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0364</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Promotional materials from private mints and other medal producers, 1967-1973</titleproper>
+                <author>Danielle Schussel</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-04-08">April 8, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user pqs.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Promotional materials from private mints and other medal producers</unittitle>
+            <abstract>Promotional materials from private mints and repositories.
+</abstract>
+            <physloc>Rare Book Room</physloc>
+            <physdesc>
+                <extent>0.75 cubic feet (2 boxes)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname audience="internal">Various</corpname>
+            </origination>
+            <unitdate normal="1967/1973" type="inclusive">1967 - 1973</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains articles, press releases, brochures, catalogs, order forms, and correspondence, as well as photographs of people, stamps, and coins from private mints as well as collection repositories. Includes the Medallic Art Company and Society of Medalists.
+</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform>Articles</genreform>
+            <genreform>Press releases</genreform>
+            <genreform>Brochures</genreform>
+            <genreform>Catalogs</genreform>
+            <genreform>Correspondence</genreform>
+            <genreform>Photographs</genreform>
+            <subject>Mints</subject>
+            <subject>Medals</subject>
+            <corpname>Society of Medalists</corpname>
+            <corpname>Medallic Art Company</corpname>
+        </controlaccess>
+        <bioghist>
+            
+            
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Contains correspondence to ANS librarians Geoffrey North and Frank Campbell.
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Promotional materials from private mints and other medal producers, 1967-1973, Archives, American Numismatic Society. </p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    <dsc>
+            <c id="c_b659907396550bff520e3abc39b8a484" level="otherlevel" otherlevel="Box">
+    <did>
+        <unittitle>Box 1</unittitle>
+    
+    </did>
+<c id="c_53bdc69308b8fa53e0a6fbaf1f92e581" level="file">
+    <did>
+        <unittitle>1. Bullion Mint</unittitle>
+    
+    </did>
+</c>
+                <c id="c_10aea84bd47034fec5ed1278a7e2ba54" level="file">
+    <did>
+        <unittitle>2. Calhoun’s Collectors Society, Inc.</unittitle>
+    
+    </did>
+</c>
+            <c id="c_dd68ab9d480a759a0897da0908962aeb" level="file">
+    <did>
+        <unittitle>3. Commemorative Fine Arts Society</unittitle>
+    
+    </did>
+</c>
+                <c id="c_b81e928e4d46c133108275a77e1058ba" level="file">
+    <did>
+        <unittitle>4. The Danbury Mint</unittitle>
+    
+    </did>
+</c>
+                <c id="c_c0566e68b4ec5043f4b8c7b92abb3229" level="file">
+    <did>
+        <unittitle>5. The Corinthian Mint, Dept.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_756b7f2481c75e07e6bd6c69ed2aae91" level="file">
+    <did>
+        <unittitle>6. Fundación Dominicana de Desarrollo</unittitle>
+    
+    </did>
+</c>
+                <c id="c_43429826720d34db7c27a262a63361e5" level="file">
+    <did>
+        <unittitle>7. First Coinvestors, Inc.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_3b81637c0527bc9e2ee6334babb9a056" level="file">
+    <did>
+        <unittitle>8. George Washington Mint</unittitle>
+    
+    </did>
+</c>
+                <c id="c_61463f3e20e543dce9a9a0a9c9834dda" level="file">
+    <did>
+        <unittitle>9. Government of Israel, Coins and Medals Department</unittitle>
+    
+    </did>
+</c>
+                <c id="c_67e4fb3c2ca51a6dc9e3c85eb216d2de" level="file">
+    <did>
+        <unittitle>10. The Hamilton Mint</unittitle>
+    
+    </did>
+</c>
+                <c id="c_d5eacbdaccadad6957def7e67e2a221b" level="file">
+    <did>
+        <unittitle>11. The Hartford Mint</unittitle>
+    
+    </did>
+</c>
+                <c id="c_ab870e7d8c9bffd2c51b29e5d38b57c5" level="file">
+    <did>
+        <unittitle>12. Heraldic Art</unittitle>
+    
+    </did>
+</c>
+                <c id="c_228f0dd91a0fb07d12ba8ece46d1e03c" level="file">
+    <did>
+        <unittitle>13. Italcambio, Inc.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_534e6b9aa911948fc71f49469f03deb1" level="file">
+    <did>
+        <unittitle>14. International Numismatic Agency</unittitle>
+    
+    </did>
+</c>
+                <c id="c_c1f5e1fd7ef96ec311120a0460660cec" level="file">
+    <did>
+        <unittitle>15. Joy’s Limited Editions</unittitle>
+    
+    </did>
+</c>
+                <c id="c_09d84b3cc08757d17f3668619b7ffe6a" level="file">
+    <did>
+        <unittitle>16. The Judaic Heritage Society</unittitle>
+    
+    </did>
+</c>
+                <c id="c_3f7b54095c4d911bb141490481280ef2" level="file">
+    <did>
+        <unittitle>17. The Kirk Corporation</unittitle>
+    
+    </did>
+</c>
+                <c id="c_da4774a2a195028d884ed8224b34924c" level="file">
+    <did>
+        <unittitle>18. The Lincoln Mint</unittitle>
+    
+    </did>
+</c>
+                <c id="c_736a0e988d59883079dced8a5a53ff3f" level="file">
+    <did>
+        <unittitle>19. Lombardo Mint</unittitle>
+    
+    </did>
+</c>
+                <c id="c_1693eccbf649b14821a23205b1fd8acd" level="file">
+    <did>
+        <unittitle>20. Medallic Art Company</unittitle>
+    
+    </did>
+</c>
+                <c id="c_912d4803891f97ec4bf1e08c295103be" level="file">
+    <did>
+        <unittitle>21. Medallic Art Company</unittitle>
+    
+    </did>
+</c>
+                <c id="c_ff0bea9107e14057540a452d0b40b479" level="file">
+    <did>
+        <unittitle>22. Mint America, Inc.</unittitle>
+    
+    </did>
+</c>
+            </c>
+            <c id="c_43179e0cc6488e33779b92ac61c457a0" level="otherlevel" otherlevel="Box">
+    <did>
+        <unittitle>Box 2</unittitle>
+    
+    </did>
+<c id="c_72ba9a352d91f6c88fc82ac61c731aa4" level="file">
+    <did>
+        <unittitle>1. The Mount Everest Mint, Inc.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_ffdb02a952061fa3a0b7cb9410e07a44" level="file">
+    <did>
+        <unittitle>2. Numismatics and Art, Inc.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_9fe01e154fe0c72d02ee9e6d08def4dd" level="file">
+    <did>
+        <unittitle>3. The Ohio Mint</unittitle>
+    
+    </did>
+</c>
+                <c id="c_e3af826d9d9227de676ef9717477425e" level="file">
+    <did>
+        <unittitle>4. Osborne Coinage Co.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_faaf58dd8dc6cc8e894f27dca7d970c0" level="file">
+    <did>
+        <unittitle>5. Pobjoy Mint</unittitle>
+    
+    </did>
+</c>
+                <c id="c_00e4594563e6babe4ccbd4a1dec93909" level="file">
+    <did>
+        <unittitle>6. Roche Jaune, Inc.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_314145d26fe244299814b5834711fe7f" level="file">
+    <did>
+        <unittitle>7. Roche Jaune, Inc.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_e3776eedc4a51c7c61cf0a69e835bb6a" level="file">
+    <did>
+        <unittitle>8. Roger Williams Mint</unittitle>
+    
+    </did>
+</c>
+                <c id="c_b26cd214a3732b77e1bd3c08aca16e54" level="file">
+    <did>
+        <unittitle>9. The Sherritt Mint</unittitle>
+    
+    </did>
+</c>
+                <c id="c_0ec04cde652b5173a1d250dad9337ee8" level="file">
+    <did>
+        <unittitle>10. The Silver MInt (Pelham Manor, N.Y.)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_21022b4977d9232c97537073de2e29df" level="file">
+    <did>
+        <unittitle>11. The Society of Medalists</unittitle>
+    
+    </did>
+</c>
+                <c id="c_5a680b0856f0b7b58216ec7ac4a01fed" level="file">
+    <did>
+        <unittitle>12. Van Brook of Lexington</unittitle>
+    
+    </did>
+</c>
+                <c id="c_72b8dd4f68bcaebec099cbde10c2bb36" level="file">
+    <did>
+        <unittitle>13. Wendell’s</unittitle>
+    
+    </did>
+</c>
+            </c>
+        </dsc>
+    </archdesc>
+</ead>

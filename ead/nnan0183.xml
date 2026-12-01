@@ -1,0 +1,72 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0183</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Raymond Serrure correspondence, 1885</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-23">May 23, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Raymond Serrure correspondence</unittitle>
+            <abstract>A letter from French numismatist Raymond Serrure regarding a collection of G. C. Robert’s medals, together with a portrait of Serrure.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 3, Folder 36</physloc>
+            <physdesc>
+                <extent>1 letter and 1 photocopy (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="fre">French</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="56642015" source="viaf">Serrure, Raymond (Raymond Constant), 1862-1899</persname>
+            </origination>
+            <unitdate normal="1885-12-23" type="inclusive">December 23, 1885</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="56642015" source="viaf">Serrure, Raymond (Raymond Constant), 1862-1899</persname>
+            <subject>Medals, French</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Letter in French from Raymond Serrure, Bulletin Mensuel de Numismatique, December 23, 1885, regarding the sale of the collection of G. C. Robert’s medals and the catalog of this collection.</p>
+            <p>A photocopy of a portrait of Raymond Serrure from a book.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Raymond Serrure (1862-1899) was a French numismatist and editor of "Bulletin Mensuel de Numismatique et d'Archéologie".</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Raymond Serrure correspondence, 1885, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

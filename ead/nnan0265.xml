@@ -1,0 +1,82 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0265</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Homemade counterfeit detector, circa 1865</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date certainty="approximate">1865</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by Zachary Doe.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Homemade counterfeit detector</unittitle>
+            <abstract>Small notebook displaying copies of 16 different pairs of fractional currency,  legal tender, and national currency notes to compare genuine and counterfeit paper money.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 8, Folder 8</physloc>
+            <physdesc>
+                <extent>1 notebook (18.5 x 12.5 cm)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname audience="internal">Unknown creator</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">circa 1865</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Paper money</genreform>
+            <genreform>First charter nationals</genreform>
+            <genreform>Fractional currency</genreform>
+            <genreform>Demand notes</genreform>
+            <genreform>Counterfeit detector</genreform>
+            <genreform>Counterfeit, paper money</genreform>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p> A homemade counterfeit detector prepared around 1865 by an unknown creator. Contains 16 pairs of facsimiles of fractional currency, legal tender, and national currency notes. Each pair is printed on greenish light cardstock in black ink and mounted through corner slits. The genuine and counterfeit notes are shown next to each other. Each pair is crudely made, with the counterfeits having more shading. Depicted are: demand notes (Friedberg 1, 2, 3), legal tender notes (Friedberg 4, 8, 22, 22, 25), first charter nationals (Friedberg 100-105), and fractional currency (Friedberg 176, 183).
+</p>
+        </scopecontent>
+        <bioghist>
+            
+            
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Purchased by Harry Bass for the Society, Armand Champa sale, Bowers and Merena, March 23, 1995, lot 1165
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No custodial history information on file</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Homemade counterfeit detector, 1865, Archives, American Numismatic Society</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

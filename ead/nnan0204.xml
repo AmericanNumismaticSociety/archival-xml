@@ -1,0 +1,76 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0204</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Emery May Norweb memo to Hillel Kaslove, 1972</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-31">May 31, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Emery May Norweb memo to Hillel Kaslove</unittitle>
+            <abstract>A cover memo from Emery May Norweb to Hillel Kaslove enclosing a letter from John J. Ford, Jr. outlining the provenance of a Brasher Dubloon.</abstract>
+            <physloc>Archives Pamphlet--Box 3, Folder 15</physloc>
+            <physdesc>
+                <extent>2 letters (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="261148996033959752604" source="viaf">Norweb, Emery May</persname>
+            </origination>
+            <unitdate normal="1972-02-01" type="inclusive">February 1, 1972</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A memo from Emery May Norweb to Hillel Kaslove, dated February 1, 1972. Norweb forwards a letter sent her by John J. Ford, Jr., dated January 14, 1957, describing the provenance of Norweb’s Brasher Doubloon. The same Doubloon is now in the collection of the American Numismatic Society (1969.62.1). Ford also details the whereabouts of four other Brasher Doubloons.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="261148996033959752604" source="viaf">Norweb, Emery May</persname>
+            <persname authfilenumber="44024157" source="viaf">Ford, John J., Jr</persname>
+            <persname>Kaslove, Hillel</persname>
+            <corpname authfilenumber="126085739" source="viaf">American Numismatic Society (1907-)</corpname>
+            <subject>Brasher doubloon (coin)</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Emery May Norweb (1895-1984) was an American art collector and trustee of the Cleveland Museum of Art. In 1962 she became president of the museum and served on the American Numismatic Society’s Council from 1968 to 1978. She was married to R. Henry Norweb, a professional diplomat and another noted numismatist.</p>
+        <p>John J. Ford, Jr., (1924-2005) was an American numismatist and expert on historical U.S. currency. He was a cryptographer during the Second World War and in 1980 was a founding member of the Numismatic Bibliomania Society.</p>
+            <p>Hillel Kaslove was curator of Modern World Coins at the American Numismatic Society and later curator of the Currency Museum at the Bank of Canada in Ottawa.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Emery May Norweb memo to Hillel Kaslove, 1972, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

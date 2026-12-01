@@ -1,0 +1,87 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0282</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Walter R. Hubbard subscription receipts, letter, between 1890 and 1913</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="1905/1913">1905 - 1913</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user Zachary Doe.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Walter R. Hubbard subscription receipts, letter</unittitle>
+            <abstract>Four subscription receipts from the Royal Numismatic Society along with a letter and coin illustration relating to the identification of some oriental coins.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 11, Folder 7</physloc>
+            <physdesc>
+                <extent>0.005 cubic feet (6 leaves)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname authfilenumber="n50069420" source="lcnaf">Royal Numismatic Society (Great Britain)</corpname>
+            <persname>Hubbard, Walter R. </persname>
+            </origination>
+            <unitdate normal="1890/1913" type="inclusive">1890 - 1913</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            
+            
+            <corpname authfilenumber="n50069420" source="lcnaf">Royal Numismatic Society (Great Britain)</corpname>
+        <persname>Hubbard, Walter R.</persname>
+            
+        <genreform>Sketches</genreform>
+            <genreform>Correspondence</genreform>
+            <genreform>Receipts (Financial records)</genreform>
+            <subject>Numismatic Societies</subject>
+            <subject>Coins, Oriental</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Four receipts from the Royal Numismatic Society for the renewal of Walter R. Hubbard’s annual subscription. They are dated April 5, 1905; May 23, 1908; May 10, 1909; and February 21, 1913. Three are signed by treasurer Percy H. Webb. The signature on the 1905 document is illegible. Some are annotated on the back. Also present is a letter on British Museum letterhead dated January 2, 1893, that was sent by Hubbard to an unknown individual and it relates to attempts to identify some oriental coins. Included is an illustration of two coins to help with the identification. The illustration has Hubbard’s hand-drawn seal and is dated 1890. Hubbard also offers his assistance in future identification requests.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical and Historical Notes</head>
+            <p>The Royal Numismatic Society is an academic society founded in England in 1836 to promote research into numismatics. Called the Numismatic Society of London prior to receiving its current name from Edward VII, through a royal charter of 1904, the society publishes an annual journal, the Numismatic Chronicle, and a book series entitled Special Publications.</p>
+        <p>Percy Henry Webb (1856-1937) was a British lawyer, collector, and numismatist. Born in Hampshire and educated at Marlborough, Webb practiced law in West Smithfield for over fifty years. He joined the Royal Numismatic Society in 1901, serving as treasurer beginning in 1906 and as president from 1930 to 1935. He was awarded the Royal Numismatic Society medal in 1921. He served in World War I, assisting Belgian refugees, for which he received the Medal of King Albert of Belgium. He collected primarily Roman Empire coins and was the author of volume five of “Roman Imperial Coinage.”</p>
+            <p>Walter R. Hubbard, who died in 1923, was a collector and a member of the Royal Numismatic Society for over forty years. He joined the RNS in November 1883 and was a member until his death. His collection was known for its Greek and Roman coins and antiquities.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>No provenance history information on file.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No custodial history information on file.</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Walter R. Hubbard subscription receipts, letter, between 1890 and 1913, Archives, American Numismatic Society</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

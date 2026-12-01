@@ -1,0 +1,88 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0217</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Flushing Coin Club records, 1964-2017</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-06-07">June 7, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Flushing Coin Club records</unittitle>
+            <abstract>The administrative papers of the Flushing Coin Club, including clippings and assorted ephemera relating to the club.</abstract>
+            <physloc>Flushing Coin Club</physloc>
+            <physdesc>
+                <extent>6 folders (1 box, 0.5 cubic feet)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>Flushing Coin Club</corpname>
+            </origination>
+            <unitdate normal="1964/2017" type="inclusive">1964 - 2017</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>The bulk of this collection consists of the Flushing Coin Club (FCC)’s administrative and promotional papers grouped by year. Their paperwork largely consists of exhibit topics, agendas, and minutes for the FCC’s monthly meetings; records for their coin auctions; and correspondence relating to club events. Two folders contain a retrospective album that documents the FCC’s formation and early years.</p>
+            <p>An envelope containing a letter dated May 12, 2018, from Peter Sugar to David Hill. Enclosed is the FCC membership card belonging to Gordon Frost, who had been an active member of the ANS but passed away before the FCC could deliver his membership card.</p>
+            <p>Folder 1: FCC 2007–13. Administrative papers and promotional materials for the years 2007, 2011, and 2013. Also contains a flier and three photographs from the FCC’s holiday party, December 13, 2008, and the agenda and minutes from a board meeting, March 12, 2010.</p>
+            <p>Folder 2: FCC 1997–2002. Administrative papers and promotional materials for the years 1997, 1998, 1999, 2000, 2001, and 2002.</p>
+            <p>Folder 3: FCC 2003–2006. Administrative papers and promotional materials for the years 2003, 2004, 2005, and 2006. The papers from 2003 include two photographs from the holiday party that year.</p>
+            <p>Folder 4: FCC 2014–2017. Administrative papers and promotional materials for the years 2014, 2015, 2016, and 2017.</p>
+            <p>Folder 5: Flushing Album 1 of 2. A series of pages from a three-ring binder album with black cardboard backing and a wrap-around plastic overlay, arranged chronologically, covering the years 1964 and 1965 with one document from 1969. The pages contain typewritten documents dating from the FCC’s foundation including articles, the club’s signed bylaws (1969), member lists, poetry, news clippings, community notices, and ephemera. Includes a photograph of Gene DeFilippo and Steve Kaplin, October 1964, and a photograph of George Collins.</p>
+            <p>Folder 6: Flushing Album 2 of 2. More pages from the FCC’s album dating from 1965 to 1966. Documents include ephemera, news clippings, a list of the club’s circulating library, donation records, and club reports. Includes a photograph of the officers at the club’s second anniversary, February 11, 1966, and 17 photographs from the club’s Christmas party, December 10, 1966. Also included is a letter from the office of President Lyndon B. Johnson declining the honorary membership the FCC had offered him.</p>
+        </scopecontent>
+        <controlaccess>
+            <corpname>Flushing Coin Club</corpname>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <subject authfilenumber="sh85027798" source="">Coins--Collectors and collecting</subject>
+            
+            <genreform authfilenumber="300027425" source="aat">administrative records</genreform>
+            <genreform authfilenumber="300027440" source="aat">minutes (administrative records)</genreform>
+            <genreform authfilenumber="300429554" source="aat">newspaper clippings</genreform>
+            <genreform authfilenumber="300027426" source="aat">agendas (administrative records)</genreform>
+            <genreform authfilenumber="300264821" source="aat">printed ephemera</genreform>
+        <genreform authfilenumber="gf2017027249" source="lcgft">Photographs</genreform></controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>The Flushing Coin Club was founded in 1964 by Gene DeFilippo after polling members of the American Numismatic Association and placing ads in papers and magazines. The club held its first meeting on February 14, 1964, to formally ratify the new constitution and bylaws. It was registered as a domestic not-for-profit corporation on December 5, 1967.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Materials in this collection were donated to the American Numismatic Society on April 18, 2018, by Peter Sugar and Jack Mattes, Co-Presidents of the Flushing Coin Club. A letter dated April 18, 2018, from Peter Sugar and Jack Mattes to David Hill enclosed the records of the Flushing Coin Club to be donated to the ANS archives; a letter dated April 18, 2018, from David Hill to Peter Sugar thanks him for the donation; and a photocopy of a contract, dated April 18, 2018, signed by Peter Sugar and David Hill, states the terms of the donation.</p>
+        <p>An additional donation was made to this collection on May 12, 2018, by Peter Sugar after finding the membership card of a deceased member.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Flushing Coin Club records, 1964-2017, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

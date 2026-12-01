@@ -1,9 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xmlns:xlink="http://www.w3.org/1999/xlink"
-     id="nnan0132"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" id="nnan0132" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
    <eadheader langencoding="iso639-2b">
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0132</eadid>
       <filedesc>
@@ -39,33 +34,18 @@
             <language langcode="eng">English</language>
          </langmaterial>
          <origination>
-            <corpname authfilenumber="http://numismatics.org/authority/american_numismatic_society"
-                      role="xeac:entity">American Numismatic Society</corpname>
+            <corpname authfilenumber="http://numismatics.org/authority/american_numismatic_society" role="xeac:entity">American Numismatic Society</corpname>
          </origination>
          <unitdate normal="1859/2999">1859-ongoing</unitdate>
          <repository>American Numismatic Society</repository>
          <daogrp>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_s.jpg"
-                    xlink:label="Square"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_q.jpg"
-                    xlink:label="Large Square"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_t.jpg"
-                    xlink:label="Thumbnail"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_m.jpg"
-                    xlink:label="Small"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_n.jpg"
-                    xlink:label="Small 320"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef.jpg"
-                    xlink:label="Medium"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_f38972f561_o.jpg"
-                    xlink:label="Original"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_s.jpg" xlink:label="Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_q.jpg" xlink:label="Large Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_t.jpg" xlink:label="Thumbnail"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_m.jpg" xlink:label="Small"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_n.jpg" xlink:label="Small 320"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef.jpg" xlink:label="Medium"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_f38972f561_o.jpg" xlink:label="Original"/>
          </daogrp>
          <note>
             <p>PORTIONS OF THE FINDING AID ARE SUPPRESSED FROM PUBLIC VIEW. ANS staff can log into Staff View for the full record group description.</p>
@@ -181,8 +161,7 @@ Geoffrey North (1966-1975); Frank Campbell (1975-2008); Elizabeth Hahn (2008- )
                <persname>Dodd, Charles G., d. 1914</persname>
                <persname authfilenumber="53853657" source="viaf">Dunscomb, S. Whitney (Samuel Whitney), 1868-1936</persname>
                <persname>Weeks, William R. (William Raymond), d. 1918</persname>
-               <persname authfilenumber="http://numismatics.org/authority/cooper-prichard"
-                         role="xeac:entity">Cooper-Prichard, Arthur Henry, 1874-1947</persname>
+               <persname authfilenumber="http://numismatics.org/authority/cooper-prichard" role="xeac:entity">Cooper-Prichard, Arthur Henry, 1874-1947</persname>
                <persname>Savage, Alexander D.</persname>
                <persname authfilenumber="http://numismatics.org/authority/noe" role="xeac:entity">Noe, Sydney P. (Sydney Philip), 1885-1969</persname>
                <genreform authfilenumber="300026877" source="aat">Correspondence</genreform>
@@ -417,14 +396,14 @@ Geoffrey North (1966-1975); Frank Campbell (1975-2008); Elizabeth Hahn (2008- )
          <c id="c_69e3b49e410ed52cf728a02596b98c24" level="series">
             <did>
                <unittitle>Series: Miscellaneous library records</unittitle>
-               <unitdate normal="1899/2003">1899-1917, 1940-1957, 1988-2003</unitdate>
+               <unitdate normal="1899/2003">1899 - 2003</unitdate>
                <physloc>Rare book room</physloc>
                <physdesc>
                   <extent>0.5 cubic feet (1 box)</extent>
                </physdesc>
             </did>
             <scopecontent>
-               <p>Mostly bound notebooks used to record and organize work in the library such as binding, cataloging, and accessioning. Also includes a three-ring bound and typed “List of Books on Numismatics” (1912) possibly relating to a plan mentioned by Archer Huntington who desired a list of all numismatics works ever published (see Early Library Correspondence series), library reports (1948-1949), and a library visitors log (1988-2003).</p>
+               <p>Mostly bound notebooks used to record and organize work in the library such as binding, cataloging, and accessioning. Also includes a three-ring bound and typed “List of Books on Numismatics” (1912) possibly relating to a plan mentioned by Archer Huntington who desired a list of all numismatic works ever published (see Early Library Correspondence series), library reports (1948-1949), a library visitors log (1988-2003), and assorted bookplates.</p>
             </scopecontent>
             <controlaccess>
                <genreform authfilenumber="300264354" source="aat">Notebooks</genreform>
@@ -440,7 +419,13 @@ Geoffrey North (1966-1975); Frank Campbell (1975-2008); Elizabeth Hahn (2008- )
                <did>
                   <unittitle>Box 1 of 1</unittitle>
                </did>
-               <c id="c_fe335f61e6698d11bff6cb345a4a34ca" level="file">
+               <c id="c_0dde21062d0d466d6b4b8b6e3b73ddb7" level="file">
+    <did>
+        <unittitle>Notebook with a record of journal, book, and auction catalog purchases and binding costs covering publication years 1828 to 1874 – includes a card announcing the death of Virgil Brand as well as a letter from the Oneida Historical Society of Utica, New York, and one from Bauman Belden to Miss Reilly regarding efforts to find Indian Peace Medals (1923), along with an auction catalog want list and a list of priced catalogs for sale by John Haseltine </unittitle>
+    
+    </did>
+</c>
+                    <c id="c_fe335f61e6698d11bff6cb345a4a34ca" level="file">
                   <did>
                      <unittitle>Librarian’s binding record, 1899-1905 – includes lists of publications by society’s members, 1880s-1890s</unittitle>
                   </did>
@@ -465,6 +450,12 @@ Geoffrey North (1966-1975); Frank Campbell (1975-2008); Elizabeth Hahn (2008- )
                      <unittitle>Notebook of checklists of library activities, 1912-1917 – Collating and cataloging, crossed off</unittitle>
                   </did>
                </c>
+                    <c id="c_7dfa19cf79e607ef26b804087d11f822" level="file">
+    <did>
+        <unittitle>Notebook with a record of library duplicates sold by Thomas Elder in a March 12-13, 1915, auction</unittitle>
+    
+    </did>
+</c>
                <c id="c_90388b73f3b213d901e0dc82c9a1361c" level="file">
                   <did>
                      <unittitle>Library accession statistics, 1940-1957</unittitle>
@@ -480,7 +471,15 @@ Geoffrey North (1966-1975); Frank Campbell (1975-2008); Elizabeth Hahn (2008- )
                      <unittitle>Library visitors log, 1988-2003</unittitle>
                   </did>
                </c>
-            </c>
+            <c id="c_33a977a62ebb67b9c440c7909311a4b9" level="file">
+    <did>
+        <unittitle>Book plates: American Numismatic Society, American Numismatic and Archaeological Society, Huntington Free Library, David Bullowa, Richard Hoe Lawrence, Hispanic Society of America</unittitle>
+    
+    </did>
+</c>
+                
+                
+                </c>
          </c>
       </dsc>
    </archdesc>

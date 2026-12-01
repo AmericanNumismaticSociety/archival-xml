@@ -1,0 +1,91 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0176</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Stanley Lane-Poole correspondence, 1873-1881</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2022-11-08">November 8, 2022</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by David Hill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Stanley Lane-Poole correspondence</unittitle>
+            <abstract>Letters written to Stanley Lane-Poole by various leading orientalists.</abstract>
+            <physloc audience="internal">ANS Rare Book Room</physloc>
+            <physdesc>
+                <extent>91 letters (60 pasted into a bound volume, 31 loose in a folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="fre">French</language>
+            <language langcode="ger">German</language>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="95224494" source="viaf">Lane-Poole, Stanley, 1854-1931</persname>
+            </origination>
+            <unitdate normal="1873/1881" type="inclusive">1873 - 1881</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did><altformavail><head>Alternate Form Available</head><p>The letters have all been scanned and are available in Digital Archives.</p></altformavail><bibliography><p>George Miles, “A Collection of Letters Written to Stanley Lane-Poole,” Museum Notes 3 (New York: American Numismatic Society, 1948).</p><head>Materials consulted for:</head></bibliography>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="14782103" source="viaf">Amari, Michele, 1806-1889.</persname>
+            <persname authfilenumber="34769896" source="viaf">Bergmann, Ernst, Ritter von, 1844-1892</persname>
+            <persname authfilenumber="8133299" source="viaf">Blau, Otto, 1828-1879</persname>
+            <persname authfilenumber="51824216" source="viaf">Codera y Zaidín, Francisco, 1836-1917</persname>
+            <persname authfilenumber="n81007916" source="lcnaf">Dorn, Boris Andreevich, 1805-1881</persname>
+            <persname authfilenumber="8143848" source="viaf">Fleischer, Heinrich Leberecht, 1801-1888</persname>
+            <persname authfilenumber="2700409" source="viaf">Karabacek, Josef, 1845-1918</persname>
+            <persname authfilenumber="46749801" source="viaf">Krehl, Ludolf</persname>
+            <persname authfilenumber="102383882" source="viaf">Lavoix, Henri, 1820-1892</persname>
+            <persname authfilenumber="12424536" source="viaf">Longpérier, Adrien de, 1816-1882</persname>
+            <persname authfilenumber="69300238" source="viaf">Loth, Otto, 1844-1881</persname>
+            <persname authfilenumber="46927873" source="viaf">Mehren, A. F. (August Ferdinand), 1822-1907</persname>
+            <persname authfilenumber="69724617" source="viaf">Pertsch, Wilhelm, 1832-1899</persname>
+            <persname authfilenumber="54512987" source="viaf">Prideaux, W. F. (William Francis), 1840-1914</persname>
+            <persname authfilenumber="1297149198246974940008" source="viaf">Stickel, Johann Gustav, 1805-1896</persname>
+            <persname authfilenumber="3247069" source="viaf">Tizengauzen, Vladimir Gustavovich, 1825-1902</persname>
+            <persname authfilenumber="45079556" source="viaf">Tornberg, Carolus Johannes, 1807-1877</persname>
+            <subject>Islamic coins</subject>
+            <subject>Coins, Oriental</subject>
+            <subject>Middle East specialists</subject>
+        <persname authfilenumber="7379966" source="viaf">Sauvaire, Henri Joseph, 1831-1896</persname><subject>Numismatists</subject></controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Ninety-one letters written to Stanley Lane-Poole by various leading orientalists. Numismatic and other subjects are discussed. Letters are in French and German, with at least one in English. The correspondents are: Michele Amari, Ernst Ritter von Bergmann, Otto Hermann Blau, Fransisco Codera y Zaidin, Bernhard Dorn, Heinrich Leberecht Fleischer, Josef Karabacek, Ludolf Krehl, Henri Lavoix, Henri-Adrien Prévost de Longpérier, Otto Loth, August F. M. van Mehren, Wilhelm Pertsch, William Francis Prideaux, Henri Joseph Sauvaire, Johann Gustav Stickel, Vladimir Gustavovich Tizengauzen, and Carl Johan Tornberg.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Stanley Lane-Poole (1854-1931) was an orientalist and archaeologist associated with the British Museum and Dublin University.</p>
+        </bioghist>
+        <acqinfo>
+            <head>Provenance</head>
+            <p>"Early in 1947 it came to my attention that a collection of manuscript letters addressed to Lane-Poole, and mostly on numismatic subjects, had been offered for sale by a bookdealer in Cairo. These letters, ninety-one in all, have now been acquired by the American Numismatic Society and have been entered in the library"--George Miles, Museum Notes 3, 1948, p.118. </p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

@@ -1,0 +1,72 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0198</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Moritz Wormser correspondence, 1934</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-24">May 24, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Moritz Wormser correspondence</unittitle>
+            <abstract>Two letters to Moritz Wormser enclosing samples of cash coupons or food tickets.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 3, Folder 35</physloc>
+            <physdesc>
+                <extent>2 letters (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Wormser, Moritz</persname>
+            </origination>
+            <unitdate normal="1934-03-12/1934-03-14" type="inclusive">March 12, 1934 - March 14, 1934</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Two letters to Moritz Wormser of the American Numismatic Association, one from Kroger Grocery &amp; Baking Co dated March 14, 1934, and the other from the Great Atlantic &amp; Pacific Tea Company, dated March 12, 1934. Each letter appears to respond to a request from Wormser about the issuing of scrip during the “recent nation wide financial difficulty”. The Kroger Co. replies that they issued “cash coupons”, examples of which they provide, which were not script money. The Great Atlantic Co. distributed “food tickets”, copies of which they also provide. The enclosed coupons and tickets are no longer present.</p>
+        </scopecontent>
+        <controlaccess>
+            <corpname authfilenumber="157729460" source="viaf">American numismatic association</corpname>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname>Wormser, Moritz</persname>
+            <subject>Food tokens</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Moritz Wormser (1878-1940) was born in Germany and subsequently moved to the United States where he became a coin dealer. He was a fellow of the American Numismatic Society, treasurer of the New York Numismatic Club, and president of the American Numismatic Association.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Moritz Wormser correspondence, 1934, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

@@ -1,0 +1,94 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0222</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Marshall E. Overman correspondence, 1975-1978</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-06-14">June 14, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Marshall E. Overman correspondence</unittitle>
+            <abstract>Correspondence collected by Marshall E. Overman relating to the discovery of a number of coins during the excavation of an expressway in Philadelphia.</abstract>
+            <physloc>Archives Pamphlet--Box 4, Folder 10</physloc>
+            <physdesc>
+                <extent>27 letters (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Overman, Marshall E., 1925-1998</persname>
+            </origination>
+            <unitdate normal="1975/1978" type="inclusive">1975 - 1978</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <altformavail>
+            <head>Alternate Form Available</head>
+            <p>This collection has been digitized and is available through the Internet Archive: https://archive.org/details/epnbox22-corr1978-marshalloverman</p>
+        </altformavail>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>This collection contains correspondence between treasure hunters, Marshall E. Overman and William Paull, and two numismatic experts, Ivor Noël Hume and Eric P. Newman, concerning the discovery of a number of coins during the excavation of the I-95 Expressway in Philadelphia.</p>
+            <p>Photocopies of six letters between Overman and Hume, 1975. Hume advises Overman that the William III 1699 halfpennies he discovered are likely forgeries and informs him of the sizes and weights of the authentic articles. Overman confirms that the sizes and weights of the coins discovered are incorrect. In a subsequent letter Overman outlines a number of other coins discovered on the same site from around Europe and the Americas.</p>
+            <p>Twenty-one letters between Overman, Newman, and Paull, 1976-1978, following on from the correspondence with Hume. Newman confirms that the coins are forgeries and indicates that he and Peter Gaspar would like to write an article about them. Overman and Paull respond with further details about their finds, including coins other than the 1699 halfpennies. Included are: a map of the coins’ discovery site; a detailed list of the coins’ size and weight; thirteen color photographs and one black and white showing the site and some details of the coins themselves; an excerpt from Joseph Jackson’s “Encyclopedia of Philadelphia” (Harrisburg, 1931) about the history of the area; and a typescript of the article by Newman and Gaspar.</p>
+            <arrangement>
+                <head>Arrangement</head>
+                <p>This collection has been arranged into one section of correspondence with Hume and one with Newman, with some short notes, by Overman’s daughter Ellen Overman.</p>
+            </arrangement>
+        </scopecontent>
+        <controlaccess>
+            <persname>Overman, Marshall E., 1925-1998</persname>
+            <persname authfilenumber="64112980" source="viaf">Newman, Eric P.</persname>
+            <persname authfilenumber="49350165" source="viaf">Noėl Hume, Ivor</persname>
+            <persname>Paull, William R.</persname>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <genreform authfilenumber="gf2017027249" source="lcgft">Photographs</genreform>
+            <subject>Counterfeit coins</subject>
+            <corpname authfilenumber="6577154983553967860009" source="viaf">Eric P. Newman Numismatic Education Society</corpname>
+            <corpname authfilenumber="138080823" source="viaf">Colonial Williamsburg foundation</corpname>
+            <subject authfilenumber="sh85027783" source="">Coin hoards</subject>
+            <subject authfilenumber="sh85027826" source="">Coins, English</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Marshall E. Overman (1925-1998) was a member of the South Jersey Treasure Hunters who, with fellow treasure hunter William R. Paull, discovered a number of artifacts during the construction of the I-95 Expressway in Philadelphia in 1974-5.</p>
+        <p>Ivor Noël Hume (1927-2017) was a British-born archaeologist who served as director of Colonial Williamsburg’s archaeological research program. He was a pioneer of historical archaeology, the combination of social and economic history with archaeological study.</p>
+            <p>Eric P. Newman (1911-2017) was an American numismatist and served on the governing Council of the American Numismatic Society.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>This collection was donated by Ellen Overman, daughter of Marshall Overman, on September 26, 2022. It was accessioned on March 15, 2023.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Marshall E. Overman correspondence, 1975-1978, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

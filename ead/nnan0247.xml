@@ -1,0 +1,76 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0247</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>James Stewart notebooks, after 1947</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-07-12">July 12, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>James Stewart notebooks</unittitle>
+            <abstract>Two notebooks concerning Cypriot coins and coin hoards.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 7, Folder 6</physloc>
+            <physdesc>
+                <extent>2 notebooks (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="292101477" source="viaf">Stewart, James R. (James Rivers)</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">after 1947</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A notebook describing medieval Cypriot coins in the collection of the British Museum. Dr. H. Cahn of Basel is mentioned along with some small notes about coin sales.</p>
+            <p>A notebook containing highly detailed notes about finds in various Cypriot coin hoards. The bulk of the coins come from a hoard in Stavrokonnu, but also mentioned are Deryneia, Arnadi, Kalopanayiotis, Nicosia, Galini, and Kouklia. The second half of the notebook describes various coin types by ruler and date. The latest date mentioned in the notes about archaeological finds is 1947.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300264354" source="aat">notebooks</genreform>
+            <persname authfilenumber="292101477" source="viaf">Stewart, James R. (James Rivers)</persname>
+            <subject authfilenumber="sh85027783" source="">Coin hoards</subject>
+            <geogname authfilenumber="146669" source="geonames">Cyprus</geogname>
+            <persname authfilenumber="71406352" source="viaf">Cahn, Herbert Adolph, 1915-2002</persname>
+            <corpname authfilenumber="134857252" source="viaf">British Museum.</corpname>
+            <corpname authfilenumber="147436575" source="viaf">Kypriakon Mouseion (Cyprus)</corpname>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>James Rivers Barrington Stewart (1913-1962) was an Australian archaeologist and numismatist specializing in the Early Bronze Age civilization of Cyprus. He taught in the department of history at the University of Sydney, and was a vice-president of the Numismatic Society of New South Wales and a fellow of the Royal Numismatic Society, London.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>James Stewart notebooks, after 1947, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

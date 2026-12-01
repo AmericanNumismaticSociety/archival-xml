@@ -1,0 +1,81 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0345</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Edward R. Barnsley notes and correspondence, 1942-1986</titleproper>
+                <author>Danielle Schussel</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-02-03">February 3, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user Danielle Schussel</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Edward R. Barnsley notes and correspondence</unittitle>
+            <abstract>Papers and letters written and reviewed by Edward R. Barnsley from 1942 to 1986.</abstract>
+            <physloc>Archives Pamphlet -- Box 16, Folders 2-3</physloc>
+            <physdesc>
+                <extent>0.25 cubic feet (2 folders)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Barnsley, Edward R. (Edward Roberts), b. 1906</persname>
+                
+            </origination>
+            <unitdate normal="1942/1986" type="inclusive">1942 - 1986</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Correspondence</genreform>
+            <subject>Counterfeits and counterfeiting</subject>
+        <subject>Coins, American--Collectors and collecting</subject>
+            <genreform>Notebooks</genreform>
+        <persname>Barnsley, Edward R. (Edward Roberts), b. 1906</persname>
+        </controlaccess>
+        <scopecontent>
+            <note>
+                <p>Contains four archival files relating to the Colonial Newsletter Foundation and Edward Barnsley: (1) prepublication draft and plates for Anton and Kesse’s The Forgotten Colonials, (2) correspondence and data regarding counterfeit halfpence, 1753-1754, (3) letter and article on bungtowns, and (4) notebook, correspondence, and articles on Machin’s Mills, Betts counterfeits, and Tory halfpence.</p>
+            </note>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Edward (Ned) R. Barnsley (b. 1906) of Beach Haven, New Jersey, was an authority on the state coinage of Connecticut and editor of The Colonial Newsletter, a colonial coin periodical, now called the Journal of Early American Numismatics. He was an American Numismatic Society fellow and life member of the American Numismatic Association. 
+
+Edward (Ned) R. Barnsley was born in Newtown, Pennsylvania, and attended Penn State University. He was also involved with historic preservation and served as the president of the Bucks County Historical Society in 1941 as well as the president of the Newtown Library Company until 1967. Additional affiliations included but were not limited to the Newtown Historic Association, the Historical Society of Pennsylvania, the Genealogical Society of Pennsylvania, the Library Company of Philadelphia, the Pennsylvania Society of Sons of the Revolution, the Colonial Society of Pennsylvania, the Mayflower Society, the American Philosophical Society, and the Long Beach Island Historical Society.</p>
+        </bioghist>
+        <acqinfo>
+            <head>Provenance</head>
+            <p>Acquired from Roger Moore, December 2025.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            
+            
+        <p>Edward R. Barnsley notes and correspondence, 1942-1986, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

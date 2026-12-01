@@ -1,7 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
    <eadheader langencoding="iso639-2b">
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0169</eadid>
       <filedesc>
@@ -30,7 +27,7 @@
          <head>Descriptive Summary</head>
          <unittitle>Frederic Bartholdi letter to Louis-Oscar Roty, 16 July 1887</unittitle>
          <abstract>A handwritten letter in French from Frederic Bartholdi to Louis-Oscar Roty.</abstract>
-         <physloc>ANS Rare Book Room - Archives Pamphlet 2</physloc>
+         <physloc>Archives Pamphlet--Box 2, Folder 4</physloc>
          <physdesc>
             <extent>1 Letter</extent>
          </physdesc>
@@ -58,7 +55,7 @@
       <bioghist>
          <head>Biographical Note</head>
          <p>Frédéric Bartholdi was a French sculptor best known for designing Liberty Enlightening the World, commonly known as the Statue of Liberty. To celebrate the relationship between France and the United States, the Union Franco-Americaine (Franco-American Union) was established in 1874. It raised money to build a massive statue to celebrate this relationship and Bartholdi was given the job. In October 1886, the structure was officially presented as the joint gift of the French and American people, and installed on Bedloe's Island in New York Harbor.</p>
-         <p>Louis-Oscar Roty was one of the most celebrated medallists of the Art Nouveau period. He created a medal for the Union Franco Americaine in 1886, commemorating the gift of the Statue of Liberty. </p>
+         <p>Louis-Oscar Roty was one of the most celebrated medalists of the Art Nouveau period. He created a medal for the Union Franco Americaine in 1886, commemorating the gift of the Statue of Liberty. </p>
       </bioghist>
       <accessrestrict>
          <head>Access</head>

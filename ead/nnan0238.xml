@@ -1,0 +1,92 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0238</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>John H. Clapp notebook record of U.S. gold &amp; regular issue coins, 1890-1910</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-06-28">June 28, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>John H. Clapp notebook record of U.S. gold &amp; regular issue coins</unittitle>
+            <abstract>A notebook that documents United States coins with information about which ones are present in the coin collection of J. M. and John H. Clapp.</abstract>
+            <physloc>US General Rare - Folio - C5377</physloc>
+            <physdesc>
+                <extent>193 pages (1 notebook)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="109288338" source="viaf">Clapp, John M.</persname>
+                <persname>Clapp, John H., 1880-1940</persname>
+            </origination>
+            <unitdate normal="1890/1910" type="inclusive">1890 - 1910</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <otherfindaid>
+            <head>Other Finding Aid</head>
+            <p>Further details of this item can be found in the following auction catalog: Kolbe &amp; Fanning. (2023). The Clapp family collection inventory &amp; provenance record. In Auction sale 167: Important numismatic literature (pp. 50-51). https://numislit.cdn.bibliopolis.com/images/upload/kolbefanningsale167.pdf</p>
+        </otherfindaid>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>This collection consists of a notebook that documents United States coins with information about which ones are present in the coin collection of J. M. and John H. Clapp. The notebook dates from around 1900 but contains records from 1891 to 1910.</p>
+            <p>From the Kolbe &amp; Fanning auction catalog: “It begins with a listing of coin
+dealers and auctions from which coins listed were acquired; the sales listed on
+this page took place during a brief time period, between 1893 and 1899. The
+records themselves span the years 1891–1910, when the great majority of the
+collection was formed, and occupy 115 pages of neatly handwritten text. … In-
+formation recorded includes the denomination, date, mint, variety (if deemed
+relevant), the condition of the example in the collection, when it was acquired
+and from whom, and at what price.”</p>
+            <p>The contents of the original notebook have been rebound with several items tipped in: a letter to J. M. Clapp, dated December 23, 1890; a handwritten list of coin purchases; a handwritten list of questions awaiting answers; an engraving of an unidentified man; a typewritten list of coins wanted; and a cardboard folder containing an article about the Clapp family. Also included is the rear cover of the original notebook.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300264354" source="aat">notebooks</genreform>
+            <persname>Clapp, John H., 1880-1940</persname>
+            <persname authfilenumber="109288338" source="viaf">Clapp, John M.</persname>
+            <subject authfilenumber="sh85027804" source="">Coins, American</subject>
+            <subject authfilenumber="sh85093259" source="">Numismatics--Private collections</subject>
+            <subject>Numismatic collections (Eliasberg, Louis E., 1896-1976)</subject>
+            <subject>Numismatic collections (Clapp, John H., 1880-1940)</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>J. M. Clapp (1835–1906) was a businessman who bought property containing oil, from which he derived a great deal of his wealth, and who was later involved in the flour trade and in banking. By the 1880s he had become a serious coin collector and built a significant collection of U.S. coins that was later inherited by his son John H. Clapp (1880–1940). John H. was a lawyer and a banker who served as governor of the American Numismatic Association. He greatly expanded the family coin collection and specialized in Central and South American gold coins. John H. Clapp was also the second cousin of brothers George Hubbard Clapp and Charles Edwin Clapp, who were also notable numismatists.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>From the Kolbe &amp; Fanning auction catalog: ‘The ledger would appear to have been acquired by J. M. Clapp from coin dealer William P. Brown sometime around 1900. … The Clapp Family collection was sold intact to Louis E. Eliasberg, Sr. in February 1942 for what was at the time the extraordinary sum of $100,000. Upon the sale of the collection, the Clapp Family ledger passed into the hands of the Eliasberg Family, where it has remained until today. … Ex John H. Clapp Library; ex Louis E. Eliasberg, Sr. Library; ex Richard A. Eliasberg Library.’</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>John H. Clapp notebook record of U.S. gold &amp; regular issue coins, 1890-1910, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

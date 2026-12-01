@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     id="nnan0144"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" id="nnan0144" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
    <eadheader langencoding="iso639-2b">
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0144</eadid>
       <filedesc>
@@ -29,7 +25,7 @@
       <did>
          <head>Descriptive Summary</head>
          <unittitle>Thomas Burke letter</unittitle>
-         <physloc audience="internal">Rare Book Room - Pamphlet - Folio - A-HA</physloc>
+         <physloc>Archives Pamphlet--Box 9, Folder 13</physloc>
          <physdesc>
             <extent>1 letter</extent>
          </physdesc>
@@ -39,7 +35,7 @@
          <origination>
             <persname authfilenumber="http://numismatics.org/authority/burke" role="xeac:entity">Burke, Thomas</persname>
          </origination>
-         <unitdate normal="1778">1778 December 20</unitdate>
+         <unitdate normal="1778">1778</unitdate>
          <repository>American Numismatic Society</repository>
       </did>
       <controlaccess>

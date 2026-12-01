@@ -1,0 +1,87 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0283</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>John Ferguson Douglas letters and coin envelopes, 1912-1977</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="1912/1977">1912 - 1977</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user Zachary Doe.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>John Ferguson Douglas letters and coin envelopes</unittitle>
+            <abstract> Letters and paper coin envelopes sent by John Douglas Ferguson to J. C. Levesques.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 11, Folder 5</physloc>
+            <physdesc>
+                <extent>44 coin envelopes and 2 letters</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Douglas, John Ferguson</persname>
+                
+            </origination>
+            <unitdate normal="1912/1977" type="inclusive">1912 - 1977</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            
+            
+            <persname authfilenumber="n87149269" source="lcnaf">Gravel, Ludger, 1864-1933</persname>
+            
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            
+            
+            <subject>Numismatics, Canadian</subject>
+        <subject>Coin holders</subject>
+            <subject>Coin catalogs</subject>
+            <persname>Levesque, J. C.</persname>
+            <persname>Lees, W.A.D.</persname>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Notes</head>
+            <p>Letters and paper coin envelopes sent by John Douglas Ferguson to J. C. Levesques. Includes forty-four coin envelopes that at one time held the coins of Ferguson, Ludger Gravel, and William Andrew Dickson Lees. On the envelopes are handwritten notes dating from the early to mid 20th century, including description, price paid, date bought, and provenance. There are names of coin shops and numismatic societies on some of them. Also present are two letters sent by Ferguson totalling eight pages, and these are dated September 11 and 27, 1977. In them, Ferguson reminisces about his early years in numismatics in Canada and discusses the buying and selling of coins and tokens. He talks about European traditions and early Canadian numismatists. There are lists of coins sold to J. C. Levesques and mention of a discount on coin sales. He gives his thoughts on the new 1977 Canadian coins and mentions a future visit in Florida. A flattened box sent by Henry Grunthal is stamped December 12, 1947.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Notes</head>
+            <p>John Douglas Ferguson (1901-1981) was a Canadian numismatist, collector, and president of the American Numismatic Association (ANA). Born in Ontario, Ferguson moved to Rock Island, Quebec, where he headed the firm of Spencer Supports. Known as the “Dean of Canadian Numismatics,” Ferguson had extensive collections of Canadian coins, tokens, medals, and paper money. It was eventually acquired by the Bank of Canada. The Canadian medals were sold to the Riveredge Foundation. These can be seen at the Glenbow Museum in Calgary, Alberta. Parts of his collection were sold at auction by Kreisberg and Schulman in 1957. Ferguson served as vice president of the ANA from 1939 to 1941, afterwards serving as its twenty-third president until 1943. He received the ANA medal of merit in 1947 and the Farran Zerbe Memorial Award in 1966. In 1969 he established and sponsored the J. Douglas Ferguson Award for living numismatists who have greatly contributed to the advancement of numismatics in Canada. In 1971 he established the J. Douglas Ferguson Historical Research Foundation to finance numismatic research and scholarship. He died in Cocoa Beach, Florida, in 1981. The following year he was elected to the ANA Numismatic Hall of Fame.</p>
+        <p>J. C. Levesque is a Canadian collector and numismatist. He is known for his interest in Canadian coins in particular. He published articles in the Canadian Numismatic Journal on coin cataloging. </p>
+            <p>Ludger Gravel (1864-1933) was a Canadian businessman, philanthropist, politician, and collector. At age sixteen he entered the hardware business of Thomas Wilson in Montreal where he picked up Wilson’s passion for numismatics. He became a major businessman in manufacturing throughout Canada. He devoted much of his time to donating to hospitals, public education institutions, and the Roman Catholic Chinese community of Montreal. He served as director of the Montreal Technical School between 1921 and 1928 and as city alderman in 1927. For his contributions he was lauded and decorated by the Equestrian Order of the Holy Sepulchre of Jerusalem as well as the French and Chinese governments. He was a member of the Numismatic and Antiquarian Society of Montreal, serving on its executive committee beginning in 1902. In 1901 he established the Ludger Gravel Medal for student achievement in arithmetics. In 1908 he joined the American Numismatic Association and led their organizing and entertainment committees for its conventions in Montreal in 1909 and 1923. He died of a heart attack in April 1933 and was buried in Montreal. In 2014 he was inducted into the ANA’s Numismatic Hall of Fame.</p>
+            <p>William Andrew Dickson Lees (1859-1942) was a Canadian judge and numismatist. Born to a prominent Ottawa family, Lees spent most of his life working in the newly developing towns of central Alberta. He graduated at the University of Toronto before training in law at Osgoode Hall in Toronto where he graduated in 1882. While attending school he served in the 2nd Battalion, Queen’s Own Rifles, eventually attaining the rank of captain in 1885, where he took command of the first company of the forty-third  “Ottawa and Carleton” Battalion of Rifles. After his military career, he opened his own law office and became County Crown Attorney for Charleton from 1893 to 1895. In 1909 he was appointed judge of the District Court of Wetaskiwin, Alberta. He joined the American Numismatic Association in 1913 and began to publish articles in “the Numismatist.” Though not a member of the American Numismatic Society, he did make donations to the ANS Library in 1918. The Wetaskiwin Times reported in 1934 that he had the best coin collection in Western Canada. He died of peritonitis in 1941 while undergoing surgery for a ruptured appendix.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Donated by William Burd. He got it from the Chicago Coin auction of the Phil Carrigan Estate of Miscellaneous Numismatic items on November 9, 2022. Burd donated it to the ANS, November 1, 2023. </p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>John Ferguson Douglas letters and coin envelopes, 1912-1977, Archives, American Numismatic Society. </p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

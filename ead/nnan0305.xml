@@ -1,0 +1,75 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0305</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Text of a talk given by Michael Bates at the New York Numismatic Club, 1970s.</titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-14">May 14, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Text of a talk given by Michael Bates at the New York Numismatic Club</unittitle>
+            <abstract>Text of a talk on Islamic coins by Michael L. Bates.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 14, Folder 19</physloc>
+            <physdesc>
+                <extent>29 pages</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="n87900424" source="lcnaf">Bates, Michael L.</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">1970s</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <subject>Coin images</subject>
+            <subject>Coins, Islamic</subject>
+            <genreform authfilenumber="gf2011026363" source="lcgft">Speeches</genreform>
+            <genreform>Inventories</genreform>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Speech written by ANS curator Michael L. Bates and presented at a meeting of the New York Numismatic Club in the 1970s on the subject of rare Islamic coins with images. The speech, likely called “Images on Islamic Coins,” was edited both by hand and by typewriter. Also includes a handwritten list and short description of 62 coins.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p> Michael L. Bates was born in Louisville, Kentucky, in 1941. He obtained bachelor (1963) and doctorate (1975) degrees from the University of Chicago, with his education and research culminating in his dissertation, Yemen and Its Conquest by the Ayyubids of Egypt (A.D. 1137-1202). He served as assistant curator (1970-1972), associate curator (1972-1977), and curator of Islamic coins (1977-2004), with his thirty-four year term of service as an ANS curator being the longest in the Society’s history</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Found in library office pile 11/18/2024</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Text of a talk given by Michael Bates at the New York Numismatic Club and list of coins, 1970s, Archives, American Numismatic Society. </p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

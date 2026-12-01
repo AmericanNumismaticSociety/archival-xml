@@ -1,0 +1,71 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0306</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Photographic plates of Sumner Healey’s collection of coins and medals, circa 1932.</titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-14">May 14, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Photographic plates of Sumner Healey’s collection of coins and medals</unittitle>
+            <abstract>2 photographic plates and envelope</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 14, Folder 17</physloc>
+            <physdesc>
+                <extent>2 leaves and envelope</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Healey, Sumner</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">circa 1932</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Photographs</genreform>
+            <subject>Coins, American</subject>
+            <subject>Washington, George, 1731-1799–Numismatics</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Two pages of photographs featuring Sumner Healey’s collection of 319 coins, medals, and tokens showing George Washington, dated from 1778 to the late 1780s, some of which are said to be exceedingly rare. There is a typewritten note on the back of one of the pages of photographs.  </p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Sumner Healey was an antiques dealer with a well-known shop located at 686 Lexington Avenue in New York and later at 942 Third Avenue. He was also the author of a book entitled The Interesting Collection of Sumner Healey.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Photographic plates of Sumner Healey’s collection of coins and medals, circa 1932, Archives, American Numismatic Society. </p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

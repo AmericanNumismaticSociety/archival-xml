@@ -1,0 +1,90 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0328</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Presbrey-Leland records for Lydio Emanuel memorial by Robert Weinman, 1977-1978</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-12-03">December 3, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by Philip Quinn-Simmons.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Presbrey-Leland records for Lydio Emanuel memorial by Robert Weinman, 1977-1978</unittitle>
+            <abstract>Records pertaining to a bust for Lydio Emanuel memorial designed and sculpted by Robert Weinman for Presbrey-Leland Memorials.
+</abstract>
+            <physloc>Archives Pamphlet--Box 14, Folder 2</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>Presbrey-Leland Memorials</corpname>
+            </origination>
+            <unitdate normal="1977/1978" type="inclusive">1977 - 1978</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <odd>
+            <p>Water damage prior to accession.</p>
+            <head>Condition</head>
+        </odd>
+        <relatedmaterial>
+            <p>Robert A. Weinman papers, 1968-1992, ANS Archives.
+</p>
+            <head>Related Material</head>
+        </relatedmaterial>
+        <scopecontent>
+            <p>Contains records (July 1977-September 1978) pertaining to a bust for a monument to Lydio Durojaiye Emanuel of Lagos, Nigeria, designed and sculpted by Robert Weinman at Presbrey-Leland Memorials Studios for client J. O. Emanuel. Includes original design (hand-drawn) and layout; original contract (with duplicates) between Presbrey-Leland and J. O. Emanuel; invoices and work orders; correspondence between Robinson Presbrey, J. O. Emanuel, Robert Weinman, and contractors associated with the project; telegrams from Robinson Presbrey to J. O. Emanuel and contractors; handwritten miscellany pertaining to order process; dock receipts for shipping monument; and photographs of monument, bust, and Weinman’s work studio. </p>
+        </scopecontent>
+        <controlaccess>
+            <genreform>Correspondence</genreform>
+            <subject>Sculptors</subject>
+            <persname>Weinman, Robert A., 1915-2003</persname>
+            <genreform>Photographs</genreform>
+            <genreform>Sketches</genreform>
+            <genreform>Invoices</genreform>
+            <subject>Medalists--United States</subject>
+        <persname>Emanuel, Lydio Durojaiye</persname><persname>Emanuel, J. O.</persname></controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>American medallic artist Robert A. Weinman (1915-2003) was born in New York City. He was the youngest son of American sculptor Adolph Alexander Weinman (1870-1952), who gained fame in the numismatic field for designs such as the Winged Liberty, or Mercury, dime and Walking Liberty half dollar. Weinman served an apprenticeship with his father for ten years, during which time he also attended the Art Student’s League and the National Academy of Design. He was a member of the Army Air Corps from 1942 to 1945, where he learned the art of photography. In 1948 he opened his own studio in New York City and then moved his business to Bedford, New York, in 1972. He won the National Sculpture Society’s Bennett Prize in 1952 for the sports medals he designed for the National Collegiate Athletic Association. In 1964 he received the American Numismatic Society’s J. Sanford Saltus award, a silver medal designed by his father, who was himself a recipient of the award in 1920. He designed the 1974 medal of the American Revolution Bicentennial Administration and received the Numismatic Art Award for Excellence in Medallic Sculpture in 1975. He was a past and honorary president of the National Sculpture Society, receiving their Gold Medal in 1997. Throughout his lifetime, he designed more than one hundred medals, including works for New York University, the American Institute of Architects, and the American Academy of Arts and Sciences. He retired to Winston-Salem, North Carolina, in 1988.
+</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Donated by Woodlawn Cemetery, July 2025, which provided the following note: “In 2011, the Woodlawn Cemetery and Conservancy acquired 101 file drawers containing archival records from Presbrey-Leland Memorials, a well-known New York based monument maker. The company had recently changed ownership, and were seeking storage for their historic business records. Out of Presbrey-Leland’s many clients, Woodlawn was one of the most prominent, accounting for thousands of monuments. Due to the large amount of records pertaining to Woodlawn, we agreed to take on the entire collection. Avery Architectural and Fine Arts Library at Columbia University selected a portion of the collection that they deemed to have notable historical significance, leaving the rest to be processed on site at Woodlawn. In the years following the acquisition, Woodlawn staff, interns, and volunteers had undertaken the gargantuan task of labelling each file with the location of the finished monument.  In 2025, Woodlawn hired an archivist, Maddy Heller, to complete the processing of the Presbrey-Leland collection, and to begin digitization efforts. Upon further examination of the collection, it became clear that while the vast majority of the collection pertained to monumentation at Woodlawn, we were also in possession of hundreds of records relating to cemeteries and institutions across the tri-state area and beyond. Since the collection was entirely unprocessed, we decided to simultaneously rehouse the files relating to Woodlawn and attempt to distribute all other records to the appropriate repositories.”
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Presbrey-Leland records for Lydio Emanuel memorial by Robert Weinman, 1977-1978, American Numismatics, Archives.
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

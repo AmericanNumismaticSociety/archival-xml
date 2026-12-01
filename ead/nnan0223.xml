@@ -1,0 +1,76 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0223</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>S. H. &amp; H. Chapman correspondence, 1890-1901</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-06-20">June 20, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>S. H. &amp; H. Chapman correspondence</unittitle>
+            <abstract>A collection of letters to Samuel Hudson Chapman and Henry Chapman primarily concerning Washington medals.</abstract>
+            <physloc>Archives Pamphlet--Box 4, Folder 9</physloc>
+            <physdesc>
+                <extent>8 pages (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="53013589" source="viaf">Chapman, Henry, 1859-1935</persname>
+                <persname>Chapman, Samuel Hudson, 1857-1931</persname>
+            </origination>
+            <unitdate normal="1890/1901" type="inclusive">1890 - 1901</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>This collection contains correspondence to Samuel Hudson Chapman and Henry Chapman. Included are a note that identifies the last letter in the folder as written by Isaac F. Wood; a letter from Charles Cournell? (reading uncertain) to Henry Chapman, dated December 6, 1901, about the manufacture of andirons and tongs; a letter from L. Bayard Smith to S. H. and H. Chapman, dated February 20, 1890, discussing Washington medals; a list of Washington medals wanted, written in Smith’s handwriting and dated 1896; another list of Washington medals wanted by Smith which, judging by the letterhead and the watermark, may belong with the letter from 1890; two rubbings of Washington medals; and a letter, said to be from Wood, describing a Washington medal by C. C. Wright, and making reference to Smith and Chapman.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="53013589" source="viaf">Chapman, Henry, 1859-1935</persname>
+            <persname>Chapman, Samuel Hudson, 1857-1931</persname>
+            <persname authfilenumber="36216516" source="viaf">Wright, Charles Cushing, 1796-1857</persname>
+            <persname>Wood, Isaac F.</persname>
+            <persname>Smith, L. Bayard</persname>
+            <subject>Washington, George (Medals of)</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Samuel Hudson Chapman (1857-1931) and Henry Chapman (1859-1935) were Philadelphia-born coin dealers. They went into business together as S. H. &amp; H. Chapman, Numismatists and Antiquaries, and were both active members of the American Numismatic Association.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>S. H. &amp; H. Chapman correspondence, 1890-1901, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

@@ -1,9 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xmlns:xlink="http://www.w3.org/1999/xlink"
-     id="nnan0133"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" id="nnan0133" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
    <eadheader langencoding="iso639-2b">
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0133</eadid>
       <filedesc>
@@ -38,7 +33,7 @@
          <langmaterial>
             <language langcode="eng">English</language>
          </langmaterial>
-         <unitdate normal="1860/2999">1860-ongoing</unitdate>
+         <unitdate normal="1860/2099">1860 - 2099</unitdate>
          <repository>American Numismatic Society</repository>
          <note>
             <p>PORTIONS OF THE FINDING AID ARE SUPPRESSED FROM PUBLIC VIEW. ANS staff can log into Staff View for the full record group description.</p>
@@ -58,8 +53,8 @@
       <dsc>
          <c id="c_9b5b7eff6425c85ccb3efd43ead3bb0c" level="series">
             <did>
-               <unittitle>Numismatic Notes and Monographs printer correspondence and record of production</unittitle>
-               <unitdate>1860-ongoing</unitdate>
+               <unittitle>Numismatic Notes and Monographs printer correspondence and record of production, 1920-1936</unittitle>
+               
                <physdesc>
                   <extent>0.75 cubic foot (1 box and one loose notebook)</extent>
                </physdesc>
@@ -343,6 +338,23 @@
                </did>
             </c>
          </c>
-      </dsc>
+      <c id="c_22e9dcb4259bfcccfdb609f85c49397d" level="series">
+    <did>
+        <unittitle>Miscellaneous publishing records</unittitle>
+    
+    </did>
+<c id="c_d56ea6334c7a7dc3aed003f15e047419" level="file">
+    <did>
+        <unittitle>Sawyer McArthur Mosser editor correspondence, 1957-1959 (filed in box 1 of Numismatic Notes and Monographs printer correspondence series)</unittitle>
+    
+    </did>
+</c>
+            <c id="c_42c659b83b26f84a2f353bf22c25e84f" level="file">
+    <did>
+        <unittitle>David Walter – Drafts or notes for comet article, AJN 24, 1890</unittitle>
+    
+    </did>
+</c></c>
+        </dsc>
    </archdesc>
 </ead>

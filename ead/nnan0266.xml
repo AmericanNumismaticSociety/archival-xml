@@ -1,0 +1,83 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0266</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Thomas Pollock letter to William Pollock, April 27, 1863</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="1863-04-27">April 27, 1863</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by Zachary Doe</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Thomas Pollock letter to William Pollock</unittitle>
+            <abstract>A double-sided letter on United States mint letterhead from Thomas Pollock to his brother William Pollock about family matters and Fred Eckfeldt. 
+</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 8, Folder 16</physloc>
+            <physdesc>
+                <extent>1 letter</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Pollock, Thomas Caldwell</persname>
+            </origination>
+            <unitdate normal="1863-04-27" type="inclusive">April 27, 1863</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>United States mint</genreform>
+            <genreform>Denver mint</genreform>
+            <persname authfilenumber="nr91038686" source="lcnaf">Pollock, James, 1810-1890</persname>
+            <persname>Pollock, Thomas Caldwell, 1802-1878</persname>
+            <persname>Eckfeldt, Fred</persname>
+            <genreform>Correspondence</genreform>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Letter written by Thomas Pollock on April 27, 1863, to his brother William Pollock. He refers to letters sent by William Pollock about their mother, including mention of a $50 check that was cashed at the Exchange Bank. He also notes that Fred Eckfeldt “leaves today for Denver City as melter and refiner of the Denver mint.”
+</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Thomas Caldwell Pollock (1802-1878) was the brother of James Pollock (1810-1890), director of the US mint and former governor of Pennsylvania. </p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Purchased by Harry Bass for the Society, Armand Champa sale, Bowers and Merena, November 17, 1994, lot 452
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No custodial history information on file.</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Thomas Pollock letter to William Pollock, April 27, 1863, Archives, American Numismatic Society</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

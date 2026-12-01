@@ -1,0 +1,74 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0321</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Réflexions sur la science des médailles, 1816</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-11-24">November 24, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Réflexions sur la science des médailles</unittitle>
+            <abstract>Handwritten copy of a pamphlet, “Réflexions sur la science des médailles,” 1816.</abstract>
+            <physloc>Archives Pamphlet--Box 14, Folder 6</physloc>
+            <physdesc>
+                <extent>1 pamphlet</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname audience="internal">Unknown</persname>
+            </origination>
+            <unitdate normal="1816" type="inclusive">1816</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Pamphlets</genreform>
+            <subject>Medals</subject>
+            <subject>Art medal-work</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Handwritten pamphlet, “Réflexions sur la science des médailles,” likely copied from a printed pamphlet that was published in Paris,1816. Includes preface and footnotes. </p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Unknown. </p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>1816 document (among other 17th and 18th century French documents) from Frank Katen in 1951. Discovered in bin full of offprints, etc., 12/12/2022.</p>
+        </acqinfo>
+        <accessrestrict audience="internal">
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Réflexions sur la science des médailles, 1816, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

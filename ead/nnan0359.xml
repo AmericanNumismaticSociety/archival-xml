@@ -1,0 +1,84 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0359</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Italian letters and documents about Italian unification, medallions, and medals, 1647-1866</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-03-16">March 16, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Italian letters and documents about Italian unification, medallions, and medals</unittitle>
+            <abstract>Italian documents about medals, medallions, and Italian unification.
+</abstract>
+            <physloc>Archives Pamphlet--Box 13, Folder 2</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="ita">Italian</language>
+            </langmaterial>
+            <origination>
+                <corpname audience="internal">Various</corpname>
+            </origination>
+            <unitdate normal="1647/1866" type="inclusive">1647 - 1866</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <subject>Italian medals</subject>
+            <subject>Risorgimento (Italian history)</subject>
+            
+            <genreform>Photographs</genreform>
+            <genreform>Inventories</genreform>
+            <genreform>Correspondence</genreform>
+        <persname>Emanuel, Victor II 1820-1878</persname>
+            <persname>Goetz, Karl 1875-1950</persname>
+            <genreform>Broadsides (Notices)</genreform>
+            <genreform>Poetry</genreform>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains a 1924 letter from Karl Goetz to M. Majer about Italian medals; a broadside honoring Victor Emanuele II and his armies, 1866; a handwritten storage inventory of Italian medals and medallions; epic poems about maritime efforts in the unification of Italy 1821-1866; a land grant and marriage approval from the Papal Government Italy and cyanotype of an Italian family, 1856; a document written in 1647 and amended in 1790; a letter to Domenico Targhetta from his father, 1839; a broadside honoring Nicolo Vescovo from 1866; an American Numismatic Society sales invoice from 1916; and an Illustrated London News article about a Swedish archaeology expedition in Cyprus in 1929. 
+</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Victor Emanuel II (1820-1878) was King of Italy and became the first king of an independent, united Italy since the 6th century, a title he held until his death in 1878. Borrowing from the old Latin title Pater Patriae of the Roman emperors, the Italians gave him the epithet of "Father of the Fatherland".
+</p>
+        <p>Karl Goetz (1875-1950) was a German engraver whose medals are a visual cacophony of images designed to provoke social commentary and ridicule their subjects. Images of skeletons, emaciated people, buzzards, caricatures of President WoodrowWilson and other influential persons and harsh subject titles confront the viewer of the medals. Little is known about their personal life. 
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Italian letters and documents about Italian unification, medallions, and medals, 1647-1866, Archives, American Numismatic Society.
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

@@ -1,9 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xmlns:xlink="http://www.w3.org/1999/xlink"
-     id="nnan0116"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" id="nnan0116" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
    <eadheader langencoding="iso639-2b">
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0116</eadid>
       <filedesc>
@@ -31,7 +26,7 @@
          <head>Descriptive Summary</head>
          <unittitle>Correspondence and speech on Huey Long satirical medal </unittitle>
          <abstract>Letters and other materials relating to the presentation to the ANS of a satirical medal to honor an unknown attacker of Senator Huey Long of Louisiana.</abstract>
-         <physloc audience="internal">Rare Book Room - Pamphlet - Archives 1</physloc>
+         <physloc audience="external">Archives Pamphlet--Box 1, Folder 3</physloc>
          <physdesc>
             <extent>1 folder</extent>
          </physdesc>

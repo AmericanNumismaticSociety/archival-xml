@@ -1,0 +1,81 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0268</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>John J. Ford telegram to Walter Breen, November 1950</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="1950-11">November, 1950</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user Zachary Doe.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>John J. Ford telegram to Walter Breen</unittitle>
+            <abstract>Western Union telegram sent by John J. Ford to Walter Breen, November 1950, with annotations by Breen.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 8, Folder 9</physloc>
+            <physdesc>
+                <extent>1 leaf, 1 envelope</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="no2005010259" source="lcnaf">Ford, John J., Jr</persname>
+            </origination>
+            <unitdate normal="1950-11" type="inclusive">November, 1950</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <persname authfilenumber="no2005010259" source="lcnaf">Ford, John J., Jr</persname>
+            <persname authfilenumber="n80037881" source="lcnaf">Breen, Walter H.</persname>
+            <persname authfilenumber="no96068634" source="lcnaf">Raymond, Wayte, 1886-1956</persname>
+        <genreform authfilenumber="300026909" source="aat">telegrams</genreform>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A Western Union telegram sent by John J. Ford to Walter Breen. The telegram confirms an employment interview between Walter Breen and Wayte Raymond. It states that Ford will meet Breen at the information booth at Grand Central Station. There are annotations by Breen on the back of the telegram and on both sides of the envelope. These notes relate to: an expense account of $75 brought on the trip; the itinerary of his trip to New York; subway train directions to various locations; outlines of questions for the American Numismatic Society, the Brooklyn Coin Club, an unidentified doctor of Beaver, Pennsylvania; a quote from the Bible (Acts 17:7); a letter from Lyle J. Holverstoll; and others matters.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Walter H. Breen (1930?-1993) was the author of numerous numismatic works, including Proof Coins Struck by the United States Mint, 1817-1921 (1953), Walter Breen’s Encyclopedia of United States Half Cents (1984), and Walter Breen’s Complete Encyclopedia of U.S. and Colonial Coins (1988).
+</p>
+        <p>John J. Ford (1924-2005) was a renowned coin collector and dealer. Born in Hollywood, California, Ford moved to Queens, New York, at an early age. His interest in numismatics started young, and he bought his first coin in 1935 at the age of 11. He began working at Stack’s coin shop as a cataloger and delivery boy, eventually taking a full-time job there in 1942. He was drafted into the United States Army and served as an army cryptographer during World War II. In 1951 Ford joined the New Netherlands Coin Company where he worked for twenty years. He became an influential figure within the company due to his meticulous description of the grades and qualities of coins throughout New Netherlands’ catalogs. In 1990s, He was accused of attempting to sell fraudulent gold and silver bars. During his tenure at New Netherlands, Ford mentored Walter Breen. Together they wrote many of the more famous catalogs for the company. Ford’s collections included a wide variety of United States coins and medals and was estimated to be worth nearly $55 million at the time of his death.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Purchased by Harry Bass for the Society, Armand Champa sale, Bowers and Merena, October 21, 2019, lot 233
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No custodial history information on file.</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>John J. Ford telegram to Walter Breen, November 1950, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

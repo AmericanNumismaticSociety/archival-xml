@@ -1,0 +1,79 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0210</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Jefferson Davis letter to J. W. Scott, 1879</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-31">May 31, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Jefferson Davis letter to J. W. Scott</unittitle>
+            <abstract>A letter from Jefferson Davis to J. W. Scott concerning a Confederate coin that was stolen from his wife’s trunk.</abstract>
+            <physloc>Archives Pamphlet--Box 3, Folder 31</physloc>
+            <physdesc>
+                <extent>3 pages (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="32054612" source="viaf">Davis, Jefferson, 1808-1889.</persname>
+            </origination>
+            <unitdate normal="1879-05-10" type="inclusive">May 10, 1879</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <acqinfo>
+            <head>Provenance</head>
+            <p>Walter Scott, the son of John W. Scott, had the letter in his possession after his father passed away. In 1921 he presented the letter to John W. Reilly, Treasurer of the American Numismatic Society, for the Society's archives.</p>
+        </acqinfo>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A letter from Jefferson Davis, dated May 10, 1879, in which he reports that when his wife was on the prison ship at Hampton Roads, during Davis’ confinement at Fortress Monroe, her bags were searched and various coins, medals, and other valuables were stolen. One of these was specifically “a Confederate coin”, though he cannot determine whether it is the same coin belonging to his correspondent.</p>
+            <p>A photocopy of an article from “The Numismatist”, April 1921, titled “Mr. Thomas L. Elder’s Dinner”, in which the provenance of the Davis letter is explained. The letter was said to have concerned the Confederate half dollar coin, four of which had been struck at the New Orleans Mint in 1861, and had been written to J. W. Scott, who produced a restrike of the same coin in 1879.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <subject>Coins, Confederate States of America</subject>
+            <persname authfilenumber="32054612" source="viaf">Davis, Jefferson, 1808-1889.</persname>
+            <persname authfilenumber="160806538" source="viaf">Scott, J. W. (John Walter), 1845-1919</persname>
+            <corpname authfilenumber="126085739" source="viaf">American Numismatic Society (1907-)</corpname>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Jefferson Davis (1808-1889) was an American politician and the president of the Confederate States during the American Civil War from 1861 to 1865.</p>
+        <p>John Walter Scott (1845-1919) was an English-born entrepreneur who moved to the U.S. in order to take part in the California Gold Rush. He became a stamp dealer and was known as the Father of American Philately. He also traded in coins and was known for his publication of coin and stamp catalogs.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Jefferson Davis letter to J. W. Scott, 1879, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

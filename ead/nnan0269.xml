@@ -1,0 +1,82 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0269</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Joseph N. T. Levick invitation to an American Numismatic Society meeting, 1867</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2024-11-15">November 15, 2024</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user Zachary Doe.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Joseph N. T. Levick invitation to an American Numismatic Society meeting</unittitle>
+            <abstract>A single-sided printed invitation filled out by Joseph N. T. Levick and addressed to George H. Perine.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 8, Folder 10</physloc>
+            <physdesc>
+                <extent>1 leaf (12.5 x 20.5)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Levick, Joseph N. T. (Joseph Napoleon Tricot), 1828-1908</persname>
+                
+            </origination>
+            <unitdate normal="1867-11-14" type="inclusive">November 14, 1867</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            
+            <persname authfilenumber="n88071936" source="lcnaf">Mickley, Joseph J., 1799-1878</persname>
+            <persname>Perine, George H.</persname>
+            <subject>American Numismatic Society</subject>
+        <genreform authfilenumber="300027083" source="aat">invitations</genreform>
+        <persname>Levick, Joseph N. T. (Joseph Napoleon Tricot), 1828-1908</persname>
+        </controlaccess>
+        <scopecontent>
+            <p>A single-sided printed invitation filled out by Joseph N. T. Levick and addressed to George H. Perine for a meeting to be held at the American Numismatic and Archaeological Society on November 14, 1867. It mentions a display of coins recently purchased at the legendary Joseph Mickley sale.
+</p>
+            <head>Scope and Content Note</head>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Joseph Napoleon Tricot Levick (1828-1908) was an American coin dealer, member of the Numismatic and Archaeological Society of Philadelphia, treasurer of the American Numismatic and Archeological Society, and the founding editor of the American Journal of Numismatics. Originally from Philadelphia, by 1860 Levick had moved to New York City, where he worked at Woodgate &amp; Company as a liquor and wine importer. He had store cards made for the business, and similar tokens were a major collecting interest of his. In 1861 he served as a second lieutenant in the 70th regiment of the New York Volunteers, being promoted to captain for gallantry in the battle for Fort Magruder. For unknown reasons he resigned his commission in 1863, having served only two years. Returning to New York after the war, he became a banker and broker. In 1864 he helped to form the New York Numismatic Society with his neighbor and friend Robert Hewitt, but within a year that organization and its members had been subsumed by the American Numismatic Society. In 1866 he proposed what became the first numismatic journal in the United States, the American Journal of Numismatics, and served as its first editor. In the April 1869 issue, Levick and Sylvester Crosby published their influential study on the cents of 1793. Soon afterward, Levick served the ANS as treasurer, a position he held from 1867 to 1875. Levick sold his collection of coins and tokens, which included more than 20,000 pieces, in 1884. He died on September 7, 1908. In his will he left the ANS his coin catalogs, numismatic periodicals, books, and other numismatic literature.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Purchased by ANS, Important Numismatic Books sale 170, Kolbe and Fanning, June 15, 2024, lot 402</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No custodial history information on file.</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Joseph N. T. Levick invitation to an American Numismatic Society meeting, 1867, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

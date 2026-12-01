@@ -1,0 +1,81 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0273</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Bill Holberton letter to Roger Lane, November 24, 1972</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2024-11-20">November 20, 2024</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by Zachary Doe</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Bill Holberton letter to Roger Lane</unittitle>
+            <abstract>A typed letter from Bill Holberton to a Roger Lane, discussing coins Roger wants, along with discussions on the price of an Egypt Y-44 coin, book publishing, and three small-sized coins Holberton wanted to sell.
+</abstract>
+            <physloc>Archives Pamphlet--Box 9, Folder 5</physloc>
+            <physdesc>
+                <extent>1 letter</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="20936083" source="viaf">Sultan, Jem</persname>
+            </origination>
+            <unitdate normal="1972-11-24" type="inclusive">November 24, 1972</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="20936083" source="viaf">Sultan, Jem</persname>
+            <subject authfilenumber="sh2008000178" source="lcsh">Coins, Egyptian</subject>
+            <subject>Coins, Nepalese</subject>
+            <subject>Coins, Turkey.</subject>
+            <persname>Lane, Roger</persname>
+        </controlaccess>
+        <scopecontent>
+            <p>A one-page letter typed on Ottoman Empire Specialist letterhead and written by Bill Holberton to Roger Lane, on November 24, 1972. He refers to receiving a check for the purchase of two unnamed coins along with Roger’s want list. Holberton expresses interest in the price of Roger’s Egypt Y-44 coin, stating that the asking price in uncirculated condition was $125. Holberton references Roger’s interest in publishing a book on “mini” crowns of the world and speaks of his own book publishing plans that focus on large-sized coppers. Holberton mentions selling the following coins: Nepal, Ar-1/4 mohar; Nepal (City of Bhatgaon), AR-dam; Turkey, AR-akce. There are minor annotations on the back.</p>
+            <head>Scope and Content Note</head>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>William D. Holberton (Jem Sultan)–a coin collector, numismatic writer, and dealer–wrote “Coins of the Ottoman Empire and the Turkish Republic: A detailed Catalogue of the Jem Sultan Collection,” which documents one of the finest collections of Ottoman and Turkish coins ever assembled, now part of the ANS’s collections. He also wrote articles for the numismatic periodical, “Numismatic Messenger”.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>No provenance history information on file.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No custodial history information on file.</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Bill Holberton letter to Roger Lane, November 24, 1972, Archives, American Numismatic Society</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

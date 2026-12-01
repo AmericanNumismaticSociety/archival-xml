@@ -1,0 +1,72 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0316</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Howard R. Newcomb notebooks, 1936-1944</titleproper>
+                <author>William Tew</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-11-18">November 18, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Howard R. Newcomb notebooks</unittitle>
+            <abstract>Six notebooks prepared by Newcomb during the writing of United States Copper Cents, 1816-1857.</abstract>
+            <physloc>Rare Book Room</physloc>
+            <physdesc>
+                <extent>6 notebooks (1 box)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Newcomb, Howard R. (Howard Rounds), 1877-1945</persname>
+            </origination>
+            <unitdate normal="1936/1944" type="inclusive">1936 - 1944</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <persname>Hines, Henry Clay, 1856-1946</persname>
+            <subject authfilenumber="sh2009120563" source="">Coins, American--Collectors and collecting</subject>
+            <subject authfilenumber="sh85021837" source="">Cent</subject>
+            <genreform>Notebooks</genreform>
+        </controlaccess>
+        <scopecontent>
+            <p>This collection contains six notebooks prepared by Newcomb during the writing of United States Copper Cents, 1816-1857. Dated as 1937, these notebooks elucidate the original scope of the project as an updated version of Frank D. Andrew’s 1883 text of the same name. Highlights of these notebooks include correspondence and ephemera relating to Newcomb’s longstanding collaborative relationship with Henry C. Hines, including Hines’s notes on the description of large cent coins and his 1941 American Numismatic Association membership card.</p>
+            <head>Scope and Content Note</head>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Howard R. Newcomb was a collector of large cents born in Detroit, Michigan in 1877. Newcomb became interested in numismatics at a young age, first attending the American Numismatic Association’s annual convention in 1894, and becoming a member the same year. He joined the American Numismatic Society in 1910. While known for his writings on American large cents, his research and collection spanned across multiple subject areas, including silver coins and differences in mintmarks. He is most remembered for his publication of United States Copper Cents, 1816-1857, a definitive guide to late-date large cents. Upon retiring from his family’s Detroit-based department store, Newcomb, Endicott &amp; Co., in the 1920s he moved to Los Angeles where he continued to produce numismatic works until his death in 1945. The auction of his collection was managed by J.C. Morgenthau &amp; Co., and he was elected a member of the American Numismatic Association’s Hall of Fame in 1982.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Howard R. Newcomb notebooks, 1936-1944, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

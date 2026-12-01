@@ -1,0 +1,80 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0329</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Harold Mattingly letter to Louis West, undated</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-12-03">December 3, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by Philip Quinn-Simmons.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Harold Mattingly letter to Louis West, undated</unittitle>
+            <abstract>Letter about Roman coins surrounding the Edict of Diocletian from Harold Mattingly to Louis West.
+</abstract>
+            <physloc>Archives Pamphlet--Box 14, Folder 3</physloc>
+            <physdesc>
+                <extent>1 letter</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Mattingly, Harold, 1884-1964</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">undated</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <relatedmaterial>
+            
+        <p>Harold Mattingly correspondence to Hans Riggauer.</p>
+            <head>Related Material</head>
+        </relatedmaterial>
+        <controlaccess>
+            <genreform>Correspondence</genreform>
+            <subject>Coins, Ancient</subject>
+            <persname>Mattingly, Harold, 1884-1964</persname>
+            <persname>West, Louis C.</persname>
+            <subject>Coins, Roman</subject>
+        <subject>Sculptors, American</subject></controlaccess>
+        <scopecontent>
+            <p>Handwritten letter from Harold Mattingly to Louis West (undated) critiquing West’s study of the Edict of Diocletian. Mattingly provides his insights on the edict and asks questions about the coinage introduced at the time, the Diocletian follis, and how it compares to the Aurelian follis before it and to other coinage from the Roman period.
+</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Harold Mattingly (1884-1964) was a British classicist specializing in numismatics. He worked at the British Museum between 1910 and 1947. Louis C. West was the 15th president of the ANS, a professor in the classics department at Princeton University, and the author of six books on Roman economics. He also published articles on various other topics.
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Harold Mattingly letter to Louis West, undated, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

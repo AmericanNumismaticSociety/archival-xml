@@ -1,0 +1,78 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0259</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Shepard Pond letters and research notes on Haitian coinage, circa 1933, 1940</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-07-25">July 25, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Shepard Pond letters and research notes on Haitian coinage</unittitle>
+            <abstract>Letters and research notes of Shepard Pond on Haitian numismatics.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 8, Folder 13</physloc>
+            <physdesc>
+                <extent>0.01 cubic feet (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Pond, Shepard, 1889-1945</persname>
+            <persname>Bullowa, David M., 1912-1953</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">circa 1933, 1940</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <relatedmaterial>
+            <p>Contents have been scanned and are available as a PDF in Library Internal Drop 213578.</p>
+        </relatedmaterial>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Letters and research notes created by Shepard Pond on Haitian numismatics. They contain notes about Haitian bank notes, coins, and medalists, as well as letters to Mr. Buckley dated 1933, regarding Haitian, Caribbean, and black history and numismatics. In one of the notes, Pond laments the lack of time he’s had to finish his work on Haitian coins, citing publications and personal correspondence from 1933, while addressing an unnamed correspondent, implying that the notes were originally enclosed or intended to be enclosed with a letter. Some letters request publications related to Haiti. Also includes: a list of Haitian presidents, a list of publications about Haiti and numismatics, and a letter from David M. Bullowa dated 1940, thanking Pond for giving him an article on Balkan paper money and providing Pond a source he hadn’t previously been able to remember, after a brief meeting at the New York Club.</p>
+        </scopecontent>
+        <controlaccess>
+            
+            <subject>Coins, Haitian</subject>
+            <persname>Pond, Shepard, 1889-1945</persname>
+        <genreform>Correspondence</genreform>
+            <genreform>Research Notes</genreform>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Shepard Pond (1889-1945) of Boston, Massachusetts, was a director of Ivers &amp; Pond Piano Company. He was a founding member of the New England Numismatic Association and became the curator of numismatics at the Boston Numismatic Society and Massachusetts Historical Society. Pond also served as the president of the Boston Numismatic Society and governor of the American Numismatic Association. Pond published a number of monographs in the Numismatist and had an interest in coins and medals of the French Revolution, as well as American and Colonial coins. </p>
+        <p>David M. Bullowa (1912-1953) of Philadelphia, was a numismatist and coin dealer whose primary interests were in commemorative coins and paper money. He published The Commemorative Coinage of the United States: 1892-1938 (1938), and served as assistant editor of The Numismatist, the monthly magazine of the American Numismatic Association. He was a graduate of the Lincoln School of Columbia University’s Teachers College (1930) and the University of Wisconsin (1934). He was elected life fellow of the American Numismatic Society in 1936 and was inducted into the American Numismatic Association Hall of Fame in 1978.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Shepard Pond letters and research notes on Haitian coinage, circa 1933, 1940, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

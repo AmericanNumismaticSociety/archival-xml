@@ -1,0 +1,81 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0276</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>United States Army release of James H. Bullock’s given “Two Faced” bill, April 24, 1962</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="1962-04-24">April 24, 1962</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by Zachary Doe.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Two-faced error note press release and photograph</unittitle>
+            <abstract>Press release and photograph relating to an overstamped, two-faced one-dollar bill received by soldier James H. Bullock, noting its possible worth and mentioning the owner of another specimen.</abstract>
+            <physloc>Archives Pamphlet--Box 9, Folder 14</physloc>
+            <physdesc>
+                <extent>2 leaves and 1 photograph</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>United States Army Transportation Terminal Command (New Orleans)</corpname>
+                
+            </origination>
+            <unitdate normal="1962-04-24" type="inclusive">April 24, 1962</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform authfilenumber="gf2017027249" source="lcgft">Photographs</genreform>
+            <subject>Paper Money, American</subject>
+            <corpname>United States Army Transportation Terminal Command (New Orleans)</corpname>
+            <persname>Bullock, James H.</persname>
+        <genreform authfilenumber="gf2014026153" source="lcgft">Press releases</genreform>
+            <subject>Error notes</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Press release and photograph from the United States Army Transportation Terminal Command (New Orleans) relating to an overstamped, two-faced one-dollar bill received by soldier James H. Bullock. Includes discussion of its possible worth and mentions the owner of another specimen. Also discussed: Bullock’s acquisition of the note; information on Veronica Polk who found a similar bill; the current value of the bill; and the deployment of Bullock’s company. The black-and-white photograph shows Bullock in uniform holding the dollar to a mirror so both sides can be seen. The photograph’s reverse is stamped with a statement regarding publication restrictions.  </p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>James H. Bullock - a specialist 5 in the 238th Transportation Company, Terminal Service, United States Army Reserves from Magnolia, Arkansas. </p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>No provenance history on file.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No custodial history information on file.</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Two-faced error note press release and photograph, April 24, 1962, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

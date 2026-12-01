@@ -1,0 +1,75 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0303</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Frank Dewette Andrews letter, 1896. </titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-13">May 13, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Frank Dewette Andrews letter</unittitle>
+            <abstract>a</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 13, Folder 1</physloc>
+            <physdesc>
+                <extent>1 leaf</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Andrews, Frank Dewette</persname>
+            </origination>
+            <unitdate normal="1896" type="inclusive">1896</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <subject>Coin dies, American</subject>
+            
+            <subject authfilenumber="sh2004007698" source="">Coin dies</subject>
+            <subject authfilenumber="sh85084167" source="">Metals</subject>
+        <subject>Donations</subject>
+        <subject>Medals</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content</head>
+            <p>Letter dated May 23, 1896, from Frank Dewette Andrews and to American Numismatic Society librarian Bauman L. Belden offering 12 dies for donation. The dies were accessioned into the collection less than a month later, on June 11, 1896. The letter provides information on the finished medals made from the donated dies. The surfacing of the letter in 2024 allowed the ANS to pair the obverses and reverses of the dies and to establish metal compositions and mintage figures for two of the finished medals: the 1733 Rosa Americana copy and the 1860 Fireman’s Medal.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Frank DeWette Andrews (1847-1937) was a numismatist and philatelist with a life-long interest in genealogy, antiquarian history, and Indian relics. He was the author of a privately printed pamphlet on 268 varieties of U.S. cents, dating between 1816 and 1857, that he published in 1881 and later expanded into his second book on large cents, An Arrangement of United States Copper Coins 1816-1857. He became a trustee of the Vineland Historical and Antiquarian Society in 1888. Born in Southington, Hartford County, Connecticut, he later moved with his family to Landis Township, Cumberland County, New Jersey. </p>
+        <p>Bauman L. Belden (1862-1931) of Cranford, New Jersey, served the American Numismatic Society as librarian (1891-1896), secretary (1896-1903, 1905-1916), director (1909-1915), and council member (1906-1928). He sat on several society committees, including the Committee on Indian Peace Medals, which he chaired. He was the author of Medals and Publications of the American Numismatic Society (1915), Indian Peace Medals Issued in the United States (1927), and A Mint in New York (1930). He was a member of the American Numismatic Association and was active in the New York Numismatic Club. At the time of his death he was working on a project involving life-saving medals.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Frank Dewette Andrews letter, 1896, Archives, American Numismatic Society. </p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

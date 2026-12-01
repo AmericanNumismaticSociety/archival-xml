@@ -1,0 +1,79 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0384</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>David Bullowa scrapbook of coin and medal images and descriptions, circa 1940</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-06-22">June 22, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>David Bullowa scrapbook of coin and medal images and descriptions</unittitle>
+            <abstract>Scrapbook of ancient and medieval coin and medal descriptions
+</abstract>
+            <physloc>Rare Book Room--Scrapbooks</physloc>
+            <physdesc>
+                <extent>1 scrapbook</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            <language langcode="ger">German</language>
+            </langmaterial>
+            <origination>
+                <persname>Bullowa, David (1912-1953)</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">1940</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains a copy of the 1901 supplement to Hazlitt’s Coins of Europe used as a scrapbook for coin and medal images and their descriptions by David Bullowa. Each page of the book has cutout images and descriptions, possibly from coin auction catalogs, pasted onto it. All descriptions are in German or from a German source. Illustrations are of Roman, Greek, and Medieval European coins. Also included are newspaper articles in English pertaining to non-numismatic topics. The last page bears a dedication to David Bullowa. 
+</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform>Illustrations</genreform>
+            <genreform>Photographs</genreform>
+            
+            <subject>Coins, ancient Roman</subject>
+            <subject>Coins, ancient Greek</subject>
+            <subject>Coins, medieval--Europe</subject>
+        <genreform>Clippings (Information artifacts)</genreform><genreform>Scrapbooks</genreform></controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>David M. Bullowa (1912-1953) of Philadelphia, was a numismatist and coin dealer whose primary interests were in commemorative coins and paper money. He published The Commemorative Coinage of the United States: 1892-1938 (1938), and served as assistant editor of The Numismatist, the monthly magazine of the American Numismatic Association. He was a graduate of the Lincoln School of Columbia University’s Teachers College (1930) and the University of Wisconsin (1934). He was elected life fellow of the American Numismatic Society in 1936 and was inducted into the American Numismatic Association Hall of Fame in 1978.
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>David Bullowa scrapbook of coin and medal images and descriptions, circa 1940, Archives, American Numismatic Society
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

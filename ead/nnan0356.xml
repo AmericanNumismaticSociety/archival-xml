@@ -1,0 +1,373 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0356</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>American Numismatic Association Annual Convention Group Photographs, 1908-1956</titleproper>
+                <author>Harriet Williams</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-03-06">March 6, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user hpw.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>American Numismatic Association Annual Convention Group Photographs</unittitle>
+            <abstract>Photographs (prints) of people attending various American Numismatic Association conventions. Most are are housed on boards and some are matted. 
+
+</abstract>
+            <physloc>ANS Vault</physloc>
+            <physdesc>
+                <extent>1 cubic foot (1 flat box)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>American Numismatic Association</corpname>
+            </origination>
+            <unitdate normal="1908/1956" type="inclusive">1908 - 1956</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Group photographs taken at annual American Numismatic Association meetings from 1908 to 1956.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>The American Numismatic Association (ANA) is an organization founded in 1891 by George Francis Heath. Located in Colorado Springs, Colorado.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Many were likely purchased for the ANS from Bowers and Merina’s auction number 3 of the Armand Champa Library (September 10, 1995).</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Annual Convention Group Photographs, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    <dsc>
+            <c id="c_f0485f542b2392d1c957119191d5f51b" level="otherlevel" otherlevel="Box">
+    <did>
+        <unittitle>Box 1 of 1</unittitle>
+    
+    </did>
+<c id="c_2cf3ff6960602e58d6cfeb15c265f91b" level="item">
+    <did>
+        <unittitle>1. A.N.A. Convention Group Photograph, Philadelphia Mint, main stairs, October 1, 1908. </unittitle>
+    
+    </did>
+                    <note>
+                        <p>Postcard of photograph (5 1/2″W x 3 1/2″H) addressed to Theodor Rohde in Vienna, Austria and postmarked November, 1908.  Photocopy of The Numismatist lists people in photograph: 1, Henry Chapman; 2, Farran Zerbe; 3, Howland Wood; 4, Mrs. Farran Zerbe; 5, Mrs. Henry Chapman; 6, Miss Laura Collings; 7, Mrs. Waldo C. Moore; 8, Herbert Niklewicz; 9, H. O. Granberg; 10, F. G. Duffield; 11, J. H. Clapp; 12, E. H. Adams; 13, D. A. Williams; 14, George A. Larned; 15, Thomas W. Voetter; 16, T. L. Elder; 17, W. S. Chattin; 18, S. K. Nagy; 19, Dr. J. M. Henderson; 20, Elmer S. Sears; 21, H. R. Newcomb; 22, R. W. McLachlan; 23, William Poillon; 24, J. C. Mitchelson; 25, M. Marcuson; 26, Henry Hammelman; 27, George W. Devinny; 28, T. Louis Comparette; 29, Waldo C. Moore; 30, Joseph H. Geis. </p>
+                    </note>
+</c>
+            <c id="c_f67087394d66fc628ac2e1001e29bec1" level="item">
+    <did>
+        <unittitle>2. A.N.A. Convention Group Photograph, Philadelphia Mint main entrance steps, undated, (9 3/4"W x 8 1/4"H) . </unittitle>
+    
+    </did>
+                    <note>
+                        <p>Photo includes H. O. Granberg, Howland Wood, Farran Zerbe, and Henry Chapman. Date is unlisted, but likely taken at ANA Convention in 1908, same/similar date as [1]. </p>
+                    </note>
+</c>
+                <c id="c_6788302af2aed3d6b23c072bca207b20" level="item">
+    <did>
+        <unittitle>3. A.N.A. Convention Group Photograph, Chicago, Illinois, August 28 to 31, 1911. </unittitle>
+    
+    </did>
+                    <note>
+                        <p>Outdoor group photograph (13 1/2"W x 10 1/4"H) on steps; taken by Kautmann, Weimer, &amp; Fabry Co.; notes on back indicate that people in the photograph include: Henry Chapman, Max Mehl, and more.</p>
+                    </note>
+</c>
+                <c id="c_19804959dec9d384f63e0da8c212526b" level="item">
+    <did>
+        <unittitle>4. A.N.A. Convention Group Photograph, Baltimore, Maryland, September 25, 1916. </unittitle>
+    
+    </did>
+                    <note>
+                        <p>Outdoor group photograph taken behind statue; photograph includes Howland Wood. </p>
+                    </note>
+</c>
+                <c id="c_ef5a5b3decf7f27a4e199c2c970cec40" level="item">
+    <did>
+        <unittitle>5. A.N.A. Convention Group Photograph, Philadelphia, Pa. , October 4 to 8, 1919</unittitle>
+    
+    </did>
+                    <note>
+                        <p>Group photograph (14 1/2"W x 11 3/4"H) on outdoor steps; taken by Bell &amp; Fischer, one person’s face on the far left appears to be misprinted. </p>
+                    </note>
+</c>
+            <c id="c_00f192daba48919d57a4c57f7835314d" level="item">
+    <did>
+        <unittitle>6.  A.N.A. Convention Group Photograph, Boston, Mass. August 23, 1921.</unittitle>
+    
+    </did>
+                    <note>
+                        <p>Outdoor group photograph taken on steps of Boston Art Museum. </p>
+                    </note>
+</c>
+                <c id="c_4c4862bff9b0fe693309cda17897ec31" level="item">
+    <did>
+        <unittitle>7. A.N.A. Convention Group Photograph, Rochester, NY, August, 1928.</unittitle>
+    
+    </did>
+                    <note>
+                        <p>Outdoor group photograph (19"W x 10"H) appears to be taken in a park; dated on the back as August, 1928; Champa sale, Bowers and Merena, 1995, Lot #2026.</p>
+                    </note>
+</c>
+                <c id="c_24e60af9a3a92ac2cbfebceccb9009bd" level="item">
+    <did>
+        <unittitle>8. A.N.A. Convention Group Photograph, Rochester, NY, Undated.</unittitle>
+    
+    </did>
+                    <note>
+                        <p>Postcard of photograph with seated group (5 1/2″W x 3 1/2″H). </p>
+                    </note>
+</c>
+                <c id="c_ab4a2f69d6b30fd230744fa5828e4265" level="item">
+    <did>
+        <unittitle>9. A.N.A. Convention Group Photograph, Buffalo, NY, 1930. </unittitle>
+    
+    </did>
+                    <note>
+                        <p>Outdoor group photograph (12 1/2"W x 9 1/2”H); location and date noted on back of photograph. </p>
+                    </note>
+</c>
+                <c id="c_580e47ae00a451a0f3868c75341ab0b0" level="item">
+    <did>
+        <unittitle>10. A.N.A. Convention Group Photograph Cincinnati, Ohio, 1931. </unittitle>
+    
+    </did>
+                    <note>
+                        <p>Outdoor group photograph (14 1/2"W x 8 1/2"H) note on back includes the names Foster Lardner, Geo French, Albert Grinnel (Correction – Albert Grinnell), T-James Clark (Correction – T. James Clarke), Geo Gillete, B. Max Mehl, and Farran Zerbe; Champa sale, Bowers and Merena, 1995, Lot #2027.</p>
+                    </note>
+</c>
+                <c id="c_260ba00ad7943e0643ad1d65d6483a3d" level="item">
+    <did>
+        <unittitle>11. A.N.A. Convention Group Photograph, Los Angeles, California, 1932.</unittitle>
+    
+    </did>
+                    <note>
+                        <p>Outdoor group photograph (14”W x 5”H) background provides view of city buildings. </p>
+                    </note>
+</c>
+            <c id="c_624cdc671e641da6b540aeac497a6bfd" level="item">
+    <did>
+        <unittitle>12. A.N.A. Convention Group Photograph, Los Angeles, California, August 26, 1932.</unittitle>
+    
+    </did>
+                    <note>
+                        <p>Indoor group photograph (19"W x 10”H) at a banquet at the Biltmore Hotel.
+
+</p>
+                    </note>
+</c>
+                <c id="c_8adb31621dfdda3b9bc235179d724449" level="item">
+    <did>
+        <unittitle>13. A.N.A. Convention Group Photograph, Chicago, Illinois, August 26 to 31, 1933.</unittitle>
+    
+    </did>
+                    <note>
+                        <p>Group photograph (14 1/2"W x 7 1/2"H) taken on outdoor steps by Burke and Koretke Photo. 
+
+</p>
+                    </note>
+</c>
+                <c id="c_2f01c69a1b69dabafd84c7b09d7816b4" level="item">
+    <did>
+        <unittitle>14. A.N.A. Convention Group Photograph, Cleveland, Ohio, August 18-23, 1934.</unittitle>
+    
+    </did>
+                    <note>
+                        <p>Outdoor group photograph (27 1/2"W x 12”H) Champa sale, Bowers and Merena, 1995, Lot #2028. </p>
+                    </note>
+</c>
+            <c id="c_3ca2be2aa4c5b5965583eb2d079c2d5e" level="item">
+    <did>
+        <unittitle>15. A.N.A. Convention Group Photograph, Pittsburgh, PA, August 24-29, 1935 Outdoor group photograph (18 1/4"W x 10”H). </unittitle>
+    
+    </did>
+</c>
+                <c id="c_1b897a841861b1aadfa514698694ac6f" level="item">
+    <did>
+        <unittitle>16. A.N.A. Convention Group Photograph, Pittsburgh, PA, August 24-29, 1935. Duplicate of 15.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_4265180555d600fdf44318327130b556" level="item">
+    <did>
+        <unittitle>17. A.N.A. Convention Group Photograph, Minneapolis, Minnesota, 1936. </unittitle>
+    
+    </did>
+                    <note>
+                        <p>Indoor group photograph (16”W x 6”H); taken by Rich Photo Service; note on back indicates the location, event, and year.  </p>
+                    </note>
+</c>
+            <c id="c_7030224d9f327029b6da30c302958125" level="item">
+    <did>
+        <unittitle>18. A.N.A. Convention Group Photograph, August 21-26, 1937, Washington, D.C.</unittitle>
+    
+    </did>
+                    <note>
+                        <p>Outdoor group photograph of Silver Jubilee (21 1/2”W x 10”H) on steps. by Rideout in 1937. </p>
+                    </note>
+</c>
+                <c id="c_9a27738acd5be6ed3f609546c692f547" level="item">
+    <did>
+        <unittitle>19. A.N.A. Convention Group Photograph, August 21-26, 1937, Washington, D.C.</unittitle>
+    
+    </did>
+                    <note>
+                        <p>Duplicate of 18; Champa sale, Bowers and Merena, 1995, Lot #2030.</p>
+                    </note>
+</c>
+                <c id="c_9b13b25a2d66ad3965ac267a4b508e66" level="item">
+    <did>
+        <unittitle>20. A.N.A. Convention Group Photograph Annual Banquet, Washington, DC., August 25, 1937.</unittitle>
+    
+    </did>
+                    <note>
+                        <p> Indoor group photograph (20 1/2"W x 10”H) most people are seated at round tables, with others seated at the banquet table, all with plates, glasses, cutlery, and food in front of them; taken by Rideout. </p>
+                    </note>
+</c>
+            <c id="c_5e75e43a593c895c6846b9822dd6fc74" level="item">
+    <did>
+        <unittitle>21.  A.N.A. Convention Group Photograph, Columbus, Ohio, August 13-18, 1938. </unittitle>
+    
+    </did>
+                    <note>
+                        <p>Outdoor group photograph (22 3/4"W x 9 3/4"H); note on back indicates month, year, and location. </p>
+                    </note>
+</c>
+                <c id="c_d6c54ed1d6b702cb8b3cc47db150eb76" level="item">
+    <did>
+        <unittitle>22. A.N.A. Convention Group Photograph of 50th Annual Convention, Philadelphia, PA, 1941. </unittitle>
+    
+    </did>
+                    <note>
+                        <p>Outdoor group photograph at the Benjamin Franklin Hotel; building visible in background; taken by Quaker Photo Service Co. in 1941. Oversized, kept separately.</p>
+                    </note>
+</c>
+                <c id="c_a4c69c5263c6a162ad69b1cc45102062" level="item">
+    <did>
+        <unittitle>23. A.N.A. Convention Group Photograph, Chicago, Illinois, September 11, 12, 13, 1943. </unittitle>
+    
+    </did>
+                    <note>
+                        <p>Indoor group photograph (18 1/2”W x 10”H) at the La Salle Hotel; present members are both seated and standing front of American flags; taken by Kaufmann &amp; Fabry. </p>
+                    </note>
+</c>
+            <c id="c_2223b8ac6fbab200e0bc8ae8887e3010" level="item">
+    <did>
+        <unittitle>24.  A.N.A. Convention Group Photograph, Chicago, Illinois, August 27, 1944.</unittitle>
+    
+    </did>
+                    <note>
+                        <p>Indoor group photograph (19” x 10”) La Salle Hotel in Chicago; taken by Kaufmann &amp; Fabry. </p>
+                    </note>
+</c>
+                <c id="c_34668d6fb198097a72879f2bdedb7cd3" level="item">
+    <did>
+        <unittitle>25. A.N.A. Convention Group Photograph, of 56th Anniversary Convention Banquet, Buffalo, NY, August 27, 1947. </unittitle>
+    
+    </did>
+                    <note>
+                        <p>. Indoor group photograph at the Hotel Statler (20”W x 10”H); most people are seated at round tables, with others seated at the banquet table, all with plates, glasses, cutlery, and food in front of them; three men on stage who appear to be musicians. </p>
+                    </note>
+</c>
+            <c id="c_96d2118b23407e82058d3544105d8e28" level="item">
+    <did>
+        <unittitle>26. A.N.A. Convention Group Photograph of 56th Anniversary Convention, Buffalo, NY, August 23-27, 1947.</unittitle>
+    
+    </did>
+                    <note>
+                        <p>Outdoor group photograph (21 3/4"W x 10”H. 
+
+</p>
+                    </note>
+</c>
+                <c id="c_7561aaa555fc569e2721f1f408bd2f65" level="item">
+    <did>
+        <unittitle>27. A.N.A. Convention Group Photograph, Boston, Mass., August 21-25, 1948. </unittitle>
+    
+    </did>
+                    <note>
+                        <p>Outdoor group photograph (26 1/2"W x 10”H) on steps; taken by FayFoto Boston. 
+
+</p>
+                    </note>
+</c>
+                <c id="c_038430f63b4c0993d87e9a15c901c440" level="item">
+    <did>
+        <unittitle>28. A.N.A. Convention Group Photograph, Boston, Mass., August 21-25, 1948.</unittitle>
+    
+    </did>
+                    <note>
+                        <p>Duplicate of [27]; Champa sale, Bowers and Merena, 1995, Lot #2032.
+
+</p>
+                    </note>
+</c>
+            <c id="c_a12f0210083beb4991af3fa0bd4859fb" level="item">
+    <did>
+        <unittitle>29. A.N.A. Convention Group Photograph, Milwaukee, Wisconsin, 1950.</unittitle>
+    
+    </did>
+                    <note>
+                        <p>Indoor group photograph (18 3/4"W x 12 3/4"H) photograph taken at a high angle; Champa sale, Bowers and Merena, 1995, Lot #2033. </p>
+                    </note>
+</c>
+                <c id="c_dea67f3e25dc4829cf96cb4267936f2c" level="item">
+    <did>
+        <unittitle>30. A.N.A. Convention Group Photograph, Phoenix, Arizona, 1951. </unittitle>
+    
+    </did>
+                    <note>
+                        <p>Indoor group photograph (16”W x 10 1/4"H) taken by Robert Markow Photography; note on back includes the names Abner Kriesberg (correction – Abner Kreisberg), Lewis Werner, Abe Kosoff, and Harry Boosel; Champa sale, Bowers and Merena, 1995, Lot #2034.</p>
+                    </note>
+</c>
+                <c id="c_1831255ef7d0be17d9bb7194f9d65596" level="item">
+    <did>
+        <unittitle>31.  A.N.A. Convention Group Photograph, Cleveland, Ohio, August 17-21, 1954.</unittitle>
+    
+    </did>
+                    <note>
+                        <p>Indoor group photograph (14 1/2"W x 12”H) at the Hotel Carter; most people are seated at round tables, with few seated at the banquet table, all have plates, glasses, cutlery, and food in front of them; Champa sale, Bowers and Merena, 1995, Lot #2035. </p>
+                    </note>
+</c>
+            <c id="c_7646d1e403a4bcfd325ca4d4029bc425" level="item">
+    <did>
+        <unittitle>32. A.N.A. Convention Group Photograph of 65th annual banquet, Chicago, Illinois, August 21-25, 1956. </unittitle>
+    
+    </did>
+                    <note>
+                        <p>Indoor group photograph (20”W x 10 1/2) taken at Congress Hotel; most people are seated at round tables, with fewer standing at the banquet table, except for some standing people and servers, all have plates, glasses, cutlery, and food in front of them; Champa sale, Bowers and Merena, 1995, Lot #2036.
+
+</p>
+                    </note>
+</c>
+            </c>
+        </dsc>
+    </archdesc>
+</ead>

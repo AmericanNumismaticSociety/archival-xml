@@ -1,0 +1,74 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0187</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Barclay Head correspondence to Henry A. Greene, 1904</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-23">May 23, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Barclay Head correspondence to Henry A. Greene</unittitle>
+            <abstract>A letter from Barclay Head to Henry A. Greene regarding a hypothesis about a Neapolitan coin.</abstract>
+            <physloc>Archives Pamphlet--Box 3, Folder 5</physloc>
+            <physdesc>
+                <extent>1 letter (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="54212430" source="viaf">Head, Barclay V. (Barclay Vincent), 1844-1914</persname>
+            </origination>
+            <unitdate normal="1904-03-29" type="inclusive">March 29, 1904</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A letter from Barclay Head at the British Museum to Henry A. Greene dated March 29, 1904, in response to Greene’s suggestions about a coin from Neapolis. Head explains that as he gets older he is less and less inclined to have any hypotheses about coins.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="54212430" source="viaf">Head, Barclay V. (Barclay Vincent), 1844-1914</persname>
+            
+            <persname>Greene, Henry A.</persname>
+        <subject>Attribution, Numismatic</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Barclay Vincent Head (1844-1914) was the keeper of the Department of Coins and Medals at the British Museum.</p>
+        <p>Henry A. Greene (1861-1950) was a collector of eclectic archaeological artifacts, including a large collection of ancient Greek coins.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Barclay Head correspondence to Henry A. Greene, 1904, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

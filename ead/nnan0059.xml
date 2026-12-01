@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd"
-     id="nnan0059">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd" id="nnan0059">
    <eadheader>
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0059</eadid>
       <filedesc>
@@ -12,7 +8,7 @@
          </titlestmt>
          <publicationstmt>
             <publisher>ANS Archives</publisher>
-            <date normal="2011">©2011</date>
+            <date normal="2011">2011</date>
             <address>
                <addressline>American Numismatic Society Archives</addressline>
                <addressline>75 Varick Street, 11th floor</addressline>
@@ -31,7 +27,7 @@
          <unittitle>Horace Havemeyer notebook and letter</unittitle>
          <abstract>Notebook containing notes handwritten in French describing Greek coins presented by Horace Havemeyer to the American Numismatic Society in February 1964, and a letter (February
 				18, 1903) from a coin seller to his grandfather, Henry (Harry) Osborne Havemeyer, which contains notes on a gold coin Henry had purchased.</abstract>
-         <physloc audience="internal">ANS Rare Book Room</physloc>
+         <physloc audience="internal">Archives Pamphlet--Box 10, Folder 3</physloc>
          <langmaterial>
             <language langcode="fre">French</language>
             <language langcode="eng">English</language>
@@ -39,7 +35,7 @@
          <origination>
             <persname authfilenumber="http://numismatics.org/authority/havenmeyer" role="xeac:entity">Havemeyer, Horace, 1914-1990</persname>
          </origination>
-         <unitdate normal="1903/1964" type="inclusive">1903 and mid-1900s</unitdate>
+         <unitdate normal="1903/1964" type="inclusive">1903 - 1964</unitdate>
          <repository>American Numismatic Society</repository>
          <physdesc>
             <extent>1 folder</extent>
@@ -48,24 +44,12 @@
             <daodesc>
                <p>A portion of a 1903 letter to Horace Havemeyer's grandfather</p>
             </daodesc>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6159/6243871551_5e90ab69ef_s.jpg"
-                    xlink:label="Square"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6159/6243871551_5e90ab69ef_t.jpg"
-                    xlink:label="Thumbnail"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6159/6243871551_5e90ab69ef_m.jpg"
-                    xlink:label="Small"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6159/6243871551_5e90ab69ef.jpg"
-                    xlink:label="Medium"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6159/6243871551_5e90ab69ef_z.jpg"
-                    xlink:label="Medium 640"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6159/6243871551_5e90ab69ef_b.jpg"
-                    xlink:label="Large"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6159/6243871551_5e90ab69ef_s.jpg" xlink:label="Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6159/6243871551_5e90ab69ef_t.jpg" xlink:label="Thumbnail"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6159/6243871551_5e90ab69ef_m.jpg" xlink:label="Small"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6159/6243871551_5e90ab69ef.jpg" xlink:label="Medium"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6159/6243871551_5e90ab69ef_z.jpg" xlink:label="Medium 640"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6159/6243871551_5e90ab69ef_b.jpg" xlink:label="Large"/>
          </daogrp>
       </did>
       <bioghist>

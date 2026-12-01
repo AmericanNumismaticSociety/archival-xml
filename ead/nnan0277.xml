@@ -1,0 +1,78 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0277</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper> French notebooks on Chinese and Japanese coins, history, language, and geography, approximately late 1700s to early 1800s</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date certainty="approximate">1700s Century </date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by Zachary Doe</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>French notebooks on Chinese and Japanese coins, history, language, and geography</unittitle>
+            <abstract>Nine notebooks, mostly in French, containing extensive notes on Chinese history, geography, rulers, language, and the coins of China and Japan.
+</abstract>
+            <physloc>Archives Pamphlet--Box 9, Folder 10</physloc>
+            <physdesc>
+                <extent>9 notebooks</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="fre">French</language>
+            </langmaterial>
+            <origination>
+                <persname audience="internal">Unknown Creator</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">late 1700s to early 1800s</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Nine notebooks from the late 1700s to early 1800s with handwritten text primarily in French. Two of the notebooks focus on the coins of China and Japan. The remaining seven detail Chinese history, geography, rulers, and language. Various important historical figures are highlighted and tables and lists are used to organize the information. Four of the booklets use pages from a textile book for their covers. The other four have plain blue covers with handwritten titles.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="gf2014026133" source="lcgft">Notebooks</genreform>
+            <subject authfilenumber="sh85027818" source="lcsh">Coins, Chinese</subject>
+            <subject authfilenumber="sh85027839" source="">Coins, Japanese</subject>
+        </controlaccess>
+        <bioghist>
+            
+            
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Gift of James Anderson, 2023.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No custodial history is on file</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>French notebooks on Chinese and Japanese coins, history, language, and geography, approximately late 1700s to early 1800s, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

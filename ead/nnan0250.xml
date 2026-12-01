@@ -1,0 +1,80 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0250</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Haller von Hallerstein coin sale to Herbert J. Erlanger typescript, 1951</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-07-18">July 18, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Haller von Hallerstein coin sale to Herbert J. Erlanger typescript</unittitle>
+            <abstract>A typescript listing coins and medals sold by the Haller von Hallerstein family to Herbert J. Erlanger.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 7, Folder 2</physloc>
+            <physdesc>
+                <extent>1 typescript (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            <language langcode="ger">German</language>
+            </langmaterial>
+            <origination>
+                <corpname>Karl and Maria von Haller’sche Familienstiftung</corpname>
+            </origination>
+            <unitdate normal="1951-07-23" type="inclusive">July 23, 1951</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>This bound typescript lists the coins and medals sold by the Karl and Maria von Haller’sche Familienstiftung to Herbert J. Erlanger. The title on the front cover is “Verzeichnis der Münzen = w. Medaillensammlung der Familie Haller von Hallerstein”. A contract inserted at the start of the book gives the sale date as July 23, 1951 and describes the collection as consisting of 124 gold coins and medals, 716 silver coins and medals, and 1,290 coins and medals made of other metals. One typewritten document and one handwritten document have been inserted at the back with additional notes about the coins. The American Numismatic Society has many holdings from Erlanger’s collection which may include some of the coins listed in this sale.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300028577" source="aat">typescripts</genreform>
+            <persname authfilenumber="7467332" source="viaf">Erlanger, Herbert Justin</persname>
+            <famname>Haller von Hallerstein</famname>
+            <corpname>Karl and Maria von Haller’sche Familienstiftung</corpname>
+            <subject authfilenumber="sh85027802" source="">Coins--Private collections</subject>
+            <subject authfilenumber="sh85027832" source="">Coins, German</subject>
+            <subject authfilenumber="sh99003762" source="">Medals, German</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Haller von Hallerstein is a noble patrician family from Nuremberg. They are first mentioned in documents dating from 1205 and belonged to the wealthy ruling oligarchy in the late Middle Ages and the Renaissance.</p>
+        <p>Herbert J. Erlanger (1906-1988) was born in Nuremberg, Germany, and became an expert in the coins of that city, publishing articles on the topic in The Numismatist and other publications, and in the books Die Reichsmünzstätte in Nürnberg and Nürnberger Medaillen. Erlanger was trained as an attorney at the University of Munich, and went on to represent motion picture companies such as Warner Brothers on the world market. He became an associate member of the American Numismatic Society in 1940 and a fellow in 1941. Stationed in Germany during World War II as a lieutenant in the United States Army, he acted as a liaison between the Society and German numismatists such as Max Bernhart, director of the numismatic cabinet of the Bavarian Academy of Science and recipient of the Huntington Medal (1946).</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Found in a pile of offprints (2022-12-22).</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Haller von Hallerstein coin sale to Herbert J. Erlanger typescript, 1951, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

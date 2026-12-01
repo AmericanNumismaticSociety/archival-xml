@@ -1,0 +1,105 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0220</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Assay Commission photographs, 1942-1972</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-06-14">June 14, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Assay Commission photographs</unittitle>
+            <abstract>Photographs of the United States Assay Commission for eight years between 1942 and 1972.</abstract>
+            <physloc>Archives Pamphlet--Box 3, Folder 4</physloc>
+            <physdesc>
+                <extent>8 folders</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>United States Assay Commission</corpname>
+            </origination>
+            <unitdate normal="1942/1972" type="inclusive">1942-1972</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <otherfindaid>
+            <head>Other Finding Aid</head>
+            <bibref>Kolbe &amp; Fanning. (2023). Assay Commission photographic archives. In Auction sale 166: Important numismatic literature (pp. 130-131). https://numislit.cdn.bibliopolis.com/images/upload/kolbefanningsale166.pdf</bibref>
+        </otherfindaid>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>This collection of photographs documents the members of the United States Assay Commission at annual conferences as they discuss their work, examine mint equipment, and pose for group portraits. The collection largely comes from newspaper services such as the archives of “Numismatic News” (Krause Publications), though some also appear to be less formal and may have been taken by members of the commission.</p>
+            <p>Folder 1, 1942: Two black and white photographs, 8 by 10 inches, depicting members of the 1942 Assay Commission counting and weighing coins. One photograph depicts Nellie Tayloe Ross, Ralph Smith, and Vernon Brown. The other depicts Joseph Moss, Grace Coy, Felix Blylan, and Clarence Powers.</p>
+            <p>Folder 2, 1961: Six black and white Polaroid photographs, five approximately 3 by 4 inches and one approximately 4.5 by 4 inches, depicting members of the 1961 Assay Commission. One depicts Chet Krause holding up his commission medal for the camera.</p>
+            <p>Folder 3, 1964: Eight black and white photographs, 8 by 10 inches, depicting members of the 1964 Assay Commission. The first depicts Margo Russell, Frederick W. Tate, and Eva Adams; the second Adams and Russell B. Robins; the third Adams and Reverend Noel F. Moholy; the fourth Tate, Adams, and Moholy; the fifth Michael Sura, Adams, Fern Miller, and Cab Atkins; the sixth Adams, Miller, and Carl G. Taylor; the seventh Richard S. Yeoman, Miller, Adams, and Sura; the eighth Adams, Pearl Mae Williams, and Taylor.</p>
+            <p>Folder 4, 1966: Eight black and white photographs, 8 by 10 inches, and one 5 by 6 depicting members of the 1966 Assay Commission. The first depicts A. I. Martin, Frederick W. Tate, Fern Miller, Pearl Mae Williams, Eva Adams, and Robert J. Grazier; the second R. Henry Norweb and Kathleen Boardman; the third Adams, Ken Bressett, and Philip L. Budd; the fourth Marian C. Swaney, Judge Thomas J. Clary, Irl C. Schoonover, Fred M. Downing, and Boardman; the fifth Frank M. Kruger, Jean Bradfield, Norweb, and Swaney; the sixth Schoonover and H. J. Friedman; the seventh Dorothy Tudor Atkins, William T. Louth, and an unidentified member; the eighth Budd and Grazier; and the ninth Clay, Downing and Bressett.</p>
+            <p>Folder 5, 1968: Twelve black and white photographs, 8 by 10 inches, depicting members of the 1968 Assay Commission. The first depicts Joseph P. Jordan, Thomas Hungerford, Robert Greenwood, and Raymond Williamson; the second an unidentified man, Charles L. Ruby, and Curtis B. Mateer; the third Grace Downing, John Cain, an unidentified man, and Thomas Powers; the fourth Arthur Sipe, Jordan, and Hungerford; the fifth Sipe, Clare Lieberman, and Hungerford; the sixth William A. Pettit, Marion Yeoman, and Daniel H. Brown; the seventh Yeoman and Robert E. Greenwood with two unidentified men; the eighth a large group of commission members standing in a circle; the ninth Frederick W. Tate, Walter Jones, Paul Maguire, Ruby, and Val C. Morgensen; the tenth Brown, William B. Camp, and Sol Silverman; the eleventh Sipe, Lieberman, and Yeoman, with other unidentified members; the twelfth Charles Sill and Julian S. Marks.</p>
+            <p>Folder 6, 1969: Thirteen black and white photographs, 8 by 10 inches, depicting members of the 1969 Assay Commission. Depicted are Judge Thomas J. Clary, William A. Jenkins, Voris King, Albert L. Baber, Harold B. Bareford, Adeline I. Bebee, Harmer B. Cole, Sr., Penelope Prewitt Cunningham, Kenneth R. Henderson, Charles R. Hoskins, Katherine Parker Mayo, Robert E. Medlar, James Roy Pennell, Jr., Roy G. Renderer, Eldo H. Stonecipher, James F. Towey, Samuel Witt, M. Wistar Wood, Theodore R. Young, Ray Byrne, Eva Adams, Mr. Carwile, and Charles Sill.</p>
+            <p>Folder 7, 1971: Twelve black and white photographs, 8 by 10 inches, depicting members of the 1971 Assay Commission. Depicted are Mary Brooks, Al C. Overton, Mary G. Roebling, Bryon F. Johnson, Jr., John M. Huebner, Kathryn E. Eckhardt, William B. Camp, Frank J. Russell, Robert M. Montgomery, Paul J. Maguire, Purnie E. Moore, Frances K. Trees, Paul J. McKinney, Henry M. Schachte, Thomas A. Malinowski, H. E. Almer, Kermit Wagner, David J. Levitt, Bernice F. Stevenson, and Suzanne Ellen Meyer.</p>
+            <p>Folder 8, 1972: Forty-three black and white photographs, 8 by 10 inches, and eight approximately 5 by 8 inches, depicting members of the 1972 Assay Commision. Depicted are Charles Sill, Mary Brooks, Aubrey E. Austin, Jr., Davis H. Carr, Daniel J. Cryor, Robert Duphorne, Richard B. Dusterberg, Paul W. Eggers, George M. Halpern, Warren S. Henderson, Thomas M. Higgins, Jr., Lewellyn A. Jennings, Sol Kaplan, Thomas E. Klunzinger, Robert F. Kriz, Frank C. P. McGlinn, Frank S. Robinson, Maria Estella Perez Roser, Hirsh N. Schwartz, Sam Sparks, Samuel A. Whitworth, Louis Weiser, Napoleon C. Zbyszewski, among others. Some photographs also depict signed bank notes, metalworks, and a numismatic exhibit.</p>
+        </scopecontent>
+        <controlaccess>
+            <corpname>United States Assay Commission</corpname>
+            <genreform authfilenumber="gf2017027249" source="lcgft">Photographs</genreform>
+            <subject authfilenumber="sh85008760" source="">Assayers</subject>
+            <persname authfilenumber="21382908" source="viaf">Ross, Nellie Tayloe, 1876-1977</persname>
+            <persname>Krause, Chet, 1923-2016</persname>
+            <persname authfilenumber="96764505" source="viaf">Adams, Eva Bertrand, 1908-1991</persname>
+            <persname authfilenumber="518154590206343081798" source="viaf">Sura, Michael H., 1900-</persname>
+            <persname authfilenumber="108081463" source="viaf">Miller, Fern V., 1892-1981</persname>
+            <persname authfilenumber="10125880" source="viaf">Yeoman, R. S. (Richard S.)</persname>
+            <persname authfilenumber="351148995760159750778" source="viaf">Norweb, R. Henry</persname>
+            <persname authfilenumber="108019928" source="viaf">Camp, William B., 1913-</persname>
+            <persname authfilenumber="6660000" source="viaf">Brooks, Mary E.</persname>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>The United States Assay Commission was a government body from 1792 to 1980 that supervised the annual testing of coins produced by the U.S. Mint to ensure they conformed to specified standards. The members of the commission were appointed every year and received a commemorative medal for their services.</p>
+        <p>Nellie Tayloe Ross (1876-1977) was a politician who served as the governor of Wyoming and was the first female Director of the U.S. Mint.</p>
+            <p>Grace Coy (-1981) was an active social worker and served as assistant secretary of the Eugene and Agnes E. Meyer Foundation. She was the widow of Wayne Coy, a politician who had served as chairman of the F.C.C.</p>
+            <p>Chet Krause (1923-2016) was a collector of coins, cars, and military vehicles. He bought and published “Military Vehicles Magazine” and founded the newspaper “Numismatic News”.</p>
+            <p>Eva Bertrand Adams (1908-1991) was an educator and lawyer who served as the Director of the Mint from 1961 to 1969.</p>
+            <p>Michael H. Sura (1900-) was the superintendent of the Philadelphia Mint.</p>
+            <p>Fern V. Miller (1892-1981) was the superintendent of the Denver Mint.</p>
+            <p>Richard Sperry Yeoman (1904-1988) was a commercial artist and coin collector who wrote a number of numismatic publications including “A Handbook of United States Coins” and “A Catalogue of Modern World Coins”.</p>
+            <p>R. Henry Norweb (1918-1995) was an American numismatist and President of the American Numismatic Society.</p>
+            <p>William Bacon Camp (1913-1975) was an American politician who served as Comptroller of the Currency from 1966 to 1973.</p>
+            <p>Mary Elizabeth Thomas Peavey Brooks (1907-2002) was an American politician and Director of the U.S. Mint between 1969 and 1977.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>This collection was donated by Kolbe &amp; Fanning on March 7, 2023, and was accessioned on March 15.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Assay Commission photographs, 1942-1972, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

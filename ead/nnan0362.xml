@@ -1,0 +1,83 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0362</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Edgar H. Adams correspondence, 1911-1916</titleproper>
+                <author>Danielle Schussel</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-04-08">April 8, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Edgar H. Adams correspondence</unittitle>
+            <abstract>Correspondence written by Edgar H. Adams and Commodore W.C. Eaton regarding the sale of mid-19th century American coins (pre- and post-Civil War).
+</abstract>
+            <physloc>Archives Pamphlet--Box 16, Folder 6</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Adams, Edgar H., 1868-1940</persname>
+            </origination>
+            <unitdate normal="1911/1916" type="inclusive">1911 - 1916</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains three letters and one money order relating to mid-19th century American three- and five-cent coins made of nickel and copper not dated to the Civil War. 
+</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform>Correspondence</genreform>
+            <persname>Eaton, Commodore, W. C., 1920</persname>
+            <subject>Indians of North America</subject>
+            <subject>Coins, American--collectors and collecting</subject>
+            <corpname>Adolph Hess Nachfolger--Frankfurt am Main, Germany</corpname>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Edgar H. Adams (1868-1940) of Bayville, Oyster Bay, and Brooklyn, New York, was a numismatic scholar, author, and collector who produced, among other works, reference guides to territorial and private gold coins. He also coauthored, with William H. Woodin, the book United States Pattern, Trial, and Experimental Pieces, a standard reference work on pattern coins. He served as editor of The Numismatist, the monthly journal of the American Numismatic Association, wrote a numismatic column for the New York Sun newspaper, and was a co-founder of the New York Numismatic Club (1908)
+</p>
+        <p>William Colgate Eaton (b. 1920) of Hamilton, New York, also known as Commodore W. C. Eaton, was an American naval officer, Freemason, and numismatist who collected 19th century American coins, including Civil War tokens. He was a member of the American Numismatic Association, where he contributed articles to its monthly magazine.
+</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Folders of letters found in clipping boxes by volunteer Harriet Williams (6/23/2025)
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Edgar H. Adams correspondence, 1911-1916, Archives, American Numismatic Society.
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

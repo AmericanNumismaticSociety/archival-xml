@@ -1,0 +1,69 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0311</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Mounted plates of coin and medal photographs, likely taken between 1886 and 1891.</titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-15">May 15, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Mounted plates of coin and medal photographs</unittitle>
+            <abstract>Two mounted photographic plates of metals and coins, likely from Chares Steigerwalt.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 14, Folder 15</physloc>
+            <physdesc>
+                <extent>2 plates</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Steigerwalt, Charles</persname>
+            </origination>
+            <unitdate normal="1886/1991" type="inclusive">1886 - 1991</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Two mounted plates of coin photographs. Angular writing on reverse, indicating it was written by Lyman Low, appears to say the photographs are from Charles Steigerwalt. </p>
+        </scopecontent>
+        <controlaccess>
+            <subject>Coins, United States</subject>
+            <subject>Medals--United States</subject>
+            <genreform authfilenumber="gf2017027249" source="lcgft">Photographs</genreform>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Charles Steigerwalt (1858-1912) was a member of the New York Numismatic Club, the American Philatelic Society, and the Philadelphia Stamp Club.  He served as a counterfeit detector for the American Numismatic Association and published The Coin Journal, Steigerwalt’s Coin Journal, and Numismatic News. He also published fixed price lists. </p>
+        <p>Lyman Haynes Low (1844-1924) was a coin dealer who published the book Hard Times Tokens in 1899. He was born in Boston, moved to New York City in 1870, and settled in New Rochelle in 1911. He joined the American Numismatic and Archeological Society (later the American Numismatic Society) in 1880 and served as its librarian from 1886 to 1891. He served with the 13th Massachusetts Volunteers in the Civil War, and was associated with the Scott Stamp and Coin Company for nearly 20 years, beginning in 1878.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

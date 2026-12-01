@@ -1,0 +1,72 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0348</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Letter from the Royal Mint, Australia, to the secretary at the American Numismatic Society</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-02-04">February 4, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user Philip Quinn-Simmons.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Letter from the Royal Mint, Australia, to the secretary at the American Numismatic Society</unittitle>
+            <abstract>Letter from Australian Royal Mint to the American Numismatic Society regarding the striking of proofs.
+</abstract>
+            <physloc>Archives Pamphlet File--Box 17, Folder 8</physloc>
+            <physdesc>
+                <extent>1 letter</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>Western Australia Perth Mint</corpname>
+            </origination>
+            <unitdate normal="1964" type="inclusive">1964</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Correspondence</genreform>
+            <subject>Proofs</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and content note</head>
+            <p>Letter from the deputy master of the Royal Australian Mint to the secretary at the American Numismatic Society informing them that the striking of proofs has been discontinued and no uncirculated coins will be issued. </p>
+        </scopecontent>
+        <bioghist>
+            
+            
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Letter from the Royal Mint, Australia, to the secretary at the American Numismatic Society, 1964, Archives, American Numismatic Society
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

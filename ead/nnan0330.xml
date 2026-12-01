@@ -1,0 +1,84 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0330</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Promotional material from private mints, 1949-1973, bulk 1968-1973</titleproper>
+                <author>William Tew</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-12-15">December 15, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user William Tew.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Promotional material from private mints</unittitle>
+            <abstract>Press releases, promotional photographs, and newspaper clippings relating to medals produced by various private mints throughout the 1960s and 1970s.</abstract>
+            <physloc>Archives Pamphlet--Box 15, Folders 4-7</physloc>
+            <physdesc>
+                <extent>4 folders</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination><corpname audience="internal">Various</corpname>
+                
+            </origination>
+            <unitdate normal="1949/1973" type="inclusive">1949 - 1973</unitdate>
+            
+        <unitdate normal="1968/1973" type="bulk">1968 - 1973</unitdate>
+        <repository>
+								<corpname>American Numismatic Society</corpname>
+							</repository>
+        </did>
+        <controlaccess>
+            <corpname>Medallic Art Company</corpname>
+            <corpname>The Franklin Mint</corpname>
+            <corpname>The Danbury Mint</corpname>
+            <subject>Medals, American</subject>
+            <subject>Medallic Art Company</subject>
+            <subject authfilenumber="sh91002576" source="">Sculptors--United States</subject>
+            <genreform authfilenumber="gf2017027249" source="lcgft">Photographs</genreform>
+            <genreform authfilenumber="gf2024026055" source="lcgft">Clippings</genreform>
+            <genreform authfilenumber="gf2014026153" source="lcgft">Press releases</genreform>
+            <genreform>Programs (Documents)</genreform>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>This collection contains press releases, promotional photographs, and newspaper clippings relating to medals produced by various private mints throughout the 1960s and 1970s. The bulk of these records are materials released by the Medallic Art Company including announcements of various commemorative medals and promotional material documenting the history of the mint. These materials showcase work produced by the Medallic Art Company independently, as well as their collaboration with organizations such as the United States Capitol Historical Society, the New York State American Revolution Bicentennial Commission, and the John F. Kennedy Center for the Performing Arts. Of particular interest are materials related to the Medallic Art Company’s relationship with the National Sculpture Society. These objects are primarily comprised of papers concerning the Society’s 75th anniversary and include celebration programs and press releases for an exhibition of medallic sculptors sponsored by the Medallic Art Company. Finally, there is a set of thirteen 8 x 10 photographs showcasing the operation of the Janvier reduction machine, galvano tanks, and medal presses at their 45th Street factory in New York. Other mints represented in this collection include the Franklin Mint, with press clippings and photographs focused on the opening of their Franklin Center mint in 1970, and the Danbury Mint. Throughout the collection there are various promotional materials for medals produced by independent societies such as the Medical Heritage Society and the American Negro Commemorative Society.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>The Medallic Art Company was founded in 1903 by Henri and Felix Weil. On a trip to Paris in 1902, Henri discovered and bought a Janvier reducing machine; a technology which allowed for the reduction of large-scale models to coin or medal size, circumventing the need for dedicated engravers. In 1919, with the financial backing of one Clyde Curle Trees, the Weil brothers expanded MACO’s operations by purchasing all the tools necessary to become a vertically integrated medal production company. In 1929 Trees bought the Weil brothers out of their shares but kept them on as supervisors of the mint. Throughout its history they produced reliefs of work by renowned sculptors such as Augustus Saint-Gaudens, Daniel Chester French, and Gutzon Borglum. They produced medals and awards such as the Pulitzer Prize, Congressional Medal of Honor, National Medal of Science, President‘s Medal for Freedom, and the Inaugural medals for eleven U.S. presidents. The Medallic Art Company relocated several times, first from New York to Danbury, Connecticut, in 1972, then to Sioux Falls, South Dakota, in 1991 and to Dayton, Nevada, in 1997. They were purchased in 2009 by the Northwest Territorial Mint and went out of business in 2017. In 2018 the American Numismatic Society acquired its archives of all pre-1998 dies, galvanos, die-shells, plasters, artwork, and databases.</p>
+        <p>The Franklin Mint is a private mint founded by Joseph Segal in 1964. Initially a subsidiary of Segal’s General Numismatics Corporation (GNC), the mint found early success in the production of silver coins and medals amidst rising silver prices. Throughout their history they produced national currencies for the Bahamas, Tunisia, Panama, and Trinidad. They produced several series of presidential medals, notably the Nixon-Agnew inaugural medal. Following sales peaks throughout the 1990s, the company saw declining profits throughout the 2000s, which resulted in restructuring efforts and mass layoffs in 2004.</p>
+            <p>The Danbury Mint was founded in 1969 by Ted Stanley and Ralph Glendinning. Their first release was a series of medals for the Apollo 11 Moon landing. While they have continued to produce medals commemorating historical figures and events, the company has also expanded to jewelry, die-cast models, and figurines.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Promotional material from private mints, 1949-1973, bulk 1968-1973, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

@@ -1,0 +1,75 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0228</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Paul Magriel ephemera from George Washington exhibition, 1954-1975</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-06-20">June 20, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Paul Magriel ephemera from George Washington exhibition</unittitle>
+            <abstract>Ephemera from Paul Magriel’s exhibition of George Washington coins, medals and tokens in 1956-7.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 5, Folder 6</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="50257904" source="viaf">Magriel, Paul, 1906-1990</persname>
+            </origination>
+            <unitdate type="inclusive" normal="1954/1975">1954 - 1975</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>This collection contains ephemera from Paul Magriel’s exhibition of George Washington coins, medals, and tokens in 1956-7, with some additional materials relating to Magriel or Washington. Included are: a black and white photograph, 2.5 x 3 inches, possibly depicting Magriel; an envelope of cut out photographs of Washington coins with descriptive text; a seven-page draft titled “Washington Coins and Tokens, 1783-1796”; eight black and white photographs, 8 x 10 inches, of presidential coins and medals (some duplicates); Numismatic News Weekly article “Initials Mar Rare Copper, Still Draws $6,300 Bid”, November 30, 1974, about a Washington copper half dollar coin; two typewritten pages about Washington coins, tokens, and medals; a black and white photograph, 8 x 10 inches, of Magriel’s collection on display in the exhibition, dated June 13, 1956; a newspaper article, dated June 10, 1956, “Washington Coin Collection Now on Exhibition” from a Springfield, Massachusetts newspaper; a children’s book titled “The Golden Stamp Book of George Washington” (1954); one cut-out and three postcards depicting Washington; two display cards describing Washington tokens and medals; Homer A. Hall’s owner’s statement regarding a 1792 Washington copper half dollar; an article in Antiquities, February 1957, by Magriel about Washington medals; a stack of index exhibit cards with typewritten text describing individual pieces from the exhibition, with several blanks; a photocopy of the envelope that had at some point contained this collection. </p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="gf2017027249" source="lcgft">Photographs</genreform>
+            <genreform authfilenumber="gf2014026093" source="lcgft">Ephemera</genreform>
+            <persname authfilenumber="50257904" source="viaf">Magriel, Paul, 1906-1990</persname>
+            <genreform authfilenumber="300429554" source="aat">newspaper clippings</genreform>
+            <subject authfilenumber="sh85145345" source="">Washington, George, 1732-1799--Numismatics</subject>
+            <subject authfilenumber="sh85145344" source="">Washington, George, 1732-1799--Medals</subject>
+        <subject authfilenumber="sh85046354" source="">Exhibitions</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Paul Magriel (1906-1990) was a dance librarian and archivist. He collected widely but with a specific interest in Americana and Washingtoniana. In 1956 he exhibited his collection of Washington coins, medals, and tokens at the Springfield Institution for Savings in his hometown of Springfield, Massachusetts. In 1957 the exhibition traveled to the Museum of the City of New York, and subsequently Washington, D.C.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Paul Magriel ephemera from George Washington exhibition, 1954-1975, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

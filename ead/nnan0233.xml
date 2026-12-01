@@ -1,0 +1,80 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0233</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Ömer Diler and Kenneth M. MacKenzie correspondence, 1991-2003</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-06-27">June 27, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Ömer Diler and Kenneth M. MacKenzie correspondence</unittitle>
+            <abstract>Correspondence between Ömer Diler and Kenneth M. MacKenzie concerning Islamic coins.</abstract>
+            <physloc>Archives Pamphlet--Box 6, Folder 11</physloc>
+            <physdesc>
+                <extent>Eight letters, five greetings cards, two maps, and a small catalog with an Islamic coin photograph (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="http://numismatics.org/authority/mackenzie" role="xeac:entity">MacKenzie, Kenneth M. (Kenneth Malcolm), 1917-2005</persname>
+                <persname authfilenumber="39501471" source="viaf">Diler, Ömer</persname>
+            </origination>
+            <unitdate normal="1991/2003" type="inclusive">1991 - 2003</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A series of letters between Diler and MacKenzie, which generally discuss Timurid mints and other Islamic coins. Maps and Islamic coin photographs are included, as well as five holiday greetings cards from MacKenzie to Diler. Also included is a letter, dated March 12, 1991, from Robert C. Grossman to MacKenzie about Timurid mints. Several of the letters from 2001 mention the September 11 terrorist attacks on the United States and the subsequent anthrax scare that delayed mail delivery.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="39501471" source="viaf">Diler, Ömer</persname>
+            <persname authfilenumber="http://numismatics.org/authority/mackenzie" role="xeac:entity">MacKenzie, Kenneth M. (Kenneth Malcolm), 1917-2005</persname>
+            <persname>Grossman, Robert C., 1943-1996</persname>
+            <subject authfilenumber="sh85027837" source="">Islamic coins</subject>
+            <subject>Coins, Ottoman</subject>
+        <subject authfilenumber="sh2001000147" source="">September 11 Terrorist Attacks, 2001</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>MacKenzie, Kenneth M. (Kenneth Malcolm), 1917-2005, was a Scottish-born book dealer, publisher of fine art books, and authority on the coinage of the Ottoman Empire. He worked in London and later the United States, where he joined the American Numismatic Society. His other affiliations included Numismatics International (Dallas), the International Banknote Society, the Oriental Numismatic Society, the Hellenic Numismatic Society, and the Turkish Numismatic Society.</p>
+        <p>Diler, Ömer 1945-2005, was born in Istanbul and educated as a chemical engineer but became interested in coins when he was given a rare Ottoman gold coin as a present in 1972, and thus his first numismatic interest was Ottoman currency. Long years spent at antique shops sifting through thousands of copper, silver, and gold coins—before they ended up in the melting pot—gave him a sound base of numismatic experience. He became astute at pinpointing mints, shrewd at differentiating the real from the fake, and adept at spotting the rare coin. His interests led him to learn Ottoman Turkish and Arabic, and his focus also changed from solely Ottoman numismatics to the much wider field of Islamic numismatics. He read extensively in his ever growing library, comparing his readings with coin samples. His earlier interest in collecting faded and was replaced by his research. His extensive work on Islamic mints continued to the end of his life. Eventually, his interest in the Ilkhanids surpassed his other interests; his book on the topic had been completed, and he was working on the corrections when he passed away. Now published, his Ilkhans: Coinage of the Persian Mongols will join his earlier book Titles and Epithets of Islamic Towns / Sehir Lakaplari (2001) as a definitive study. Another work that was near completion when he died, Islamic Mints, a reference book covering thousands of mints, will be published in the near future as well. Diler was the ANS’s Contributing Editor from Turkey for quite a number of years, and he served in this capacity for a number of other journals as well. He published articles frequently in many journals and was a frequent speaker at international numismatic conventions. He was one of those people who abandoned his profession for his hobby and made his hobby his profession. A meticulous and dedicated numismatist, Diler died of lung cancer on March 18, 2005.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>The collection seems to have been sent to the American Numismatic Society by Diler’s widow Emine Nur in 2006, the year after her husband’s death, as the enclosing envelope is included in this folder.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Ömer Diler and Kenneth M. MacKenzie correspondence, 1991-2003, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

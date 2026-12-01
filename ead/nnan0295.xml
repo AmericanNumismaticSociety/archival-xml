@@ -1,0 +1,76 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0295</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Descriptive catalog of a collection of Japanese medalets, insignias, badges, etc., likely from the early 20th century </titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-02">May 2, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Descriptive catalog of a collection of Japanese medalets, insignias, badges, etc.</unittitle>
+            <abstract>A typewritten descriptive catalog of Japanese medalets, insignias, badges, etc. </abstract>
+            <physloc audience="external">Archives Pamphlet--Box 12, Folder 3</physloc>
+            <physdesc>
+                <extent>0.01 cubic feet (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Unknown</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">likely from the early 20th century </unitdate>
+            
+        </did>
+        <custodhist>
+            <head>Provenance</head>
+            <p>Found in office 12/9/15.</p>
+        </custodhist>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Descriptive catalog of 203 Japanese medalets, insignias, badges, etc., that were mounted and numbered on 15 cardboards around the time the list was compiled. Includes: material commemorating victories in the Russo-Japanese War; the anniversaries of various Japanese temples; industrial exhibitions; poetical competitions; commercial associations; and more.  </p>
+        </scopecontent>
+        <controlaccess>
+            <genreform>Inventories</genreform>
+            <subject>Medals, Japanese</subject>
+            <subject>Badges</subject>
+            <subject>Japan</subject>
+        </controlaccess>
+        <bioghist>
+            
+            
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Descriptive catalog of a collection of Japanese medalets, insignias, badges, etc., likely from the early 20th century, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

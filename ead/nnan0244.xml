@@ -1,0 +1,112 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0244</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Alan Meghrig correspondence with EAC, 1969-1986</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-07-10">July 10, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Alan Meghrig correspondence with EAC</unittitle>
+            <abstract>A collection of correspondence sent to Alan Meghrig from the Early American Coppers club and its members.</abstract>
+            <physloc>Archives Pamphlet--Box 6, Folders 1-7</physloc>
+            <physdesc>
+                <extent>7 folders (approximately 50 letters)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Meghrig, Alan</persname>
+            </origination>
+            <unitdate normal="1969/1986" type="inclusive">1969 - 1986</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <otherfindaid>
+            <head>Other Finding Aid</head>
+            <p>Further details of this item can be found in the following auction catalog: Kolbe &amp; Fanning. (2023). Early American coppers correspondence. In Auction sale 167: Important numismatic literature, lot 316 (p. 53). https://numislit.cdn.bibliopolis.com/images/upload/kolbefanningsale167.pdf</p>
+        </otherfindaid>
+        <controlaccess>
+            <corpname authfilenumber="no2017014316" source="lcnaf">American Numismatic Society (1907- )</corpname>
+            <corpname>Early American Coppers</corpname>
+            <persname>Meghrig, Alan</persname>
+            <persname>Oliphant, Jeffrey</persname>
+            <persname>Weber, Bill</persname>
+            <persname>Naftzger, Ted</persname>
+            <persname authfilenumber="70669433" source="viaf">Weimer, William A.</persname>
+            <persname>Ralls, Phil</persname>
+            <persname>Ralls, Reneé</persname>
+            <persname authfilenumber="25808998" source="viaf">Stillinger, F. H.</persname>
+            <persname>Lapp, Warren A.</persname>
+            <persname authfilenumber="21136540" source="viaf">Reiver, Jules</persname>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <subject>Early American Coppers</subject>
+            <corpname>Bust Half Nut Club</corpname>
+            <persname>Chatham, Raymond</persname>
+            <persname>Hollins, Clinton</persname>
+            <persname>Oliphant, Paul</persname>
+            <persname>Wright, John D.</persname>
+            <persname>Collins, Jack</persname>
+            <persname>Nielsen, Dane B.</persname>
+            <persname authfilenumber="11678925" source="viaf">Bland, Del</persname>
+            <persname>Parks, William J.</persname>
+            <persname>Brown, Robinson S.</persname>
+            <persname>Heck, Chuck</persname>
+            <persname>Germain, Gregory Leo</persname>
+            <persname>Bush, Edward R.</persname>
+            <persname>Loring, Denis W.</persname>
+            <persname>Silberman, Herbert A.</persname>
+            <persname>Windon, Carl</persname>
+            <persname>Farnsworth, George M.</persname>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Folder 1: Membership correspondence and fixed price lists, 1969-1986. The correspondence chiefly concerns membership renewal and EAC events, with some letters about the purchase of coins and numismatic books. One letter encloses several copper impressions of coins. Correspondents include Jeffrey Oliphant, Bill Weber, Ted Naftzger, William A. Weimer, Phil and Reneé Ralls, Frank H. Stillinger, Warren A. Lapp, Jules Reiver, Raymond Chatham, and Clinton Hollins.</p>
+            <p>Folder 2: Correspondence, 1970-1978. These letters discuss numismatic publications and the compiling of an index for EAC, personal business between members, and some official club notices. Included are two programs for the annual EAC convention in 1978. Correspondents include Jeffrey Oliphant, Warren A. Lapp, Paul Oliphant, and the American Numismatic Society.</p>
+            <p>Folder 3: Correspondence with John D. Wright, 1970-1979. Some of the letters discuss the compiling of an index using computer cards, tapes, and programming languages such as Fortran, SNOBOL, and COBOL. Others discuss penny quizzes and membership dues. Included is a photocopy of some pages from “Silver Coinages of the Philadelphia Mint 1794-1916” by Walter Breen, and a print-out of EAC’s membership list with members’ addresses.</p>
+            <p>Folder 4: Correspondence with Jack Collins and Dane B. Nielsen, 1970-1977. Letters discuss the purchases of coins and numismatic literature, and EAC events.</p>
+            <p>Folder 5: Correspondence with Del Bland, 1969-1979. Letters discuss numismatic purchases and events. One letter forwarded from George M. Farnsworth provides some details about the Bust Half Nut Club.</p>
+            <p>Folder 6: Correspondence with Warren A. Lapp and William J. Parks, 1969-1974. Letters concern membership dues and the purchase of seven issues of “Penny-Wise”.</p>
+            <p>Folder 7: Miscellaneous correspondence, 1969-1980. Letters concern cleaning coins, numismatic events, coin exhibitions, photographing coins, coin lists, coin attributions and grading, and the printing of “Penny Whimsey”. Included are two membership cards and a membership certificate belonging to Meghrig, and a newspaper clipping from “Coin World”, October 30, 1974, about the indexing of “Penny-Wise”. Correspondents include Robinson S. Brown, Chuck Heck, Frank Stillinger, Jack Collins, Warren A. Lapp, Gregory Leo Germain, Edward R. Bush, Denis W. Loring, Herbert A. Silberman, Carl Windon, and William J. Parks.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Early American Coppers is a non-profit founded in 1967 for collectors of early U.S. copper coins, such as Colonials, Half Cents, Large Cents, and Hard Time Tokens. EAC publishes a bi-monthly magazine called “Penny-Wise” with original articles about the history, grading, attribution, and rarity of early coppers.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>This collection was bought at auction from Kolbe &amp; Fanning on June 10, 2023.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Alan Meghrig correspondence with EAC, 1969-1986, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

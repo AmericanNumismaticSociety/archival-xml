@@ -1,9 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xmlns:xlink="http://www.w3.org/1999/xlink"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd"
-     id="nnan0040">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd" id="nnan0040">
    <eadheader>
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0040</eadid>
       <filedesc>
@@ -45,24 +40,12 @@
             <daodesc>
                <p>An envelope containing a 1902 letter from M.J. Friedman of Chicago to S.H. &amp; H. Chapman </p>
             </daodesc>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6123/5933434981_1f6f9971a8_s.jpg"
-                    xlink:label="Square"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6123/5933434981_1f6f9971a8_t.jpg"
-                    xlink:label="Thumbnail"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6123/5933434981_1f6f9971a8_m.jpg"
-                    xlink:label="Small"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6123/5933434981_1f6f9971a8.jpg"
-                    xlink:label="Medium"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6123/5933434981_1f6f9971a8_z.jpg"
-                    xlink:label="Medium 640"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6123/5933434981_1f6f9971a8_b.jpg"
-                    xlink:label="Large"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6123/5933434981_1f6f9971a8_s.jpg" xlink:label="Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6123/5933434981_1f6f9971a8_t.jpg" xlink:label="Thumbnail"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6123/5933434981_1f6f9971a8_m.jpg" xlink:label="Small"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6123/5933434981_1f6f9971a8.jpg" xlink:label="Medium"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6123/5933434981_1f6f9971a8_z.jpg" xlink:label="Medium 640"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6123/5933434981_1f6f9971a8_b.jpg" xlink:label="Large"/>
          </daogrp>
       </did>
       <separatedmaterial>
@@ -140,28 +123,26 @@
       <dsc>
          <c id="c_f08bad3a8df5570f857fb45a3e3f9bbf" level="otherlevel" otherlevel="Box">
             <did>
-               <unittitle>Boxes 1-12</unittitle>
+               <unittitle>Boxes 1-21</unittitle>
             </did>
             <scopecontent>
                <head>Contents:</head>
-               <p>Box 1 A-BREN; Box 2 BRET-COU; Box 3 CRI-EZ; Box 4 F-G(1); Box 5 G(2)-J(1); Box 6 J(2)-M(1); Box 7 M(2)</p>
+               <p>Letters received by Henry and S.H. (Samuel Hudson) Chapman, arranged alphabetically by correspondent’s last name. Most date from 1902 to 1904, but some are from as early as 1886 and as late as 1915. Also includes Henry Chapman company correspondence, 1943-1949, mostly regarding payments and lists of coins sent on approval. The company was being run by his wife following his death in 1935.</p>
             </scopecontent>
-            <note>
-               <p>Boxes 1-12 contain letters received by Henry and S.H. (Samuel Hudson) Chapman, still folded and in envelopes, arranged alphabetically by correspondent’s last name. Most date from 1902 to 1904, but some are from as early as 1886 and as late as 1915. </p>
-            </note>
+            
          </c>
          <c id="c_8dd507123e449144c0c095bbf0c05531" level="otherlevel" otherlevel="Box">
             <did>
-               <unittitle>Box 12</unittitle>
+               <unittitle>Box 22</unittitle>
             </did>
             <scopecontent>
                <head>Contents:</head>
-               <p>(1) Y-Z correspondence; (2) Miscellaneous correspondence, 8 folders (4 folders: 1890-1905, 1916, also contains empty annotated envelopes from the Confederate States of America in which were sent bank notes from 1861-1863; 4 folders: Henry Chapman, 1927, 1930).</p>
+               <p>Non-business correspondence, including personal family letters, four issues of Extracts from the Minutes of the Yearly Meeting of Friends held in Philadelphia (1881, 1885, 1886,1907), and other miscellaneous items.</p>
             </scopecontent>
          </c>
          <c id="c_8b3d81dfe8fa5745d823272874710e01" level="otherlevel" otherlevel="Box">
             <did>
-               <unittitle>Box 13</unittitle>
+               <unittitle>Box 23</unittitle>
             </did>
             <scopecontent>
                <head>Contents:</head>
@@ -173,7 +154,7 @@
          </c>
          <c id="c_d734ca85967708263516d09486de8762" level="otherlevel" otherlevel="Box">
             <did>
-               <unittitle>Box 14</unittitle>
+               <unittitle>Box 24</unittitle>
             </did>
             <scopecontent>
                <head>Contents:</head>
@@ -182,7 +163,7 @@
          </c>
          <c id="c_aa3fa83c016134af70cc1c3a52105749" level="otherlevel" otherlevel="Box">
             <did>
-               <unittitle>Box 15</unittitle>
+               <unittitle>Box 25</unittitle>
             </did>
             <scopecontent>
                <head>Contents:</head>
@@ -193,16 +174,16 @@
          </c>
          <c id="c_b2ed91036c8fabd67bd1ce2b3b04d26f" level="otherlevel" otherlevel="Box">
             <did>
-               <unittitle>Box 16</unittitle>
+               <unittitle>Box 26</unittitle>
             </did>
             <scopecontent>
                <head>Contents:</head>
-               <p>Notebook labeled “My Coins &amp; Medals” with an inventory of world coins (1869);  Henry Chapman’s school notebook labeled “Latin” with notes on Roman history (1873); Mrs. Chapman’s household account book (1935-1946); Receipt book (1873-1896); Composition notebook labeled “Henry Chapman, Income Tax” (1935-1945); Composition notebook, “Income Tax” (1946?-1947); Ledger listing transactions with individuals and organizations (1919-1930); Annotated catalogs used as bid books by Henry Chapman (1878-1899, 1917); A set of what appears to be maps of early eighteenth century regions of various parts of the world, with hand-colored borders; Henry Chapman’s “Blacklist,” or “Men Reported Bad” (circa 1904-1906).</p>
+               <p>Notebook labeled “My Coins &amp; Medals” with an inventory of world coins (1869);  Henry Chapman’s school notebook labeled “Latin” with notes on Roman history (1873); Mrs. Chapman’s household account book (1935-1946); Receipt book (1873-1896); Composition notebook labeled “Henry Chapman, Income Tax” (1935-1945); Composition notebook, “Income Tax” (1946?-1947); Ledger listing transactions with individuals and organizations (1919-1930); Annotated catalogs used as bid books by Henry Chapman (1878-1899, 1917); A set of what appears to be maps of early eighteenth century regions of various parts of the world, with hand-colored borders; Henry Chapman’s “Blacklist,” or “Men Reported Bad” (circa 1904-1906); ledger used to record bids for sales, including the John Story Jenks sale (December 7-17, 1921).</p>
             </scopecontent>
          </c>
          <c id="c_43c2ef860367bee3affe8dc93934cde6" level="otherlevel" otherlevel="Box">
             <did>
-               <unittitle>Box 17</unittitle>
+               <unittitle>Box 27</unittitle>
             </did>
             <scopecontent>
                <head>Contents:</head>
@@ -211,7 +192,7 @@
          </c>
          <c id="c_e3755b3533346b45d5e1e8ade0d6deec" level="otherlevel" otherlevel="Box">
             <did>
-               <unittitle>Box 18</unittitle>
+               <unittitle>Box 28</unittitle>
             </did>
             <scopecontent>
                <head>Contents:</head>
@@ -220,7 +201,7 @@
          </c>
          <c id="c_8da8bffc6c1fcd237318338566716d15" level="otherlevel" otherlevel="Box">
             <did>
-               <unittitle>Box 19</unittitle>
+               <unittitle>Box 29</unittitle>
             </did>
             <scopecontent>
                <head>Contents:</head>

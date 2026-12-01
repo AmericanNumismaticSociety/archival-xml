@@ -1,9 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xmlns:xlink="http://www.w3.org/1999/xlink"
-     id="nnan0114"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" id="nnan0114" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
    <eadheader langencoding="iso639-2b">
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0114</eadid>
       <filedesc>
@@ -31,7 +26,7 @@
          <head>Descriptive Summary</head>
          <unittitle>Domenico Facci letters and sketch photographs for Homage to Israel medals</unittitle>
          <abstract>Photographs and letters relating to sculptor Domenico Facci's Homage to Israel medals which were based on Salvador Dalí’s sketches.</abstract>
-         <physloc audience="internal">Rare Book Room - Pamphlet File DOM-FREE</physloc>
+         <physloc audience="external">Archives Pamphlet--Box 1, Folder 4</physloc>
          <physdesc>
             <extent>1 folder</extent>
          </physdesc>
@@ -41,30 +36,18 @@
          <origination>
             <persname authfilenumber="http://numismatics.org/authority/facci" role="xeac:entity">Facci, Domenico, 1916-1994</persname>
          </origination>
-         <unitdate normal="1973/1975" type="inclusive">1973-1975</unitdate>
+         <unitdate normal="1973/1975" type="inclusive">1973 - 1975</unitdate>
          <repository>American Numismatic Society</repository>
          <daogrp>
             <daodesc>
                <p>One of twelve medals sculpted by Domenico Facci in commemoration of the 25th anniversary of Israel, 1973</p>
             </daodesc>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7237/7171887076_799e054943_s.jpg"
-                    xlink:label="Square"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7237/7171887076_799e054943_q.jpg"
-                    xlink:label="Large Square"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7237/7171887076_799e054943_t.jpg"
-                    xlink:label="Thumbnail"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7237/7171887076_799e054943_m.jpg"
-                    xlink:label="Small"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7237/7171887076_799e054943_n.jpg"
-                    xlink:label="Small 320"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7237/7171887076_799e054943.jpg"
-                    xlink:label="Medium"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7237/7171887076_799e054943_s.jpg" xlink:label="Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7237/7171887076_799e054943_q.jpg" xlink:label="Large Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7237/7171887076_799e054943_t.jpg" xlink:label="Thumbnail"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7237/7171887076_799e054943_m.jpg" xlink:label="Small"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7237/7171887076_799e054943_n.jpg" xlink:label="Small 320"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7237/7171887076_799e054943.jpg" xlink:label="Medium"/>
          </daogrp>
       </did>
       <controlaccess>
@@ -78,7 +61,7 @@
       </controlaccess>
       <scopecontent>
          <head>Scope and Content Note</head>
-         <p>Thirty-one 8x10 photographs of 13 sketches produced by Salvador Dali as designs for Homage to Israel medals commemorating the 25th anniversary of the State of Israel in 1973. The photographs were used by sculptor Domenico Facci to produce the bas reliefs for the medals. Also includes three letters and a bill pertaining to Facci’s work and a promotional booklet. </p>
+         <p>Thirty-one 8x 10 photographs of 13 sketches produced by Salvador Dali as designs for Homage to Israel medals commemorating the 25th anniversary of the State of Israel in 1973. The photographs were used by sculptor Domenico Facci to produce the bas reliefs for the medals. Also includes three letters and a bill pertaining to Facci’s work and a promotional booklet. </p>
       </scopecontent>
       <bioghist>
          <head>Biographical Note</head>

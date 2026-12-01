@@ -1,0 +1,60 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0325</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Arthur Houghton research materials, 1989-2004</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-11-25">November 25, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Arthur Houghton research materials</unittitle>
+            <abstract>Contains research materials, correspondence, coin plates, and images pertaining to Arthur Houghton’s research of coinage, primarily Seleucid. </abstract>
+            <physloc/>
+            <physdesc>
+                <extent>1 cubic foot (1 box)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination><persname>Houghton, Arthur</persname></origination>
+            <unitdate normal="1989/2004" type="inclusive">1989 - 2004</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did><scopecontent><head>Scope and Content Notes</head><p>Contains research materials, correspondence, coin plates, and images pertaining to Arthur Houghton’s research on coinage, primarily Seleucid. The box contains: photocopies and handwritten notes on Seleucid coins and Greek coins; images of Greek coins from the John Ward Collection; folders containing coin plates, images and negatives of coins and a floppy disk; images of coins of Antiochus and Seleucus; and a catalog on the tetradrachms of Antiochus. Includes letters between Houghton and Kevin Butcher, William E. Metcalf, Mark E. Hall and Mark Blackburn on Houghton’s project (1993-1994), letters with Y. T. Nercessian regarding Armenian coins (2004), and letters between Houghton and Wayne Moore, Silvia Hurter, Arnold Spaer, and Catharine C. Lorber on Antiochian and Seleucid coin research (1993), as well as notes from an unidentified correspondent in French (1993). Also contains photocopies of numismatic writings in English and French, journals and publications related to numismatics in English and German, and publications authored or co-authored by Houghton and Simon Bendall, or Stewart (?) primarily on antiochian and seleucid coins. </p></scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Arthur Houghton was president of the American Numismatic Society from 1995 to 2000. He was a graduate of Harvard College and Harvard Graduate School of Arts and Sciences and the American University of Beirut. After his studies he held positions in American embassies in Beirut, Amman, and Cairo as a US Foreign Service Officer. He founded Arthur Houghton Associates and also worked at the J. Paul Getty Museum before becoming international policy director at the White House Office of National Drug Control Policy. Houghton’s numismatic research was particularly focused on Seleucid coins, and he has published over sixty articles and several books. </p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Arthur Houghton research materials, 1989-2004, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

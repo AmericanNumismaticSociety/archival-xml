@@ -1,0 +1,80 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0363</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Slide presentation about the American Numismatic Society, 1992</titleproper>
+                <author>Danielle Schussel</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-04-08">April 8, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user pqs.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Slide presentation about the American Numismatic Society</unittitle>
+            <abstract>Contains 79 slides, chiefly of coins, medals, and paper money, with some photographs of people, notebooks, and the American Numismatic Society’s building.
+</abstract>
+            <physloc>Archives Pamphlet--Box 16, Folder 7</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Bowers, Q. David 1938-</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">1992</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Color slides</genreform>
+            <subject>Coins, Peruvian</subject>
+            <subject>Double Eagle (coin)</subject>
+            <subject>Silver dollars--United States</subject>
+        <corpname>American Numismatic Society</corpname></controlaccess>
+        <scopecontent>
+            <p>A color slide presentation presumably done by Q. David Bowers about the American Numismatic Society, its programs, and collection highlights, featuring some of its more notable coins and medals as well as curators and scholars such as Hyla Troxell, William E. Metcalf, Alan M. Stahl, and Michael L. Bates. Highlights include images of the library stacks, congressional medal of honor, 1804 silver dollar, Saint-Gaudens double eagle, and ancient and Peruvian coins. The slides were found in a carousel tray in a box with Bowers’s name and address written on it.
+
+</p>
+            <head>Scope and Content Note</head>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Q. David (Dave) Bowers (b. 1938) of Pennsylvania is an American numismatist, businessman, author, and columnist. A co-founder and former co-chairman of Stack’s Bowers Galleries, Bowers’s lifelong interest and commitment to the collecting and scholarship of rare coins have made him one of the most honored and prolific numismatists of his generation. He served as president of both the Professional Numismatists Guild (1977-1979) and the American Numismatic Association (1983-1985). His dozens of books on rare coins include the ANA Centennial History, History of United States Coinage (for Johns Hopkins University), and A California Gold Rush History. Bowers retired from Stack’s in 2025. 
+</p>
+        </bioghist>
+        <acqinfo>
+            <head>Provenance</head>
+            <p>Slides were from a carousel tray found in the ANS’s rare book room in 2025. The carousel came in a box that had Dave Bowers’ name on it along with his address in Wolfeboro, New Hampshire. Transferred from curatorial (Peter Donovan’s office area) in December 2017.
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Slide presentation about the American Numismatic Society, 1992, Archives, American Numismatic Society. </p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

@@ -1,0 +1,84 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0254</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Fewsmith Cabinet auction notebook, 1864-1870</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-07-25">July 25, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Fewsmith Cabinet auction notebook</unittitle>
+            <abstract>A notebook detailing the sale prices and winners from the “Fewsmith Cabinet” auction, October 1870.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 8, Folder 6</physloc>
+            <physdesc>
+                <extent>1 notebook (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname authfilenumber="151639756" source="viaf">Leavitt, Strebeigh &amp; Co.</corpname>
+            </origination>
+            <unitdate normal="1864-03/1870-10-04" type="inclusive">March, 1864 - October 4, 1870</unitdate>
+            <repository>American Numismatic Society</repository>
+        <unitdate type="inclusive" certainty="approximate">First day of auction: 18701004.</unitdate>
+        </did>
+        <odd>
+            <head>Other Descriptive Data</head>
+            <p>Further details of the “Fewsmith Cabinet” auction can be found in the following auction catalog: Mason &amp; Co. (1870). The “Fewsmith Cabinet,” a collection of interesting and valuable silver and copper coins, medals, etc. Leavitt, Strebeigh &amp; Co. https://archive.org/details/fewsmithcabin1870maso</p>
+        </odd>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>The first half of this notebook appears to detail rental income and expenditures from a set of houses from March 1864 to December 1867. The pages in this half of the notebook are stuck together at the edges and cannot be separated without damaging them. The second half contains a complete list of the lot numbers, sale prices, and winners of lots from the “Fewsmith Cabinet” auction held by Leavitt, Strebeigh &amp; Co., October 4-7, 1870. A loose note, inserted at the “February 1865” page of rental income, is addressed to Sylvester Sage Crosby and inquires after the details of his purchases at the auction.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300264354" source="aat">notebooks</genreform>
+            <persname authfilenumber="42166357354906641624" source="viaf">Fewsmith, William, 1826-1900</persname>
+            <persname authfilenumber="64367052" source="viaf">Crosby, Sylvester S. (Sylvester Sage), -1914</persname>
+            <corpname authfilenumber="151639756" source="viaf">Leavitt, Strebeigh &amp; Co.</corpname>
+            <subject authfilenumber="sh85027802" source="">Coins--Private collections</subject>
+            <corpname>Mason &amp; Co.</corpname>
+        <subject>Coin auctions</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>William Fewsmith (1826-1900) was the principal of the Classical and Mathematical School in Philadelphia. With Edgar A. Singer he authored “A Grammar of the English Language” (1866). Little is known about his life or numismatic endeavors, but in 1870 his coin collection was auctioned off. The archives of the ANS also hold a letter he wrote in 1878 to William Poillon (see “ANS Early Correspondence, 1878”).</p>
+        <p>Sylvester Sage Crosby (1831-1914) was a professional watchmaker and served as president of the New England Numismatic society. He was an expert on Colonial coinage, which led him to author the numismatic classic “The Early Coins of America”. He was made an honorary member of the American Numismatic Society and was the only American numismatist depicted in the frieze for the Society’s new addition in 1930.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Found inside rare book room (2021-10-12).</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Fewsmith Cabinet auction notebook, 1864-1870, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

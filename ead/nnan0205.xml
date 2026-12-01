@@ -1,0 +1,73 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0205</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Eric P. Newman correspondence with William H. Sheldon, 1949</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-31">May 31, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Eric P. Newman correspondence with William H. Sheldon</unittitle>
+            <abstract>Photocopies of five letters between Eric P. Newman and William H. Sheldon concerning the publication of “Early American Cents” and other numismatic subjects.</abstract>
+            <physloc>Archives Pamphlet--Box 3, Folder 16</physloc>
+            <physdesc>
+                <extent>5 letters (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="64112980" source="viaf">Newman, Eric P.</persname>
+            </origination>
+            <unitdate normal="1949-02-04/1949-10-06" type="inclusive">February 4, 1949 - October 6, 1949</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Photocopies of five letters between Eric P. Newman and William H. Sheldon. A letter from Newman to Sheldon, dated February 4, 1949, thanking Sheldon for his visit; a letter from Sheldon to Newman, dated February 9, 1949, about the preparation of Sheldon’s book “Early American Cents” and promising to provide an inventory of Hine’s colonial collection; a letter from Newman to Sheldon, dated July 29, 1949, congratulating Sheldon on the publication of his book; a letter from Sheldon to Newman, dated August 22, 1949, thanking Newman for sending a monograph about Fugio cents and inviting him to inspect the Hines Collection; a letter from Newman to Sheldon, dated October 6, 1949, about research on colonial coinage.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="76711748" source="viaf">Sheldon, William Herbert, 1899-1977</persname>
+            <persname authfilenumber="64112980" source="viaf">Newman, Eric P.</persname>
+            <subject>United States - Cents</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Eric P. Newman (1911-2017) was an American numismatist and served on the governing Council of the American Numismatic Society. He led the effort to recover the early U.S. cents stolen by William Sheldon.</p>
+        <p>William Herbert Sheldon, Jr., (1898-1977) was an American psychologist known for developing a new somatotype classification. He was a numismatist specializing in U.S. cents and, after his death, was accused by the American Numismatic Society of substituting lower-grade coins from his own collection with higher-grade examples from the ANS.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Eric P. Newman correspondence with William H. Sheldon, 1949, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

@@ -1,0 +1,73 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0201</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>The Ruler Cult on Greek and Roman Coins, 1921</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-30">May 30, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>The Ruler Cult on Greek and Roman Coins</unittitle>
+            <abstract>Handwritten copy of a paper titled “The Ruler Cult on Greek and Roman Coins”.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 3, Folder 40</physloc>
+            <physdesc>
+                <extent>24 pages (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="17138316" source="viaf">Brett, Agnes Baldwin, 1876-1955</persname>
+            </origination>
+            <unitdate normal="1921-04-22/1921-04-23" type="inclusive">April 22, 1921 - April 23, 1921</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A 24-page handwritten text, with corrections and notes, on how the deification of Greek and Roman rulers affected coinage. While no author or date is given, this appears to be a paper presented by Agnes Baldwin Brett at the fifteenth annual meeting of the Classical Association of the Atlantic States, April 22-23, 1921.</p>
+        </scopecontent>
+        <controlaccess>
+            <corpname authfilenumber="129600573" source="viaf">Classical Association of the Atlantic States.</corpname>
+            <genreform authfilenumber="300026291" source="aat">essays</genreform>
+            <persname authfilenumber="17138316" source="viaf">Brett, Agnes Baldwin, 1876-1955</persname>
+            <subject>Coins, Greek</subject>
+            <subject>Coins, Roman</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Agnes Baldwin Brett (1876-1955) was the Assistant Curator, then Curator of the American Numismatic Society from 1909 to 1912. Brett also served as honorary Associate Curator of Ancient Coins from 1923 to 1955 and Chair of the ANS Publication Committee from 1923 to 1946.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>The Ruler Cult on Greek and Roman Coins, 1921, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

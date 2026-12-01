@@ -1,0 +1,62 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0379</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>French medal and coin manuscript catalog, circa 1840</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-06-10">June 10, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>French medal and coin manuscript catalog</unittitle>
+            <abstract>Manuscript catalog of French medals and coins
+</abstract>
+            <physloc>Archives Pamphlet--Box 20, Folder 2</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="fre">French</language>
+            <language langcode="ger">German</language></langmaterial>
+            <origination><corpname audience="internal">Undefined</corpname></origination>
+            <unitdate type="inclusive" certainty="approximate">1840</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did><scopecontent><head>Scope and Content Note</head><p>Contains a notebook with a handwritten catalog of medals and coins from 1789 to 1815, related to the military campaigns and reign of Napoleon which were minted and sold at the Paris Mint. Also includes medals and coins from the July Revolution of 1830 and the reign of Louis-Philippe. Catalog is written in French and some sections are translated into German. There is a printed description in French adhered to the verso of the front cover. Spine reads “Munz Catalog.” Notation on two pages reads “Imprimerie de Mme. Huzard (nee Vallat la Chapelle) rue de l’Eperon, no. 7.” This refers to a notable Parisian printing house that operated in the late 1700s to early 1800s which may have later printed this catalog after it was compiled. 
+</p></scopecontent><controlaccess><genreform>Inventories</genreform><genreform>Collection catalogs</genreform><persname>Huzard, Marie-Rosalie (nee Vallat La Chapelle), 1767-1842</persname><subject>Coins, French</subject><subject>Medals, French</subject></controlaccess>
+        <bioghist>
+            
+            
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>French medal and coin manuscript catalog, circa 1840, Archives, American Numismatic Society</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

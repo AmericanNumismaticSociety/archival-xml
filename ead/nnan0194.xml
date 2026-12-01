@@ -1,0 +1,71 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0194</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Richard Hoe Lawrence correspondence, 1885</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-24">May 24, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Richard Hoe Lawrence correspondence</unittitle>
+            <abstract>Letter from Richard H. Lawrence about Roman coinage.</abstract>
+            <physloc>Archives Pamphlet--Box 3, Folder 37</physloc>
+            <physdesc>
+                <extent>1 letter (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="http://numismatics.org/authority/lawrence" role="xeac:entity">Lawrence, Richard Hoe, 1858-1936</persname>
+            </origination>
+            <unitdate normal="1885-10-16" type="inclusive">October 16, 1885</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Letter from Richard H. Lawrence dated October 16, 1885 regarding Roman coinage and the upcoming publication of a book titled “Dictionary of Roman Coins.”</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="http://numismatics.org/authority/lawrence" role="xeac:entity">Lawrence, Richard Hoe, 1858-1936</persname>
+            <subject>Coins, Roman</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Richard Hoe Lawrence (1858-1936) of New York City was a numismatic collector and scholar who was closely associated with the American Numismatic and Archeological Society (later the American Numismatic Society) during its early formative years in the nineteenth century. He amassed notable collections of Roman Republican and Early Imperial denarii and served as the Society’s curator (1879) and librarian (1880-1885), overseeing the production of the library’s first printed catalog. Lawrence served as president of the Grolier Club in New York City (1906-1908).</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Richard Hoe Lawrence correspondence, 1885, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

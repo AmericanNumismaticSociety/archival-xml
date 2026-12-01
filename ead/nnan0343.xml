@@ -1,0 +1,76 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0343</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Card catalog of  Byzantine lead seals, 1944.</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-01-28">January 28, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Card catalog of  Byzantine lead seals, 1944</unittitle>
+            <abstract>Card catalog of Byzantine lead seals.
+</abstract>
+            <physloc>Archives Pamphlet--Box 17, Folder 3</physloc>
+            <physdesc>
+                <extent>1 Folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname audience="internal">Unknown</corpname>
+                
+            </origination>
+            <unitdate normal="1944" type="inclusive">1944</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Card Catalogs</genreform>
+            <subject>Lead Seals</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains a catalog of Byzantine lead seals with obverse and reverse descriptions. Has Newell numbers. </p>
+        </scopecontent>
+        <bioghist>
+            
+            
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Donated by W. L. Clark on Dec 21, 1956 as a gift to ANS. Found with Bellinger notes relating to 1944.78, now filed with accessions by date in archives.
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Notes on Byzantine lead seals, 1944, Archives, American Numismatic Society</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

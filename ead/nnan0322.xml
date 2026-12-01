@@ -1,0 +1,75 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0322</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Document certifying metal used in medals commemorating the Great Chicago Fire, July 26, 1872</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-11-24">November 24, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Document certifying metal used in medals commemorating the Great Chicago Fire</unittitle>
+            <abstract>Document certifying the metal used to produce medals commemorating the Great Chicago Fire of 1871. </abstract>
+            <physloc>Archives Pamphlet--Box 14, Folder 4</physloc>
+            <physdesc>
+                <extent>1 leaf</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>Mint of the United States at Philadelphia</corpname>
+            </origination>
+            <unitdate normal="1872-06-26" type="inclusive">June 26, 1872</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <subject>Commemorative Medals</subject>
+            <subject>Great Chicago Fire 1871</subject>
+            <subject>Bell metal medals</subject>
+            <genreform>Records (Documents)</genreform>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Document from the chief coiner’s department at the United States mint at Philadelphia, certifying on July 26, 1872, that bell metal from the Chicago court house was used to make medals commemorating the Great Chicago Fire of 1871. Certificate is signed by the chief coiner and includes certification on the reverse that the bell metal from the Chicago court house was sold to Thomas B. Bryan of Fidelity Safe Depository at public auction on December 16, 1871. </p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>The United States Mint at Philadelphia was the nation’s first mint. It mints circulating coins, commemorative coins, medals, and other numismatic products. </p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>From John and Nancy Wilson, 2025.</p>
+        </acqinfo>
+        <accessrestrict audience="internal">
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Document certifying metal used in medals commemorating the Great Chicago Fire, July 26, 1872, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

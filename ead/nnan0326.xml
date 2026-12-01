@@ -1,0 +1,75 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0326</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Henry A. Greene correspondence, 1903, 1943</titleproper>
+                <author>William Tew</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-12-02">December 2, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Henry A. Greene correspondence</unittitle>
+            <abstract>Henry A. Greene's correspondence with ANS curator, Sydney P. Noe, and Greek coin collector, Frank S. Benson.</abstract>
+            <physloc>Archives Pamphlet--Box 14, Folder 1</physloc>
+            <physdesc>
+                <extent>2 letters</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <famname>Greene, Henry A., 1861-1950</famname>
+            </origination>
+            <unitdate normal="1903" type="inclusive">1903</unitdate>
+            <repository>American Numismatic Society</repository>
+        <unitdate normal="1943" type="inclusive">1943</unitdate>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>This collection contains two letters. The first is dated September 22, 1943, and was sent to American Numismatic Society curator Sydney P. Noe by Henry A. Greene, who notes that he is enclosing a letter sent to him by Frank Sherman Benson to be entered into the ANS’s collection. The letter sent by Benson is dated July 17, 1903, and describes his travels in Tours, France, and his collection of Greek coins.</p>
+        </scopecontent>
+        <controlaccess>
+            <persname>Noe, Sydney P. (Sydney Philip), 1885-1969</persname>
+            <persname>Benson, Frank S., 1854-1907</persname>
+            <subject>Coins, Greek--Collectors and collecting</subject>
+            <geogname>Tours (France)</geogname>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Henry A. Greene (1861-1950) was a collector of early Greek coinage. Born in Providence, Rhode Island, in 1861, he maintained a longstanding relationship with the Rhode Island School of Design (RISD), selling his collection of 386 Greek coins to the school’s museum in 1940. </p>
+        <p>Frank Sherman Benson (1854-1907), born in Brooklyn in 1854, was a collector of early Greek coins. He became a member of the American Numismatic Society in 1894, and regularly contributed to its American Journal of Numismatics. During his life, he became an authority on early Greek coinage and amassed a large collection, including highlights such as Syracusan die cutters. He was an active member of several New York cultural societies, including the English Society for Hellenic Studies, the Long Island Historical Society, the Brooklyn Institute for Arts and Sciences, and the Grolier Club. He died in Brooklyn in 1907 at the age of 52.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Henry A. Greene correspondence, 1903, 1943, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

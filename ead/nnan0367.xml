@@ -1,0 +1,63 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0367</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Shepard Pond ‘Medals of Massachusetts Bay tercentenary’ article, manuscript, notes, and letters, 1931</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-05-06">May 6, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Shepard Pond ‘Medals of Massachusetts Bay tercentenary’ article, manuscript, notes, and letters</unittitle>
+            <abstract>Shepard Pond article and supporting materials. </abstract>
+            <physloc>Archives Pamphlet--Box 19, Folder 1</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination><persname>Pond, Shepard (1889-1945)</persname></origination>
+            <unitdate normal="1931" type="inclusive">1931</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did><scopecontent><head>Scope and Content Note</head><p>Contains original handwritten and typed manuscript pages, correspondence, notes, and supporting documents for Shepard Pond’s June 1931 Numismatist article, ‘Medals of Massachusetts Bay Tercentenary.’ Includes a copy of the published article. 
+</p></scopecontent><controlaccess><genreform>Correspondence</genreform><genreform>Manuscripts (document genre)</genreform><genreform>Notes</genreform><subject>Tercentenary--Massachusetts</subject><subject>Medals, American</subject><subject>Massachusetts Bay Colony</subject></controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Shepard Pond, 1889-1945, was a piano manufacturer and numismatics authority. Pond was president and curator of coins for the Boston Numismatic Society and curator of coins for the Massachusetts Historical Society. He also was a member of the council of the American Numismatic Society, the board of governors of the American Numismatic Association and the French and Belgian societies, and a fellow of the Royal Numismatic Society.  
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Shepard Pond ‘Medals of Massachusetts Bay tercentenary’ article, manuscript, notes, and letters, 1931, Archives, American Numismatic Society. 
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

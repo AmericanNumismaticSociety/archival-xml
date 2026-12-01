@@ -1,0 +1,82 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0246</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Aragon florins notebook</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-07-12">July 12, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Aragon florins notebook</unittitle>
+            <abstract>A notebook of photographs and identifiers of Aragon florins in different collections.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 7, Folder 1</physloc>
+            <physdesc>
+                <extent>1 notebook, 134 photographs (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            <language langcode="spa">Spanish</language>
+            </langmaterial>
+            <origination>
+                <corpname authfilenumber="n50057712" source="lcnaf">Hispanic Society of America</corpname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">undated</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A loose-leaf notebook containing small black and white photographs of Aragon florins in different collections. The obverse and reverse of each coin are shown, and are accompanied by identifying numbers from numismatic catalogs, the locations of the collection, and the relevant accession numbers. Most of the coins come from the collection of the Hispanic Society of America, but also mentioned are Herbert E. Ives, A. Carson Simpson, and the American Numismatic Society.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300264354" source="aat">notebooks</genreform>
+            <genreform authfilenumber="gf2017027249" source="lcgft">Photographs</genreform>
+            <corpname authfilenumber="126085739" source="viaf">American Numismatic Society (1907-)</corpname>
+            <corpname authfilenumber="n50057712" source="lcnaf">Hispanic Society of America</corpname>
+            
+            
+            <subject authfilenumber="sh85027867" source="">Coins, Spanish</subject>
+            <subject>Florin (Coin) - Spain</subject>
+            <subject>Coins, Aragonese</subject>
+        <persname authfilenumber="8855772" source="viaf">Simpson, A. Carson</persname>
+            <persname authfilenumber="45085991" source="viaf">Ives, Herbert Eugene, 1882-1953</persname>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>The Hispanic Society of America was founded in 1904 by Archer Milton Huntington (1870-1955) with the object of establishing a free, public museum and reference library for the study of the art and culture of Spain, Portugal, Latin America, and the Philippines. Huntington was also a benefactor of the American Numismatic Society, and for decades the HSA and ANS have maintained close ties.</p>
+        <p>A. Carson Simpson (1896-1965) was an American lawyer who served for thirty years as Special Master of the Consolidated Trial List of the Courts of Common Pleas in Philadelphia. He was an authority in the study of Sherlock Holmes and a Benefactor of the American Numismatic Society.</p>
+            <p>Herbert E. Ives (1882-1953) was an American scientist and engineer known for his work on the fax and television systems at AT&amp;T. He was a vocal opponent of the special theory of relativity, though many of his experimental findings supported it. He served as president of the American Numismatic Society from 1942 to 1946.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Aragon florins notebook, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

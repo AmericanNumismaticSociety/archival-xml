@@ -1,0 +1,73 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0193</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>J. Y. Akerman correspondence to J. C. Roach Smith, 1850</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-24">May 24, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>J. Y. Akerman correspondence to J. C. Roach Smith</unittitle>
+            <abstract>Letter from numismatist J. Y. Ackerman concerning the first instance of the Latin phrase “soli invicto”.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 3, Folder 30</physloc>
+            <physdesc>
+                <extent>1 letter (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="59440156" source="viaf">Akerman, John Yonge, 1806–1873</persname>
+            </origination>
+            <unitdate normal="1850-09" type="inclusive">September, 1850</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Letter from J. Y. Akerman to J. C. Roach Smith dated September 1850 regarding the first known use of the phrase “soli invicto”. Sol Invictus was a sun god in the late Roman empire.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="59440156" source="viaf">Akerman, John Yonge, 1806–1873</persname>
+            <persname>Smith, J. C. Roach</persname>
+            <subject>Rome--History--Diocletian, 284-305</subject>
+            <subject>Rome--History--Commodus, 180-192</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>John Yonge Ackerman (1806–1873) was an English antiquarian and Fellow of the Society of Antiquaries. He helped found the Numismatic Society of London and edited its journal the “Numismatic Chronicle”.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>J. Y. Akerman correspondence to J. C. Roach Smith, 1850, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

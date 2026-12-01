@@ -1,0 +1,81 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0248</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>James Stewart “An Introduction to the Mediaeval Coinage of Cyprus under the Lusignan Kings” typescript, 1964</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-07-12">July 12, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>James Stewart “An Introduction to the Mediaeval Coinage of Cyprus under the Lusignan Kings” typescript</unittitle>
+            <abstract>A binder containing a draft of Stewart’s work on the Lusignan history and coinage of medieval Cyprus.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 7, Folder 5</physloc>
+            <physdesc>
+                <extent>169 pages, 8 charts, 1 clipping, 1 letter (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            <language langcode="ita">Italian</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="292101477" source="viaf">Stewart, James R. (James Rivers)</persname>
+            </origination>
+            <unitdate normal="1964" type="inclusive">1964</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <relatedmaterial>
+            <head>Related Material</head>
+            <p>Stewart’s work on the Lusignan history and coinage of medieval Cyprus was eventually published posthumously in 2002 under the title, “Lusignan Cyprus and Its Coinage”. A copy is available in the library of the ANS.</p>
+            <extptr xlink:type="simple" xlink:href="https://donum.numismatics.org/cgi-bin/koha/opac-detail.pl?biblionumber=205185"/>
+        </relatedmaterial>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>This binder contains a typescript of Stewart’s work titled “An Introduction to the Medieval Coinage of Cyprus under the Lusignan Kings”. A sticky note removed from the binder indicates that another copy of this manuscript “at Oxford” has footnotes. Also included is an obituary of Stewart in Italian clipped from “Italia Numismatica” (Nov/Dec 1962), and a typewritten letter from Stewart’s widow Eve, dated July 4, 1964, regarding the work needed to complete “the Lusignan book”.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300028577" source="aat">typescripts</genreform>
+            <persname authfilenumber="292101477" source="viaf">Stewart, James R. (James Rivers)</persname>
+            <persname>Stewart, Dorothy Evelyn</persname>
+            <subject authfilenumber="sh89001459" source="">Coins, Cypriot</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>James Rivers Barrington Stewart (1913-1962) was an Australian archaeologist and numismatist specializing in the Early Bronze Age civilization of Cyprus. He taught in the department of history at the University of Sydney, and was a vice-president of the Numismatic Society of New South Wales and a fellow of the Royal Numismatic Society, London.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>The letter included in this binder suggests the typescript was provided by Stewart’s widow Eve to a correspondent named Philip, though she does not specifically mention enclosing the typescript with the letter.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>James Stewart “An Introduction to the Mediaeval Coinage of Cyprus under the Lusignan Kings” typescript, 1964, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

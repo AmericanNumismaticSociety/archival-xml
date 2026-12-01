@@ -1,0 +1,91 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0332</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Correspondence and printed material relating to World War II medals and insignia, 1942-1945</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-12-17">December 17, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Correspondence and printed material relating to World War II medals and insignia, 1942-1945</unittitle>
+            <abstract>An assembled collection of materials relating to World War II medals and insignia,  including correspondence with ANS about various medals and awards. 
+</abstract>
+            <physloc>Archives Pamphlet--Box 15, Folders 1-3</physloc>
+            <physdesc>
+                <extent>3 folders</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname audience="internal">Various Creators</corpname>
+            </origination>
+            <unitdate normal="1942/1945" type="inclusive">1942 - 1945</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <genreform authfilenumber="300417740" source="aat">original photographs</genreform>
+            <genreform authfilenumber="300026657" source="aat">periodicals</genreform>
+            <genreform authfilenumber="300311679" source="aat">bulletins</genreform>
+            <genreform authfilenumber="300026059" source="aat">catalogs (documents)</genreform>
+            <genreform authfilenumber="300027221" source="aat">posters</genreform>
+        <subject>Embassy of USSR</subject>
+            <subject>Society for the Prevention of World War III</subject>
+            <subject>Netherlands Information Bureau</subject>
+            <subject authfilenumber="sh85007245" source="lcsh">Armed Forces--Insignia</subject>
+            <subject authfilenumber="sh85082818" source="">Military decorations</subject>
+            <subject authfilenumber="sh88002675" source="">Military decorations--Great Britain</subject>
+            <subject authfilenumber="sh85139844" source="">Military decorations--United States</subject>
+            <subject authfilenumber="sh85125709" source="">Military decorations--Soviet Union</subject>
+            <subject authfilenumber="sh99001199" source="">Military decorations--Italy</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Description</head>
+            <p>This is an assembled collection of materials relating to World War II medals and insignia. It includes correspondence between American Numismatic Society librarian Sawyer Mosser and Colonel Hume of the United States Medical Corps about US war medals and awards issued by the Association of Military Surgeons, copies of resolutions from the association, and a description of the Bronze Star Medal. Also included is correspondence between Mosser and Juri Okov, secretary of the Consulate General of the USSR, discussing the full list of medals awarded by the Red Army and a donation to the ANS of an “Album on the Red Army” and the “One Year of Soviet Struggle.” There is also correspondence between Mosser and the Netherlands Information Bureau asking for information about occupation currency. Also present are photographs of and ordinances by Charles deGaulle about the croix de liberation; Russian medallion postcards; a regulation United States war medals sales catalog; guides to regalia, insignia, and medals of the United States, United Nations, and the United Kingdom; a catalog of regulations governing the issuance and wearing of US war medals and awards; a large illustrated poster of Italian Army insignia and regalia; eight issues of Embassy of the USSR Information Bulletin (April 1944–February 1945); two issues of Army Life and US Army Recruiting News (Sept/Oct 1942, v.24, nos.9-10); a bulletin from the Society for the Prevention of World War III, Inc. (June-Sept 1947, no.21); news articles about medals awarded in WWII; and a bulletin about mustering-out of pay and the Bronze Star Medal.
+</p>
+        </scopecontent>
+        <bioghist>
+            
+            
+        </bioghist>
+        <acqinfo>
+            
+            
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist>
+            
+            
+        </custodhist>
+        <prefercite>
+            
+            
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

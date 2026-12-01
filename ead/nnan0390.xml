@@ -1,0 +1,74 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0390</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Beatrice Koch correspondence with Howland Wood, 1936</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-07-01">July 1, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Beatrice Koch correspondence with Howland Wood</unittitle>
+            <abstract>Beatrice Koch and Howland Wood correspondence
+</abstract>
+            <physloc>Archive pamphlet--Box 20, Folder 11</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Koch, Beatrice M.</persname>
+            </origination>
+            <unitdate normal="1936" type="inclusive">1936</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains two letters: the first from Beatrice Koch of Three Barns in Stormville, New York, to the American Numismatic Society (3/10/1936), and the second from Howland Wood in response (3/14/1936). The letters are about United States one-cent coins. 
+</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform>Correspondence</genreform>
+            
+        <subject>United States--Cents</subject></controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Howland Wood (1877-1938) became a member of the ANS in 1909. By 1913 he had been appointed Curator, remaining in this position until his death in 1938. At that time, the Society only maintained a single curator, with two assistants. Despite the limited size of the staff, during Wood's tenure the Society's collections increased significantly, from 50,000 to almost 200,000 specimens. In addition to his curatorial duties, Wood also served as editor of the American Journal of Numismatics from 1910 to 1920. In 1920, Wood became only the third recipient of the Society's Archer M. Huntington Medal Award. Outside of the ANS, Wood also served as secretary to the American Numismatic Association from 1905 to 1909 and then as governor and chairman of the ANA's board from 1909 to 1912. After Wood's death, Edward T. Newell (ANS President, 1916-1941) eulogized Wood as "the ideal Curator," noting that "Howland Wood was one of those rare geniuses who combined an inherited urge to collect, an insatiable curiosity as to the 'why' and the 'wherefore,' and an orderly mind which could not brook obvious gaps or disorderly arrangement."
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Beatrice Koch correspondence with Howland Wood, 1936, Archive, American Numismatic Society
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

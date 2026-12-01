@@ -1,0 +1,77 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0226</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>J. Schulman letter to Edward T. Newell, 1906</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-06-20">June 20, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>J. Schulman letter to Edward T. Newell</unittitle>
+            <abstract>A letter from J. Shulman regarding the pricing of Greek coins in an upcoming sale.</abstract>
+            <physloc>Archives Pamphlet--Box 4, Folder 6</physloc>
+            <physdesc>
+                <extent>1 letter (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="9703597" source="viaf">Schulman, J. (Jacques), 1849-1914</persname>
+            </origination>
+            <unitdate normal="1906-09-11" type="inclusive">September 11, 1906</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A letter from J. Schulman to Edward T. Newell, dated September 11, 1906, regarding the “dos Santos” coin sale. Schulman responds to Newell’s earlier bids on Greek coins and reports that the prices will be higher than Newell anticipated.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="28124686" source="viaf">Newell, Edward Theodore, 1886-1941</persname>
+            <persname authfilenumber="9703597" source="viaf">Schulman, J. (Jacques), 1849-1914</persname>
+            <subject>Coins, Ancient Greek</subject>
+            <subject>Coin auctions</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Edward Theodore Newell (1886-1941) was an American numismatist who served as the president of the American Numismatic Society between 1916 and 1941.</p>
+        <p>Jacques Schulman (1849-1914) was a Dutch coin dealer known for publishing auction catalogs and fixed price lists.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>This letter was pulled from a box labelled "J Schulman" along with several other assorted letters.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>J. Schulman letter to Edward T. Newell, 1906, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

@@ -1,0 +1,76 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0323</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Three stereographic images relating to United States currency, 1898-1930</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-11-24">November 24, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Three stereographic images relating to United States currency</unittitle>
+            <abstract>Three stereographic images depict manufacture of coins and paper money in the United States along with an image of money meant to be destroyed in a macerator at the United States Treasury. </abstract>
+            <physloc>Archives Pamphlet--Box 14, Folder 5</physloc>
+            <physdesc>
+                <extent>3 stereographic images</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>Keystone View Company</corpname>
+            </origination>
+            <unitdate normal="1898/1930" type="inclusive">1898 - 1930</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <subject>United States Treasury Department</subject>
+            <subject>United States Mint</subject>
+            <subject>Paper money Printing United States</subject>
+            <genreform>Photographs</genreform>
+        <genreform>Stereographs</genreform>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Three stereographic images, with two nearly identical photographs arranged side-by-side on a board, depict the following: government coining presses in Philadelphia; the printing of paper money in Washington, DC; and a pile of paper bills to be destroyed in a macerator at the U.S. Treasury. </p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>The Keystone View Company was a major distributor of stereographic images located in Meadville, Pennsylvania. The company existed from 1892 to 1963. In later years, they sold transparencies on film to schools across the country. </p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>From John and Nancy Wilson, 2025.</p>
+        </acqinfo>
+        <accessrestrict audience="internal">
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Three stereographic images relating to United States currency, 1898-1930, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

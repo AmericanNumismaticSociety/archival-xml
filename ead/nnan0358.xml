@@ -1,0 +1,76 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0358</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Notebooks with rubbings of coins from Europe, circa 1950</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-03-11">March 11, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Notebooks with rubbings of coins from Europe</unittitle>
+            <abstract>Notebooks containing rubbings of European coins.
+</abstract>
+            <physloc>ANS Rare Book Room</physloc>
+            <physdesc>
+                <extent>3 notebooks</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname audience="internal">Unknown</corpname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">1950</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Three notebooks with rubbings of coins and their descriptions. Samples are from ancient and medieval Arcadia, Armenia, Austria, England, France, Germany, Greece, Holland, Hungary, Italy, Lithuania, Macedonia, Palestine, Poland, Serbia, Spain, Switzerland, and Transylvania. Many listings include dates of sale and seller names. Creator is unknown.
+</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform>Rubbings (visual works)</genreform>
+            <genreform>Notes</genreform>
+            <subject>Ancient coins</subject>
+            <subject>Medieval coins</subject>
+            <subject>European coins</subject>
+        <genreform>Notebooks</genreform></controlaccess>
+        <bioghist>
+            
+            
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Notebooks with rubbings of coins from Europe, circa 1950, Archives, American Numismatic Society. 
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

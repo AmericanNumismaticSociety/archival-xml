@@ -1,0 +1,82 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0403</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>B. J. Tiemann United States and protectorates seals manuscripts and related materials, 1912</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-09-02">September 2, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>B. J. Tiemann United States and protectorates seals manuscripts and related materials</unittitle>
+            <abstract>Tiemann seals manuscripts and related materials
+</abstract>
+            <physloc>Archives pamphlet--Box 21, Folders 8-11</physloc>
+            <physdesc>
+                <extent>4 folders</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Tiemann, B. J.</persname>
+            </origination>
+            <unitdate normal="1912" type="inclusive">1912</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains B. J. Tiemann’s research, notes, correspondence, illustrations, and handwritten manuscripts for a work on the great seals of the United States’ states and protectorates. Includes all 48 states in the union at the time, as well as Hawaii, Alaska, Puerto Rico, Panama, Philippines, and Guam. Also includes illustrations, newspaper clippings, articles, and the original front and back cover and alphabetic pages of the manuscript binder. 
+</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform>Rubbings</genreform>
+            <genreform>Correspondence</genreform>
+            <genreform>Notes</genreform>
+            <genreform>Newspaper clippings</genreform>
+            <genreform>Illustrations</genreform>
+            <genreform>Photographs</genreform>
+            <subject>Seals</subject>
+            <subject>Seals--United States</subject>
+            <subject>Coat of arms</subject>
+            <genreform>Manuscripts</genreform>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>B. J. Tiemann was an authority on heraldry in New York. He was commissioned to create the original design of the Alabama coat of arms in 1923 at the request of Marie Bankhead Owen, Director of the Department of Archives and History. 
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>B. J. Tiemann United States and protectorates seals manuscripts and related materials, 1912, Archives, American Numismatic Society
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

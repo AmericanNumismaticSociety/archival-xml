@@ -1,0 +1,77 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0298</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Photographs and descriptive catalog of Maurice David’s collection of medals and plaques, 1930</titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-06">May 6, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Photographs and descriptive catalog of Maurice David’s collection of medals and plaques</unittitle>
+            <abstract>Photographs and a descriptive printed catalog of Maurice David’s collection of Renaissance medals and plaques and of medals by famous modern artists.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 13, Folder 6</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>David, Maurice   </persname>
+            </origination>
+            <unitdate normal="1930" type="inclusive">1930</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Photographs</genreform>
+            <genreform>Inventories</genreform>
+            <genreform>Microfilms</genreform>
+            <genreform>Correspondence</genreform>
+            <subject>Portrait Medals</subject>
+            <subject>Medals, Renaissance</subject>
+            <subject>Plaques, plaquettes, Renaissance</subject>
+            
+        <subject>Medals--Collectors and collecting</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Includes photographs, some microfilm, and a descriptive printed catalog of Maurice David’s collection of Renaissance medals and plaques from the 16th and 17th centuries along with portrait silver medals of famous men of the 19th century by famous modern artists. Includes correspondence, dated 1930, related to a possible donation of the material to the ANS.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Maurice David was a collector of medals and plaques from the Renaissance and the early 20th century. He was commissioned by J. P. Morgan to assemble a collection of United States gold coins.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Photographs and descriptive catalog of Maurice David’s collection of medals and plaques, 1930, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

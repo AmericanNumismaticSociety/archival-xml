@@ -1,0 +1,100 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0335</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>American Revolution Bicentennial Commission advisory panel schedule, report notes, correspondence, and final presidential report, 1970.</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-01-07">January 7, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user Philip Quinn-Simmons.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>American Revolution Bicentennial Commission advisory panel schedule, report notes, correspondence, and final presidential report</unittitle>
+            <abstract>American Revolution Bicentennial Commission’s advisory panel papers and reports, 1970. 
+</abstract>
+            <physloc>Archives Pamphlet--Box 16, folder 4</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                
+            <corpname>American Revolution Bicentennial Commission</corpname>
+            </origination>
+            <unitdate normal="1970" type="inclusive">1970</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Description</head>
+            <p>Collection of documents pertaining to the American Revolution Bicentennial Commission and its report to the United States Congress and President. Includes: schedule and briefing sheet from advisory panel of 1970, including speaker list and hotel stay options; copies of papers from the United States Mint (Mary Brooks) and the Franklin Mint (Joseph Segal) to be discussed during the advisory panel meeting; the third-stage report for the final report to be submitted to congress and the president including input correspondence and letters from all contributing voices (Members of the ARBC F. Patrick Butler and Hugh Hall, The Smithsonian, American Numismatic Association [Herbert Bergen], American Numismatic Society, National Council on the Arts, Numismatic News Weekly, Coin World [Margo Russell], Don Taxay); and a copy of the final official report submitted to congress and the president. 
+</p>
+        </scopecontent>
+        <controlaccess>
+            
+            
+            
+            
+        <genreform>Official Reports</genreform>
+            <genreform>Correspondence</genreform>
+            
+        <subject>United States--Bicentennial</subject>
+            <genreform>Notebooks and Manuscripts</genreform>
+        </controlaccess>
+        <bioghist>
+            <head>Historical Note</head>
+            <p>The American Revolution Bicentennial Commission was created to prepare an overall program for commemorating the bicentennial of the American Revolution and to plan, encourage, develop, and coordinate observances and activities, focusing on the national and international significance of the American Revolution and its implications for present and future generations. In July, 1970, the Commission submitted its first draft report to the president--a report which proved to be the beginning of the end of the ARBC.
+</p>
+        <p>F. Patrick Butler was the staff executive at the American Revolution Bicentennial Commission who developed the Bicentennial Coins and Medals program in 1970.
+</p>
+            <p>Joseph Segal (1931-2019) was the founder of the National Commemorative Society, which introduced a monthly series of limited edition, sterling silver commemorative coin-like medals honoring events and heroes in American history, starting with a medal commemorating General Douglas MacArthur. Later that year, dissatisfied with the quality of the coin-medals produced by a subcontractor, he recruited Gilroy Roberts, then Chief Engraver of the U.S. Mint, to join him in starting the General Numismatics Corporation. GNC became the Franklin Mint in 1965, shortly after going public. The Franklin Mint quickly expanded to produce not only coin-like medals and casino tokens, but other collectibles, including car models, luxury board-game editions, and porcelain dolls.
+</p>
+            <p>Herbert M. Bergen (1897-1988) served as president of the Orange County Coin Club in 1944 and secretary 1947 to 1965. He was president of the California State Numismatic Association 1959 to 1961. He served as the American Numismatic Association (ANA) second vice president 1961 to 1967; first vice president 1967 to 1969; and as 36th ANA President August 16, 1969, to August 14, 1971. He was the editor of the ANA Club Bulletin 1961 to 1967. He served on the Assay Commission for 1971. Received ANA Medal of Merit in 1972. He received the ANA Ferran Zerbe Memorial Award in 1974. He was named a Numismatic News Numismatic Ambassador in 1977.  He consigned coins to a Kreisberg &amp; Cohen auction on October 4, 1979. In 1982 he was elected to the ANA Numismatic Hall of Fame.
+</p>
+            <p>Mary Brooks (1907-2002) was the third woman named director of the US Mint. She oversaw the first production of the Eisenhower dollar coin, as well as the design of the Bicentennial quarter, half dollar, and dollar coins for the United States Bicentennial. In addition, Brooks was awarded the American Numismatic Association's Medal of Merit in 1988 and was the first woman to receive the United States Treasury Department's highest honor, the Alexander Hamilton Award. She was inducted into the University of Idaho Alumni Association's Hall of Fame in 1970. The university also conferred upon her an honorary doctorate in 1999.
+</p>
+            <p>Hugh A. Hall was assistant administrator for states, program, and master calendar in the American Revolution Bicentennial Commission, 1970. 
+</p>
+            <p>Margo Russell (1919-2015), often called the "First Lady of Numismatics," served as editor for twenty-three of Coin World’s first twenty-five years of operation, before retiring Feb. 28, 1985. She began her newspaper career in Ohio at the age of seventeen at the Sidney Daily News. In 1970, she was named a member of the American Revolution Bicentennial Commission Coins and Medals Advisory Panel along with fourteen congressmen and national figures in art, banking, and numismatics. She was named co-chairman of the panel in 1972. The panel coordinated the selection of designs for the Bicentennial quarter dollar, half dollar and dollar.
+
+</p>
+            <p>Don Taxay (1933-?) was an American numismatist and historian, known for the reference works he published and for his disappearance at the height of his career. In 1974, he joined award-winning numismatist Harry Forman in establishing the coin dealership of Forman, Taxay and Associates. In 1975, Taxay was appointed senior vice president of First Coinventors, Inc., where he also served as director of their Colonial American Coin Club. On July 8, 1976, he formed Rare Coin Collectors Co-op, Inc., which operated until December 30, 1977. Around 1977, Taxay withdrew from society.
+</p>
+        </bioghist>
+        <acqinfo>
+            <head>Provenance</head>
+            
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            
+        <p>American Revolution Bicentennial Commission advisory panel schedule, report notes, correspondence, and final presidential report, 1970, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

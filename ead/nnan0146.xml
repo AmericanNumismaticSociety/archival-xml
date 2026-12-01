@@ -1,13 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     id="nnan0146"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" id="nnan0146" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
    <eadheader langencoding="iso639-2b">
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0146</eadid>
       <filedesc>
          <titlestmt>
-            <titleproper>James M.L. Scovill and William H. Scovill legal documents, 1838</titleproper>
+            <titleproper>James M. L. Scovill and William H. Scovill legal documents, 1838</titleproper>
             <author>David Hill</author>
          </titlestmt>
          <publicationstmt>
@@ -28,8 +24,8 @@
    <archdesc level="collection">
       <did>
          <head>Descriptive Summary</head>
-         <unittitle>James M.L. Scovill and William H. Scovill legal documents</unittitle>
-         <physloc audience="internal">Rare Book Room - Pamphlet - Folio - HE-Z</physloc>
+         <unittitle>James M. L. Scovill and William H. Scovill legal documents</unittitle>
+         <physloc audience="external">Archives Pamphlet--Box 11, Folder 4</physloc>
          <physdesc>
             <extent>1 folder</extent>
          </physdesc>
@@ -39,9 +35,7 @@
          <unitdate>1838</unitdate>
          <repository>American Numismatic Society</repository>
       </did>
-      <note audience="internal">
-         <p>Possibly rehouse. Now in poorly fitting polyester sleeves.</p>
-      </note>
+      
       <controlaccess>
          <persname>Scovill, James M.L. (James Mitchell Lamson), 1789-1857</persname>
          <corpname>J.M.L. &amp; W.H. Scovill (Firm)</corpname>

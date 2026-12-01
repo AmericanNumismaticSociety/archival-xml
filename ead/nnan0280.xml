@@ -1,0 +1,86 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0280</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Adrian Walker elongated coin papers, 1996-1999</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="1996/1999">1996 - 1999</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by Zachary Doe</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle> Adrian Walker elongated coin papers</unittitle>
+            <abstract>Correspondence, catalogs, and other materials relating to the buying, manufacture, and collecting of elongated coins.</abstract>
+            <physloc>Archives Pamphlet--Box 9, Folders 1-2</physloc>
+            <physdesc>
+                <extent>0.1 cubic feet (2 folders)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Walker, Adrian</persname>
+            </origination>
+            <unitdate normal="1996/1999" type="inclusive">1996 - 1999</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <subject authfilenumber="sh91000560" source="">Elongated coins</subject>
+            
+            
+            <persname>Perez, Adriana</persname>
+            <persname authfilenumber="n91005846" source="lcnaf">Rosato, Angelo A.</persname>
+            <persname>Dillard, Raymond W</persname>
+            <persname>Meccarello, C. J.</persname>
+            <persname>Filipkowski, Ed</persname>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Notes</head>
+            <p>Correspondence, catalogs, and other materials relating to the buying, manufacture, and collecting of elongated coins and associated postal numismatic covers (PNCs). Correspondents include Angelo Rosato, Raymond Dillard, C. J. Meccarello, and Ed Filipkowski. Some elongated coins are included with the correspondence.
+
+</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Adrian Walker (aka Adriana Perez) was a collector of elongated coins whose collection is housed at the American Numismatic Society (2024.18).
+</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>From Adriana Perez in 2024 via the curatorial department, which received her elongated coin collection (2024.18). The various accompanying periodicals and pamphlets were added to the library collection.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No custodial information on file.</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Adrian Walker elongated coin papers, 1996-1999, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

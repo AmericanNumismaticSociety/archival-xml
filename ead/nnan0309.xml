@@ -1,0 +1,76 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0309</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Correspondence and description of Congressional Gold Medal related to an outbreak of yellow fever on the U.S.S. Susquehanna, 1858 and 1861. </titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-14">May 14, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Correspondence and description of Congressional Gold Medal related to an outbreak of yellow fever on the U.S.S. Susquehanna </unittitle>
+            <abstract>Correspondence regarding an outbreak of yellow fever aboard a U.S. ship and a description of the 1861 Congressional Gold Medal awarded to Dr. Frederick Rose. </abstract>
+            <physloc audience="external">Archives Pamphlet--Box 14, Folder 10</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Sands, Joshua R. </persname>
+            </origination>
+            <unitdate normal="1858" type="inclusive">1858</unitdate>
+            
+        </did>
+        <controlaccess>
+            <persname source="lcnaf" authfilenumber="n85185585">Toucey, Isaac, 1796-1869</persname>
+            <persname>Rose, Frederick A. </persname>
+            <subject>Congressional Gold Medal United States</subject>
+            <subject authfilenumber="sh85149092" source="">Yellow fever</subject>
+            <genreform>Correspondence </genreform>
+            <genreform>Inventories</genreform>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Includes a letter sent from Captain Joshua R. Sands of the U.S. Navy to the Secretary of the Navy, Isaac Toucey, detailing an outbreak of yellow fever on board the U.S.S. Susquehanna. Also includes a description of what is likely the 1861 Congressional Gold Medal awarded to Dr. Frederick Rose, Assistant Surgeon of the Royal Navy, for helping with the outbreak.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Joshua R. Sands (1795-1883) was an officer in the U.S. Navy who rose to the rank of rear admiral. He served in the War of 1812, the Mexican-American War, and the Civil War.</p>
+        <p>Isaac Toucey (1792-1869) was a U.S. senator, secretary of the navy, attorney general, and governor of Connecticut.  </p>
+            <p>Frederick A. Rose, M.D., (died 1873) was a British naval surgeon who was awarded the Congressional Gold Medal in 1861 for aiding with an outbreak of yellow fever aboard the U.S.S. Susquehanna in 1858. </p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Correspondence and description of Congressional Gold Medal related to an outbreak of yellow fever on the U.S.S. Susquehanna, 1858 and 1861, Archives, American Numismatic Society. </p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

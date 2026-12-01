@@ -1,0 +1,77 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0237</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Guido Kisch numismatic photographs, approximately 1946-1954</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-06-27">June 27, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Guido Kisch numismatic photographs</unittitle>
+            <abstract>Two envelopes containing photographs of medals and tokens.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 5, Folder 3</physloc>
+            <physdesc>
+                <extent>Approximately 40 photographs (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="ger">German</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="2548739" source="viaf">Kisch, Guido, 1889-1985</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">Approximately 1946-1954</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>This collection consists of two envelopes addressed to Guido Kisch containing black and white photographs of medals and tokens. The first envelope contains photographs of Renaissance medals. The second contains photographs of medals and tokens from the Americas and Europe. German language note slips and annotations are included.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="gf2017027249" source="lcgft">Photographs</genreform>
+            <persname authfilenumber="2548739" source="viaf">Kisch, Guido, 1889-1985</persname>
+            <subject authfilenumber="sh85082822" source="">Medals, Renaissance</subject>
+            <subject>Medals, American</subject>
+            <subject>Medals, South American</subject>
+            <subject>Medals, European</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Guido Kisch (1889-1985) was a Czech professor and historian interested in Jewish history and the legal status of Jews. He taught at the University of Halle but was forcibly retired by the Hitler regime in 1933. He subsequently taught at the Jewish Institute of Religion in New York before returning to Europe in the 1960s.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>This collection was donated by Ira Rezak (2019-12-23).</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Guido Kisch numismatic photographs, approximately 1946-1954, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

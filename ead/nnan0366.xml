@@ -1,0 +1,82 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0366</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Leo Mildenberg drafts, photographs, and research materials, circa 1995</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-05-04">May 4, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user Philip Quinn-Simmons.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Leo Mildenberg drafts, photographs, and research materials</unittitle>
+            <abstract>Research materials, correspondence, coin photographs, and manuscript drafts for an unfinished work by Leo Mildenberg.
+</abstract>
+            <physloc>Rare Book Room</physloc>
+            <physdesc>
+                <extent>1.5 cubic feet (2 boxes)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Mildenberg, Leo (1913-2001)</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">1995</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains two large binders of Mildenberg’s research, including drafts and editorial and research correspondence for an unpublished work, “On Fractional Silver Issues in Palestine,” which became “The Philisto-Arabian Coinage”; images of coins in the form of photographs, photocopies, and negatives; handwritten illustrations and descriptions of coins; cut and pasted plate layouts; a descriptive catalog of Persian coins; and photographs of seal impressions from the British Museum. 
+</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform>Photographs</genreform>
+            <genreform>Correspondence</genreform>
+            <genreform>Manuscripts (Document genre)</genreform>
+            <subject>Foreign coins circulating in Palestine</subject>
+            <subject>Palestine, Coins</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Dr. Leo Mildenberg (1913-2001) was a German numismatist and collector of ancient coins who earned his doctorate at the University of Dorpat (now Tartu) in Estonia. As head of the numismatic department at Bank Leu in Switzerland, Mildenberg was responsible for designing and producing its auction catalogs, some of which were the first to showcase ancient Greek bronze coinage. His background as an academic numismatist enhanced his work in the field of auction sales and collecting. 
+</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>The collection of materials came to ANS in 3 stages (11/25/13, 1/23/14, and 1/13/15). Received from Wolfgang Fisdier-Bossert and Ute Wartenberg Kagan. 
+
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Leo Mildenberg drafts, photographs, and research materials, circa 1995, Archives, American Numismatic Society. 
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

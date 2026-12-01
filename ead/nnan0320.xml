@@ -1,0 +1,73 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0320</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Isaac Francis Wood note regarding an invitation to the Lady Washington Reception in aid of the St. John’s Floating Hospital Fund, 1875</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-11-21">November 21, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Isaac Francis Wood note regarding an invitation to the Lady Washington Reception in aid of the St. John’s Floating Hospital Fund</unittitle>
+            <abstract>Note from Isaac Francis Wood regarding an Invitation to Lady Washington Reception in aid of the St. John’s Floating Hospital Fund. </abstract>
+            <physloc>Archives Pamphlet--Box 14, Folder 8</physloc>
+            <physdesc>
+                <extent>1 note and 1 invitation</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Wood, Isaac Francis</persname>
+            </origination>
+            <unitdate normal="1875" type="inclusive">1875</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <subject>Medals, American</subject>
+            <corpname>St. John's Guild (New York, N.Y.)</corpname>
+            
+            <subject>United States Centennial--Medals</subject>
+        <genreform>Invitations</genreform>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content</head>
+            <p>Handwritten note with initials IFW, indicating Isaac Francis Wood, in which he mentions a collection of tickets belonging to the ANS and kept at the home of George Perine, who never returned them. The accompanying invitation to Lady Washington Reception in aid of the St. John’s Floating Hospital Fund at the Academy of Music on April 6, 1875, was meant to be the start of a new collection. The Martha Washington Centennial Reception Medal was designed by Wood.  </p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Isaac Francis Wood was one of the first librarians at ANS. He also had a hand in launching the first United States numismatic journal, the American Journal of Numismatics. He had an interest in medals not only as a collector and dealer but as an issuer. He was known for a droll sense of humor and had an aversion to being pictured in photographs.  </p>
+        </bioghist>
+        
+        <accessrestrict audience="internal">
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Isaac Francis Wood note regarding an invitation to the Lady Washington Reception in aid of the St. John’s Floating Hospital Fund, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

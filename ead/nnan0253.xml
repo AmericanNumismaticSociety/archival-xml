@@ -1,0 +1,75 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0253</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Paul D. Bonham notebook, after 1939</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-07-18">July 18, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Paul D. Bonham notebook, after 1939</unittitle>
+            <abstract>A notebook that catalogs a collection of world coins.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 8, Folder 12</physloc>
+            <physdesc>
+                <extent>1 notebook (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Bonham, Paul D.</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">after 1939</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>This notebook, containing both typewritten and handwritten pages, catalogs a collection of world coins. The details for each coin include catalog number, denomination, year, and grading information, with some coins also including the metal and the mint. The notebook appears to have belonged to Paul D. Bonham as his name and address appear at the back. Other names and addresses are also listed separately.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300264354" source="aat">notebooks</genreform>
+            <persname>Bonham, Paul D.</persname>
+            <subject authfilenumber="sh85027802" source="">Coins--Private collections</subject>
+            <subject>Coins, World</subject>
+        </controlaccess>
+        <bioghist>
+            
+            
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Found in aisle 9 shelf 20 “mysteries” pile (2023-04-12).</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Paul D. Bonham notebook, after 1939, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

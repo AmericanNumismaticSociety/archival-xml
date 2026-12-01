@@ -1,0 +1,74 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0178</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Edward T. Newell correspondence to Henry A. Greene, 1922-1940</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-17">May 17, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Edward T. Newell correspondence to Henry A. Greene</unittitle>
+            <abstract>Two handwritten letters and a postcard from Edward T. Newell, the president of the American Numismatic Society, to coin collector Henry A. Greene.</abstract>
+            <physloc>Archives Pamphlet--Box 3, Folder 14</physloc>
+            <physdesc>
+                <extent>2 letters and 1 postcard (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="n80103669" source="lcnaf">Newell, Edward Theodore, 1886-1941</persname>
+            </origination>
+            <unitdate normal="1922/1940" type="inclusive">1922 - 1940</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="n80103669" source="lcnaf">Newell, Edward Theodore, 1886-1941</persname>
+            <persname>Greene, Henry A., 1861-1950</persname>
+            <subject>Numismatics--United States</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>The postcard, dated March 19, 1922, was sent to Greene from Berlin where Newell was visiting the Coin Cabinet.</p>
+            <p>The letters, dated May 15 and June 7, 1940, are regarding plates for a publication by Greene.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Edward Theodore Newell (1886-1941) was an American numismatist who served as the president of the American Numismatic Society between 1916 and 1941.</p>
+        <p>Henry A. Greene (1861-1950) was a collector of eclectic archaeological artifacts, including a large collection of ancient Greek coins.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Edward T. Newell correspondence to Henry A. Greene, 1922-1940, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

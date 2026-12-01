@@ -1,0 +1,76 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0290</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>John Dow notes, papers, and pamphlets on Canadian coins and tokens, circa 1883-1912</titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-04-30">April 30, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>John Dow notes, papers, and pamphlets on Canadian coins and tokens</unittitle>
+            <abstract>Notebook containing notes and observations on Canadian coins and tokens, along with miscellaneous papers.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 12, Folder 5</physloc>
+            <physdesc>
+                <extent>0.08 cubic feet (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Dow, John</persname>
+            </origination>
+            <unitdate normal="1883/1913" type="inclusive">1883 - 1913</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <subject>Numismatics--Canada</subject>
+            
+            <genreform>Notes</genreform>
+            <genreform>Notebook</genreform>
+            <genreform>Pamphlets</genreform>
+            <genreform>Postcards</genreform>
+        <subject>Coins, Canadian -- Collectors and collecting</subject>
+            <subject>Tokens, Canadian -- Collectors and collecting</subject>
+        </controlaccess>
+        <scopecontent>
+            <p>Notebook with notes and observations on Canadian coins and tokens based on an 1894 Bretons catalog, including varieties, metals, overstrikes, etc., that was compiled by John Dow, an early Canadian collector and dealer in Montreal, in December 1909. Also, includes miscellaneous papers, including rubbings of coins and notes, newspaper clippings, a postcard, several partial pamphlet publications as well as two complete pamphlets: Atlas Numismatique du Canada by Jos. LeRoux, M.D. and a Catalogue of Auction Sale: Oil Paintings, War Medals and Decorations from the estate of the late Henry J. Tiffin, Esq., by the Fraser Bros (1904).</p>
+            <head>Scope and Content Note</head>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>John Dow was a Canadian coin collector and dealer active in the late nineteenth and early twentieth centuries.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Zvi Griliches research materials, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

@@ -1,0 +1,116 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0239</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>David Hendin correspondence, 1975-1988</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-07-05">July 5, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>David Hendin correspondence</unittitle>
+            <abstract>This collection consists of correspondence and miscellaneous papers belonging to David Hendin. The bulk of the documents concern Jewish coins and numismatics.</abstract>
+            <physloc>Archives Pamphlet--Box 6, Folder 8</physloc>
+            <physdesc>
+                <extent>1 folder (8 subfolders, approximately 21 loose documents, 1 notebook)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            <language langcode="ger">German</language>
+                <language langcode="heb">Hebrew</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="41980669" source="viaf">Hendin, David.</persname>
+            </origination>
+            <unitdate normal="1975/1988" type="inclusive">1975 - 1988</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>This collection was donated by David Hendin (2022-02-09). Kolbe &amp; Fanning appraisal letter on file in Archives accession records.</p>
+        </acqinfo>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>David Hendin correspondence, 1975-1988, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Correspondence with the Jewish Museum, New York, 1979-1980. Six letters and six loan agreements concerning the preparation and loan of coins for the “Coins Reveal” exhibition at the Jewish Museum. Correspondents include Joy Ungerleider-Mayerson, James L. Weinberg, and Joan Rosenbaum.</p>
+            <p>Correspondence with L. Mildenberg at Bank Leu, 1978-1986. Nineteen letters concerning Bar Kokhba fourrée coins, including three black and white photographs of coins.</p>
+            <p>Correspondence with Bloomingdale’s, 1979. Six letters concerning coins to be exhibited at Bloomingdale’s “Israel: The Dream” promotion. Correspondents include Candy Pratts, John M. Manos, John Huckemeyer, and Peggy Myers.</p>
+            <p>Correspondence with David Jeselsohn of Agora Ltd., 1975-1981. Seventeen letters in which Hendin and Jeselsohn discuss Biblical coins, Jewish coins, their colleague Ya’akov Meshorer, and numismatic literature.</p>
+            <p>Correspondence with Edward E. Kaplanski, 1975-1977. Nine letters discussing coin purchases.</p>
+            <p>Correspondence with Meyer Rosenberger, 1975-1976. Eleven letters in German and one in English discussing travel plans, Jewish coins, and numismatic literature. Also included are four black and white photographs, three rubbings, and several hand-drawn illustrations of coins.</p>
+            <p>Correspondence with Arie Kindler of the Kadman Numismatic Museum, 1976-1977. Seven letters discussing Jewish coins and numismatic literature.</p>
+            <p>Correspondence with Ya’akov Meshorer of the Israel Museum, Jerusalem, 1975-1988. Twenty letters discussing travel plans, Jewish coins, numismatic literature, and the purchase of some orthoptic materials for Meshorer’s son Jesse. Includes some hand-drawn sketches of coins.</p>
+            <p>Assorted letters and other papers, 1975-1981. Included are a letter to Margaret Thompson of the American Numismatic Society, dated July 7, 1979, concerning Hendin’s loan of 76 coins to the Society; six letters from Shraga Qedar, 1975-1980, concerning the purchase of coins, books, and antiquities; a letter from Dan Barag of the Hebrew University of Jerusalem, dated April 22, 1980, concerning numismatic literature; a letter from Ira M. Goldberg, dated July 14, 1975, in which Goldberg intends to consult Leo Mildenberg about a potential fake coin; a letter from J. Zadok, dated March 20, concerning the purchase of coins; a newspaper clipping about Hendin’s book “Collecting Coins”; a memo from Hendin; a letter from Jan Eric Blamberg, dated April 25, 1979, concerning the details of a Jewish denarius struck over a Roman fourrée coin; a letter from Zadok, dated February 4, 1979, requesting ten copies of Hendin’s book “Guide to Ancient Jewish Coins”; a letter from Baruch Halpern, dated September 8, 1981, concerning Bar Kokhba coins; a letter from Arnold Kagan, dated April 19, 1979, withdrawing Kagan’s candidacy for the board of directors of the American Israel Numismatic Association; two black and white photographs of coins and a business card from Kara’in Antiquities, Jerusalem; a letter from Howard B. Brin, dated April 17, 1977, concerning how to clean coins; a letter from Brin, dated March 29, 1977, concerning the attribution of a coin and a reply from Hendin, dated April 7, 1977, identifying Brin’s coin; an agreement from the Jewish Museum, New York, dated July 18, 1979, loaning a number of coins to Hendin for cleaning and identification; and a contract between Hendin and Alex G. Malloy of Attic Books Ltd., dated July 7, 1975, for the publication of “Guide to Ancient Jewish Coins”.</p>
+            <p>A notebook belonging to Ya’akov Meshorer including approximately 200 black and white photographs of ancient Judean coins with Meshorer’s notes in Hebrew.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <genreform authfilenumber="gf2017027249" source="lcgft">Photographs</genreform>
+            <genreform authfilenumber="300027649" source="aat">contracts</genreform>
+            <persname authfilenumber="41980669" source="viaf">Hendin, David.</persname>
+            <persname authfilenumber="1447224" source="viaf">Ungerleider, Joy Gottesman, 1920-1994</persname>
+            <persname>Weinberg, James L., -2013</persname>
+            <persname authfilenumber="36997019" source="viaf">Rosenbaum, Joan.</persname>
+            <persname authfilenumber="9867019" source="viaf">Mildenberg, Leo</persname>
+            <persname>Pratts Price, Candy</persname>
+            <persname>Jeselsohn, David, 1938-</persname>
+            <persname authfilenumber="29563112" source="viaf">Meshorer, Yaʿaḳov, 1935-2004</persname>
+            <persname>Kaplanski, Edward E.</persname>
+            <persname authfilenumber="72651971" source="viaf">Rosenberger, Mayer, 1908-....</persname>
+            <persname authfilenumber="46779806" source="viaf">Kindler, Arie</persname>
+            <persname authfilenumber="60442979" source="viaf">Qedar, Shraga</persname>
+            <subject authfilenumber="sh85027840" source="">Jewish coins</subject>
+            <subject authfilenumber="Q107018234" source="wikidata">Numismatic literature</subject>
+            <corpname authfilenumber="141896273" source="viaf">Jewish museum (New York, N.Y.)</corpname>
+            <corpname authfilenumber="153592831" source="viaf">Bloomingdale's (Firm)</corpname>
+            <corpname>Kadman Numismatic Museum</corpname>
+            <corpname authfilenumber="141391944" source="viaf">Muzeʾon Yiśraʾel (Jerusalem)</corpname>
+            <corpname authfilenumber="126085739" source="viaf">American Numismatic Society (1907-)</corpname>
+            <persname authfilenumber="109772791" source="viaf">Thompson, Margaret, 1911-1992</persname>
+            <persname authfilenumber="74033096" source="viaf">Barag, Dan</persname>
+            <persname>Goldberg, Ira M.</persname>
+            <persname authfilenumber="88214623" source="viaf">Halpern, Baruch</persname>
+            <persname>Kagan, Arnold H.</persname>
+            <corpname authfilenumber="148927186" source="viaf">American Israel Numismatic Association</corpname>
+            <persname authfilenumber="56049153" source="viaf">Brin, Howard B.</persname>
+            <corpname authfilenumber="316391032" source="viaf">Attic Books</corpname>
+            <persname authfilenumber="22186744" source="viaf">Malloy, Alex G.</persname>
+            <subject>Coins, Biblical</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>David Hendin (1945-) is an American journalist, publisher, and literary agent. He is an expert numismatist in Jewish and Biblical coins and is a Life Fellow of the American Numismatic Society. His mentors in the field included Ya’akov Meshorer, Dan Barag, and Shraga Qedar, all of whom feature in this collection.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

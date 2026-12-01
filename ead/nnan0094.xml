@@ -1,7 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
-   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-   xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd" id="nnan0094">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd" id="nnan0094">
    <eadheader>
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0094</eadid>
       <filedesc>
@@ -36,8 +33,7 @@
             <language langcode="eng">English</language>
          </langmaterial>
          <origination>
-            <persname authfilenumber="http://numismatics.org/authority/reilly" role="xeac:entity"
-               >Reilly, John, 1876-1931</persname>
+            <persname authfilenumber="http://numismatics.org/authority/reilly" role="xeac:entity">Reilly, John, 1876-1931</persname>
          </origination>
          <unitdate normal="1883/1935" type="inclusive">1883 - 1935</unitdate>
          <repository>American Numismatic Society</repository>
@@ -48,21 +44,11 @@
             <daodesc>
                <p>John Reilly, Jr.</p>
             </daodesc>
-            <daoloc xlink:type="locator"
-               xlink:href="http://farm7.static.flickr.com/6048/6220190351_ec9bd3de60_s.jpg"
-               xlink:label="Square"/>
-            <daoloc xlink:type="locator"
-               xlink:href="http://farm7.static.flickr.com/6048/6220190351_ec9bd3de60_t.jpg"
-               xlink:label="Thumbnail"/>
-            <daoloc xlink:type="locator"
-               xlink:href="http://farm7.static.flickr.com/6048/6220190351_ec9bd3de60_m.jpg"
-               xlink:label="Small"/>
-            <daoloc xlink:type="locator"
-               xlink:href="http://farm7.static.flickr.com/6048/6220190351_ec9bd3de60.jpg"
-               xlink:label="Medium"/>
-            <daoloc xlink:type="locator"
-               xlink:href="http://farm7.static.flickr.com/6048/6220190351_ec9bd3de60_z.jpg"
-               xlink:label="Medium 640"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6048/6220190351_ec9bd3de60_s.jpg" xlink:label="Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6048/6220190351_ec9bd3de60_t.jpg" xlink:label="Thumbnail"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6048/6220190351_ec9bd3de60_m.jpg" xlink:label="Small"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6048/6220190351_ec9bd3de60.jpg" xlink:label="Medium"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6048/6220190351_ec9bd3de60_z.jpg" xlink:label="Medium 640"/>
          </daogrp>
       </did>
       <bibliography>
@@ -122,8 +108,7 @@
          <subject>Coin dealers--Japan</subject>
          <subject>Mints--India</subject>
          <subject>College Students--New Jersey</subject>
-         <persname authfilenumber="http://numismatics.org/authority/reilly" role="xeac:entity"
-            >Reilly, John, 1876-1931</persname>
+         <persname authfilenumber="http://numismatics.org/authority/reilly" role="xeac:entity">Reilly, John, 1876-1931</persname>
          <corpname authfilenumber="134296767" source="viaf">Great Britain. Royal Mint</corpname>
          <corpname authfilenumber="144040395" source="viaf">World's Columbian Exposition (1893 :
             Chicago, Ill.)</corpname>
@@ -202,24 +187,12 @@
                <daodesc>
                   <p>Sample page from Reilly's Princeton notebook.</p>
                </daodesc>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6233/6240461163_e89fc73b26_s.jpg"
-                  xlink:label="Square"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6233/6240461163_e89fc73b26_t.jpg"
-                  xlink:label="Thumbnail"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6233/6240461163_e89fc73b26_m.jpg"
-                  xlink:label="Small"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6233/6240461163_e89fc73b26.jpg"
-                  xlink:label="Medium"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6233/6240461163_e89fc73b26_z.jpg"
-                  xlink:label="Medium 640"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6233/6240461163_e89fc73b26_b.jpg"
-                  xlink:label="Large"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6233/6240461163_e89fc73b26_s.jpg" xlink:label="Square"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6233/6240461163_e89fc73b26_t.jpg" xlink:label="Thumbnail"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6233/6240461163_e89fc73b26_m.jpg" xlink:label="Small"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6233/6240461163_e89fc73b26.jpg" xlink:label="Medium"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6233/6240461163_e89fc73b26_z.jpg" xlink:label="Medium 640"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6233/6240461163_e89fc73b26_b.jpg" xlink:label="Large"/>
             </daogrp>
             <controlaccess>
                <persname authfilenumber="19815910" source="viaf">Cornwall, Henry Bedinger,
@@ -246,103 +219,55 @@
                <daodesc>
                   <p>Japanese Hoo-o-Den Pavilion, World's Columbian Exposition, 1893</p>
                </daodesc>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6180/6221095758_e6968b09ef_s.jpg"
-                  xlink:label="Square"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6180/6221095758_e6968b09ef_t.jpg"
-                  xlink:label="Thumbnail"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6180/6221095758_e6968b09ef_m.jpg"
-                  xlink:label="Small"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6180/6221095758_e6968b09ef.jpg"
-                  xlink:label="Medium"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6180/6221095758_e6968b09ef_s.jpg" xlink:label="Square"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6180/6221095758_e6968b09ef_t.jpg" xlink:label="Thumbnail"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6180/6221095758_e6968b09ef_m.jpg" xlink:label="Small"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6180/6221095758_e6968b09ef.jpg" xlink:label="Medium"/>
             </daogrp>
             <daogrp>
                <daodesc>
                   <p>Haiti Building, World's Columbian Exposition, 1893</p>
                </daodesc>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6106/6220575147_2bb21b5aed_s.jpg"
-                  xlink:label="Square"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6106/6220575147_2bb21b5aed_t.jpg"
-                  xlink:label="Thumbnail"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6106/6220575147_2bb21b5aed_m.jpg"
-                  xlink:label="Small"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6106/6220575147_2bb21b5aed.jpg"
-                  xlink:label="Medium"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6106/6220575147_2bb21b5aed_s.jpg" xlink:label="Square"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6106/6220575147_2bb21b5aed_t.jpg" xlink:label="Thumbnail"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6106/6220575147_2bb21b5aed_m.jpg" xlink:label="Small"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6106/6220575147_2bb21b5aed.jpg" xlink:label="Medium"/>
             </daogrp>
             <daogrp>
                <daodesc>
                   <p>Electricity Building, World's Columbian Exposition, 1893</p>
                </daodesc>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6102/6220575251_4383dc4dba_s.jpg"
-                  xlink:label="Square"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6102/6220575251_4383dc4dba_t.jpg"
-                  xlink:label="Thumbnail"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6102/6220575251_4383dc4dba_m.jpg"
-                  xlink:label="Small"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6102/6220575251_4383dc4dba.jpg"
-                  xlink:label="Medium"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6102/6220575251_4383dc4dba_s.jpg" xlink:label="Square"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6102/6220575251_4383dc4dba_t.jpg" xlink:label="Thumbnail"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6102/6220575251_4383dc4dba_m.jpg" xlink:label="Small"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6102/6220575251_4383dc4dba.jpg" xlink:label="Medium"/>
             </daogrp>
             <daogrp>
                <daodesc>
                   <p>The Progress, Whaling Ship and Museum, World's Columbian Exposition, 1893</p>
                </daodesc>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6232/6220575201_6a94a10f6c_s.jpg"
-                  xlink:label="Square"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6232/6220575201_6a94a10f6c_t.jpg"
-                  xlink:label="Thumbnail"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6232/6220575201_6a94a10f6c_m.jpg"
-                  xlink:label="Small"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6232/6220575201_6a94a10f6c.jpg"
-                  xlink:label="Medium"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6232/6220575201_6a94a10f6c_s.jpg" xlink:label="Square"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6232/6220575201_6a94a10f6c_t.jpg" xlink:label="Thumbnail"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6232/6220575201_6a94a10f6c_m.jpg" xlink:label="Small"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6232/6220575201_6a94a10f6c.jpg" xlink:label="Medium"/>
             </daogrp>
             <daogrp>
                <daodesc>
                   <p>Indiana State Building, World's Columbian Exposition, 1893</p>
                </daodesc>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6104/6221097098_3ace778856_s.jpg"
-                  xlink:label="Square"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6104/6221097098_3ace778856_t.jpg"
-                  xlink:label="Thumbnail"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6104/6221097098_3ace778856_m.jpg"
-                  xlink:label="Small"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6104/6221097098_3ace778856.jpg"
-                  xlink:label="Medium"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6104/6221097098_3ace778856_s.jpg" xlink:label="Square"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6104/6221097098_3ace778856_t.jpg" xlink:label="Thumbnail"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6104/6221097098_3ace778856_m.jpg" xlink:label="Small"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6104/6221097098_3ace778856.jpg" xlink:label="Medium"/>
             </daogrp>
             <daogrp>
                <daodesc>
                   <p>Palace of Fine Arts, World's Columbian Exposition, 1893</p>
                </daodesc>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6034/6220644855_74af445c93_s.jpg"
-                  xlink:label="Square"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6034/6220644855_74af445c93_t.jpg"
-                  xlink:label="Thumbnail"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6034/6220644855_74af445c93_m.jpg"
-                  xlink:label="Small"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6034/6220644855_74af445c93.jpg"
-                  xlink:label="Medium"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6034/6220644855_74af445c93_s.jpg" xlink:label="Square"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6034/6220644855_74af445c93_t.jpg" xlink:label="Thumbnail"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6034/6220644855_74af445c93_m.jpg" xlink:label="Small"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6034/6220644855_74af445c93.jpg" xlink:label="Medium"/>
             </daogrp>
             <scopecontent>
                <p>A group of 59 photographic film negatives taken of the World's Columbian
@@ -355,36 +280,20 @@
                   <p>Parade in front of the Transportation Building, World's Columbian Exposition,
                      1893 (John Reilly, Jr. papers)</p>
                </daodesc>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6108/6220575099_f97b062667_s.jpg"
-                  xlink:label="Square"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6108/6220575099_f97b062667_t.jpg"
-                  xlink:label="Thumbnail"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6108/6220575099_f97b062667_m.jpg"
-                  xlink:label="Small"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6108/6220575099_f97b062667.jpg"
-                  xlink:label="Medium"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6108/6220575099_f97b062667_s.jpg" xlink:label="Square"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6108/6220575099_f97b062667_t.jpg" xlink:label="Thumbnail"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6108/6220575099_f97b062667_m.jpg" xlink:label="Small"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6108/6220575099_f97b062667.jpg" xlink:label="Medium"/>
             </daogrp>
             <daogrp>
                <daodesc>
                   <p>Court of Honor, World's Columbian Exposition, 1893 (John Reilly, Jr.
                      papers)</p>
                </daodesc>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6157/6221095686_72deaae6e6_s.jpg"
-                  xlink:label="Square"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6157/6221095686_72deaae6e6_t.jpg"
-                  xlink:label="Thumbnail"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6157/6221095686_72deaae6e6_m.jpg"
-                  xlink:label="Small"/>
-               <daoloc xlink:type="locator"
-                  xlink:href="http://farm7.static.flickr.com/6157/6221095686_72deaae6e6.jpg"
-                  xlink:label="Medium"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6157/6221095686_72deaae6e6_s.jpg" xlink:label="Square"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6157/6221095686_72deaae6e6_t.jpg" xlink:label="Thumbnail"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6157/6221095686_72deaae6e6_m.jpg" xlink:label="Small"/>
+               <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6157/6221095686_72deaae6e6.jpg" xlink:label="Medium"/>
             </daogrp>
          </c>
          <c id="c_867186849e5ede0bffe2d4877f6e7491" level="otherlevel" otherlevel="Box">

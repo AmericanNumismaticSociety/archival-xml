@@ -1,0 +1,91 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0267</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Baldwin Coolidge photographs of Lorin Parmelee coins, circa 1889</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="1887/1890">1887 - 1890</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by Zachary Doe.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Baldwin Coolidge photographs of Lorin Parmelee coins, circa 1889</unittitle>
+            <abstract>Eight photographs by Baldwin Coolidge of coins belonging to Lorin Parmelee, taken before the sale of his collection in 1890. 
+</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 8, Folder 3</physloc>
+            <physdesc>
+                <extent>8 photographs</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="28862135" source="viaf">Coolidge, Baldwin, 1845-1928</persname>
+            </origination>
+            <unitdate normal="1887/1890" type="inclusive">1887 - 1890</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <bibliography>
+            <bibref>David Hill, "More letters to you : second group of historical ANS correspondence is now online," ANS Magazine 2023, issue 4, 46-57</bibref>
+            <head>Materials consulted for:</head>
+        </bibliography>
+        <controlaccess>
+            <subject authfilenumber="sh85027798" source="lcsh">Coins--Collectors and collecting</subject>
+            
+            <persname authfilenumber="n99024897" source="lcnaf">Coolidge, Baldwin, 1845-1928</persname>
+            
+            <genreform authfilenumber="gf2017027249" source="lcgft">Photographs</genreform>
+            <subject>Coins, American--Collectors and collecting</subject>
+        <persname>Parmelee, Lorin G., 1827-1905</persname>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Eight photographs of Lorin Parmelee’s coins taken by Baldwin Coolidge between 1887 and 1890, the years he resided at 154 Tremont Street, Boston, the address stamped on the plates. Parmelee’s collection was sold by New York Coin and Stamp in 1890. Of the eight photographs, three are duplicates. Each photograph is mounted on heavy card stock and displays eight coins.  The photographs show both the obverse and reverse of the following coins: Lord Baltimore penny; Carolina Elephant token; New England token; Virginia penny; Rosa Americana two pence; Rosa Americana penny; Rosa Americana halfpenny; Lord Baltimore groat; Lord Baltimore sixpence; Lord Baltimore shilling; Virginia shilling; Pine Tree shilling; New England shilling; Willow Tree shilling; Oak Tree shilling. Only the obverses are shown of these coins: New Orleans pieces of eight; New England silver; New York in America; Virginia Token. Each plate bears the oval stamp of the photographer Baldwin Coolidge.
+</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Baldwin Coolidge (1845-1928) was a Civil War veteran, collector, and professional photographer. He served in Company K of the Sixth Massachusetts Regiment of the Light Artillery until 1866 when he was discharged and held the post of city engineer in Lawrence, Massachusetts. In 1878 he moved to Boston and opened up his first photography shop at 147 Tremont Street. He worked as the staff photographer for the Boston Museum of Fine Arts for 34 years where he photographed interiors and material in the museum’s original location on Copley Square, as well as the current location in the Fenway. In addition he photographed many urban scenes in Boston, as well as his “New England Views” which were scenic images of Maine and New Hampshire. In the late 1890s and early 20th century he spent much of his time in Woods Hole, Massachusetts, where he took numerous images of the Marine Biological Laboratory and the surrounding landscape. He was an avid collector, possessing over 4,000 pieces of “anything used as money by any people.” During this time he also did some photography work for the American Numismatic Society and was a member until 1922, when his ill health led him to stop funding societies outside of veteran associations. 
+</p>
+        <p>Lorin G. Parmelee (1827-1905) was a collector and businessman. Born in Wilmington, Vermont, he moved to Boston in 1849 at the age of 22 where he established himself in the bean-baking business. In 1858 he was a baker at 7 E. Chester St. and by 1860 he had established Parmelee &amp; Newell, a bean-baking business at 46 Chester Park. He started collecting coins with the large copper cents he got from his business’s daily receipts. As his business grew, so did his collecting. He purchased the collections of George Seavey in 1873, J. Carson Brevoort in 1876, and Charles Bushnell in 1882. His collection became well known within numismatics. In 1890 he decided to liquidate his coin collection, consigning it to the New York Coin &amp; Stamp Company. The sale occurred on June 25-27, 1890, and contained 145 large cents. Even today some rare coins are referred to as having been part of Parmelee’s collection, such as the 1804 Parmelee dollar. 
+</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Purchased by Harry Bass for the Society, Armand Champa sale, Bowers and Merena, October 21, 2019, lot 1409. Previous sale: Charles Davis 24, lot 698.
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No custodial history information on file.</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Baldwin Coolidge photographs of Lorin Parmelee coins, circa 1889, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

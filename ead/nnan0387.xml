@@ -1,0 +1,63 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0387</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Articles on French paper money, 1944-1947</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-07-01">July 1, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Articles on French paper money</unittitle>
+            <abstract>Articles on French paper money
+</abstract>
+            <physloc>Archives pamphlet--Box 20, Folder 8</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination><persname audience="internal">Undetermined</persname></origination>
+            <unitdate normal="1944/1947" type="inclusive">1944 - 1947</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did><controlaccess><corpname>La Société D'étude Pour L’histoire Du Papier Monnaie</corpname><persname>Lafaurie, Jean, 1914-2008</persname><subject>Counterfeit, French</subject><subject>Assignats</subject><genreform>Translations</genreform><genreform>Typed manuscripts</genreform><persname>Basque, Jean-Michel</persname><subject>Counterfeits, French--paper money</subject><subject>Paper money, French</subject></controlaccess><scopecontent><head>Scope and Content Note</head><p>Contains two typed condensed translated annual overviews of the Bulletin de la Societe D’etude Pour L’histoire Du Papier Monnaie (Bulletin of the Society for the Study of the History of Paper Money) concerning various numismatic topics including signatures and their role in preventing counterfeiting. The 1946 review has the byline of Jean-Michel Basque, and the 1947 review has the byline of Jean Lafaurie. Neither document indicates who authored them as translations. Also contains an essay by Jean Lafaurie on the topic of signatures (assignats) and their role in preventing counterfeiting, 1944. The original text is from Revue Numismatique 1944-45 pages 135-143 titled “Les Assignats Verificateurs”. </p></scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Jean Lafaurie (1914-2008) was a renowned French numismatist specializing in medieval French coinage. Initially employed by the postal service in Bordeaux, he moved to Paris and, in 1944, joined the Cabinet des Médailles at the Bibliothèque Nationale de France, where he worked until his retirement in 1979. Concurrently, he completed his studies at the École Pratique des Hautes Études, earning his degree in 1949 with a thesis that formed the basis of his catalogs on the coinage of French kings. He frequently directed the Revue Numismatique and contributed extensively to its publications. His contributions to numismatics earned international recognition, including the Medal of the Royal Numismatic Society in 1965, the Huntington Medal of the American Numismatic Society in 1974, and the Derek Allen Prize from the British Academy in 1993.
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Articles on French paper money, 1944-1947, Archives, American Numismatic Society.
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

@@ -1,0 +1,71 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0189</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>F. W. H. Petrie correspondence, 1881</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-23">May 23, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>F. W. H. Petrie correspondence</unittitle>
+            <abstract>A letter from F. W. H. Petrie inviting the recipient to join the Victoria Institute.</abstract>
+            <physloc>Archives Pamphlet--Box 3, Folder 18</physloc>
+            <physdesc>
+                <extent>1 letter (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Petrie, F. W. H.</persname>
+            </origination>
+            <unitdate normal="1881-07-25" type="inclusive">July 25, 1881</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Handwritten letter from F. W. H. Petrie of the Victoria Institute or Philosophical Society of Great Britain, dated July 25, 1881. Petrie invites the addressee to become a member of the association.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname>Petrie, F. W. H.</persname>
+            <corpname authfilenumber="268012184" source="viaf">Victoria Institute (Great Britain)</corpname>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Francis William Henry Petrie was the Honorary Secretary of the Victoria Institute, a Fellow of the Royal Society of Literature, and a Fellow of the Geographical Society.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>F. W. H. Petrie correspondence, 1881, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

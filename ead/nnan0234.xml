@@ -1,0 +1,78 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0234</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Harry W. Atkinson correspondence with the U.S. Treasury Department, 1949</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-06-27">June 27, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Harry W. Atkinson correspondence with the U.S. Treasury Department</unittitle>
+            <abstract>Harry W. Atkinson’s correspondence with the United States Treasury Department seeking information about publishing and photographing foreign currency.</abstract>
+            <physloc>Archives Pamphlet--Box 6, Folder 10</physloc>
+            <physdesc>
+                <extent>1 article, 5 large-format photographic negatives, 12 letters (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Atkinson, Harry W.</persname>
+            </origination>
+            <unitdate normal="1949-02-09/1949-05-24" type="inclusive">February 9, 1949 - May 24, 1949</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Correspondence between Harry W. Atkinson and the United States Treasury Department seeking permission to photograph and reproduce the images in a publication for the American Numismatic Association. A series of photo negatives of Chinese currency is also included, as well as a photocopy of the article Atkinson authored, “The Currency of Communist China”, from The Numismatist.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <genreform authfilenumber="gf2017027249" source="lcgft">Photographs</genreform>
+            <persname>Atkinson, Harry W.</persname>
+            <corpname authfilenumber="123076976" source="viaf">United States. Department of the Treasury</corpname>
+            <subject authfilenumber="sh85027818" source="">Coins, Chinese</subject>
+            <subject>Currency, Chinese</subject>
+            <subject>Banknotes, Chinese</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Atkinson, Harry W., was a member of the American Numismatic Society who served in the United States air force as a Colonel and had his collection of East Asian coins donated to the ANS upon his passing.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Atkinson donated the collection to the American Numismatic Society in 1997. His donation papers are available in the accession file.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Harry W. Atkinson correspondence with the U.S. Treasury Department, 1949, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

@@ -1,0 +1,72 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0327</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>John D. Wright survey of large cent auctions, 1971-1972</titleproper>
+                <author>William Tew</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-12-02">December 2, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>John D. Wright survey of large cent auctions</unittitle>
+            <abstract>Three binders containing John D. Wright’s research regarding the quality of large cent auctions occurring between 1944 and 1971.</abstract>
+            <physloc>Rare Book Room</physloc>
+            <physdesc>
+                <extent>3 notebooks (1 box)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <famname>Wright, John D.</famname>
+            </origination>
+            <unitdate normal="1971/1972" type="inclusive">1971 - 1972</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <corpname>Early American Coppers</corpname>
+            <subject authfilenumber="sh2005008202" source="">Numismatic auctions</subject>
+            <subject authfilenumber="sh85021837" source="">Cent</subject>
+            <genreform authfilenumber="300264354" source="aat">notebooks</genreform>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>This collection consists of three binders containing John D. Wright’s research regarding the quality of large cent auctions occurring between 1944 and 1971. The shortest of the three binders, collates Wright’s series, “A Survey of Large Cent Auctions,” published in the Early American Coppers periodical, Penny-Wise. Along with these are two binders containing photocopied and original copies of Wright’s notes on various auctions graded according to the schematic outlined in his Penny-Wise articles, organized by auction company.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>John D. Wright is an author and editor of numismatic literature, particularly of works on large cents. He has served as an editor of Early American Coppers’ (EAC) Penny-Wise since 1968. His most significant publication, The Cent Book, 1816-1839, was published in commemoration of the 25th anniversary of Early American Coppers in 1992. This book is considered important for its improvement of the Newcomb identification system of middle-date large cents. Wright has been a member of the ANA since 1966 and was awarded a Lifetime Achievement Award by the Association in 2015.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>John D. Wright survey of large cent auctions, 1971-1972, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

@@ -1,0 +1,80 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0333</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Fritz Moritz Heichelheim letter regarding Roman coins found in Iceland, 1952.</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-12-31">December 31, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Fritz Moritz Heichelheim letter regarding Roman coins found in Iceland, 1952.</unittitle>
+            <abstract>Letter from Fritz Moritz Heichelheim of the University of Toronto regarding Roman coins found in Iceland.
+</abstract>
+            <physloc>Archives Pamphle--Box 15, Folders 1-3</physloc>
+            <physdesc>
+                <extent>3 folders</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Heichelheim, Fritz Moritz</persname>
+            </origination>
+            <unitdate normal="1952" type="inclusive">1952</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname>Heichelheim, Fritz Moritz</persname>
+            <subject authfilenumber="sh85027857" source="">Coins, Roman</subject>
+        </controlaccess>
+        <scopecontent>
+            <p>A letter from Fritz Moritz Heichelheim from the University of Toronto Department of Greek and Roman History addressed to “Ms. Nue (?)” (likely a critic or peer) making his case that the Roman coins in question were brought to Iceland by early settlers from the Roman Empire while the coins were still in circulation, in contrast to the leading theory that they were brought there during the Middle Ages and possessed as keepsakes by travelers. 
+</p>
+            <head>Description</head>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Fritz Moritz Heichelheim was a Greek and Roman history professor at the University of Toronto from 1962 until his death. He was a prolific writer about Roman history, especially of Roman coins and hoards, most notably his work, Roman Coins in Iceland.
+</p>
+        </bioghist>
+        <acqinfo>
+            <head>Provenance</head>
+            
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist>
+            <head>Custodial History</head>
+            
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

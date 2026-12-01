@@ -1,0 +1,80 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0279</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper> Articles of agreement for the transaction of business entered into between Union Bank of Tennessee and Girard Bank of Philadelphia, October 9, 1833</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="1833-10-09">October 9, 1833</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by Zachary Doe</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle> Articles of agreement for the transaction of business entered into between Union Bank of Tennessee and Girard Bank of Philadelphia</unittitle>
+            <abstract>A two-page legal agreement between the Union Bank of Tennessee and the Girard Bank of Philadelphia </abstract>
+            <physloc>Archives Pamphlet--Box 9, Folder 3</physloc>
+            <physdesc>
+                <extent>2 leaves (31.5 x 20 cm)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname authfilenumber="nr90023840" source="lcnaf">Union Bank of the State of Tennessee</corpname>
+                
+            </origination>
+            <unitdate normal="1833-10-09" type="inclusive">October 9, 1833</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            
+            <corpname authfilenumber="n50049698" source="lcnaf">Girard National Bank of Philadelphia</corpname>
+            <genreform authfilenumber="300027590" source="aat">legal documents</genreform>
+            <subject>Banks and banking</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A two-page handwritten legal document with eight articles detailing an agreement for how the two banks will conduct business. It dictates obligations relating to regions that include Baltimore, New York, Tennessee, Philadelphia, and Boston. The document is signed by a representative of the Union of Tennessee in Nashville, but the signature is illegible.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Union Bank of Tennessee was formed in 1818 with the City of Columbia as one of its main investors. In 1821, the state took over the bank, and eventually it also took over the remains of the First Bank of Tennessee. It operated successfully until the Civil War which halted its financial operations. </p>
+        <p>Girard Bank was a Philadelphia based bank founded by Stephen Girard in 1831. It was acquired by Mellon Bank in 1983. Stephen Girard had issued notes on his personal credit, which was legal in Pennsylvania, and “Girard’s Bank” was the principal source of government credit during the war of 1812. Upon his death in 1831, his bank passed into a trust which was then chartered by local merchants to form the Girard Bank of Philadelphia. </p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Armand Champa sale, Bowers and Merena, March 23, 1995, lot 1061</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No custodial history on file.</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p> Articles of agreement for the transaction of business entered into between Union Bank of Tennessee and Girard Bank of Philadelphia, October 9, 1833, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

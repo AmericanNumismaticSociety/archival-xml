@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xmlns:xlink="http://www.w3.org/1999/xlink"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
    <eadheader langencoding="iso639-2b">
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0163</eadid>
       <filedesc>
@@ -30,14 +26,14 @@
          <head>Descriptive Summary</head>
          <unittitle>Lists of Paris Mint medal collection and other works of art</unittitle>
          <abstract>Lists of French art medals and other works.</abstract>
-         <physloc audience="internal">ANS Rare Book Room - Archives Pamphlet 2</physloc>
+         <physloc audience="internal">Archives Pamphlet--Box 2, Folder 8</physloc>
          <physdesc>
             <extent>1 folder</extent>
          </physdesc>
          <langmaterial>
             <language langcode="eng">English</language>
          </langmaterial>
-         <unitdate normal="1900">circa 1900</unitdate>
+         <unitdate normal="1900">1900</unitdate>
          <repository>American Numismatic Society</repository>
       </did>
       <controlaccess>

@@ -1,0 +1,87 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0396</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>John Max Wulfing Roman coin ledger and related materials, 1920</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-08-05">August 5, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>John Max Wulfing Roman coin ledger and related materials</unittitle>
+            <abstract>Wulfing collection ledger and other materials
+</abstract>
+            <physloc>Archives Pamphlet--Box 21, Folders 2-3</physloc>
+            <physdesc>
+                <extent>2 folders</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            <language langcode="ger">German</language>
+                <language langcode="ita">Italian</language>
+            </langmaterial>
+            <origination>
+                <persname>Wulfing, John Max (1859-1929)</persname>
+            </origination>
+            <unitdate normal="1920" type="inclusive">1920</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Discovered in the Edward T. Newell papers in 2026</p>
+        </acqinfo>
+        <controlaccess>
+            <subject>Coins, Ancient Roman</subject>
+            <genreform>Correspondence</genreform>
+            <genreform>Inventories</genreform>
+            <genreform>Ledgers</genreform>
+            <subject>Aes grave</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains a handwritten ledger of the Wulfing Roman aes grave acquisitions. Includes handwritten coin descriptions, typed and handwritten correspondence. Also includes a business card for Wulfing with handwritten coin descriptions on the back, handwritten coin inventories and pricing on stationery from the Kaiser Friedrich Museum, a German auction catalog for a sale of Roman and Greek coins, a letter from Leo Hamburger to Wulfing about a Reati As, and a handwritten letter in Italian from Rodolfo Ratto to Wulfing. 
+Note: His Japanese tsuba inventory resides at the St. Louis Art Museum, while other ledgers related to Greek, Roman, and Byzantine coins remain with the Wulfing Collection at Washington University in St. Louis.
+
+</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>John Max Wulfing (1859-1929) was born in St. Louis, MO. He was educated both in the United States and Germany before entering the family business and becoming a third-generation wholesale grocer in St. Louis.  The wealth accumulated through his business success enabled Wulfing to engage in local philanthropy as well as German relief efforts and academic causes following World War I. His personal interests focused on archaeology and the classics. He is best known for his ancient coin collection which was donated in 1928 and forms the nucleus of the Wulfing Collection at Washington University. Less known is the substantial collection of Native American artifacts, Japanese tsuba (sword guards), and books that he collected until his death in 1929. Wulfing added many objects to his collections during travel to locations across the United States, Central America, Europe, Africa, and Asia.
+</p>
+        <p>Leo Hamburger (1836-1902) was a German numismatist who began his career working for the banking and money exchange brokerage firm which also sold antique coins, J. N. Oberndörffer at Munich, established 1829. Eventually Hamburger headed the branch office at Vienna, Austria, where he also sold antique coins, minerals and other items typical of the old world curiosity cabinet. He established his own concern as early as 1861 in Vienna working as a mineral and coin dealer. In 1864, at the age of 28, he transferred the business opening the coin shop at Frankfurt am Main taking on a partnership with the old time book dealer Hermann Joseph Bäer (1811-1881). In the early days Adolf-Emil Cahn (1839-1918), worked as an apprentice for Hamburger eventually leaving in 1890 to form the House of Cahn at Frankfurt, which competed with Hamburger's establishment. Adolf Hess (1846-1912), moved his shop from Giessen to Frankfurt in 1872 and competed with Hamburger as a numismatic auction house. Soon after opening the shop at Frankfurt, Hamburger was recognized as an important numismatist. In July 1869 he traveled back to Vienna to attend the much celebrated auction of the Graf von Klebelsberg collection held by his old acquaintance Georg Kraus. In August 1871 Hamburger and his partner held their first auction. In 1875, his cousin, the 29 year-old Leo Hamburger also joined him in partnership. The firm of L &amp; L Hamburger began publishing the coin journal Allgemeine numismatische Blätter. Leopold Hamburger was a very devout Jew and loved Jewish history which led him to amass antique Palestinian coins and travel to the Holy Land. At his death he is reported to have owned the largest collection of antique Palestinian coins known. He bequeathed his collection to the British Museum. 
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Wulfing Roman coin ledger and related materials, 1920, Archives, American Numismatic Society
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

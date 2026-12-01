@@ -1,0 +1,82 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0287</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Court minutes of a hearing at Waterbury, Connecticut, August 31, 1804</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="1804-08-31">August 31, 1804</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user Zachary Doe</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Court minutes of a hearing at Waterbury, Connecticut</unittitle>
+            <abstract>Handwritten court minutes of a hearing at Waterbury, Connecticut, concerning counterfeit money produced by Enos Osborn.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 11, Folder 3</physloc>
+            <physdesc>
+                <extent>1 leaf</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname authfilenumber="n2010033334" source="lcnaf">Connecticut. County Court (New Haven County)</corpname>
+            </origination>
+            <unitdate normal="1804-08-31" type="inclusive">August 31, 1804</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Notes</head>
+            <p>Handwritten official court minutes dated August 31, 1804, indicating that Enos Osborn was accused of stamping and counterfeiting three base dollars and attempting to pass them off as genuine in a transaction with Truman Tuttle. A $500 bond was placed on Osborn. The document is signed by John Kingsbury, justice of the peace for New Haven County.</p>
+        </scopecontent>
+        <controlaccess>
+            <persname>Osborn, Enos</persname>
+            <persname>Kingsbury, John (1761-1844)</persname>
+            
+            <corpname authfilenumber="n2010033334" source="lcnaf">Connecticut. County Court (New Haven County)</corpname>
+            <subject authfilenumber="sh85033440" source="">Counterfeits and counterfeiting</subject>
+        
+        <genreform>Criminal court records</genreform>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>John Kingsbury (1761-1844) was an American judge, educator, and landowner. Born in Norwich, Connecticut, Kingsbury became a large landowner in Waterbury, Connecticut. A graduate of Yale, Kingsbury taught there briefly before practicing law in Waterbury. He served as a representative of Connecticut from 1796 to 1813. He was also the justice of the peace for Waterbury from 1790 to 1813, and the presiding judge of the New Haven County court in 1820.</p>
+        <p>Enos Osborn (1774-1867) was an American citizen. He married Naomi Wooster in 1797 and had two children.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Armand Champa Sale, Bowers and Merena, November 17, 1994, lot 195</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No Custodial History on file.</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Court minutes of a hearing at Waterbury, Connecticut, August 31, 1804, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

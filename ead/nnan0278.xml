@@ -1,0 +1,81 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0278</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Dodger Stadium dedicatory medallion press release and photograph, circa 1962</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date certainty="approximate">1962</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by Zachary Doe</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Dodger Stadium dedicatory medallion press release and photograph</unittitle>
+            <abstract>Press release and photograph relating to the sale of the Dodger Stadium dedicatory medallion
+</abstract>
+            <physloc>Archive Pamphlet--Box 9, Folder 8</physloc>
+            <physdesc>
+                <extent>2 leaves and 1 photograph</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>Communication Dynamics (Firm)</corpname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">1962</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform authfilenumber="gf2017027249" source="lcgft">Photographs</genreform>
+            <genreform authfilenumber="gf2014026153" source="lcgft">Press releases</genreform>
+            <subject>Commemorative medallions.</subject>
+            <subject>Medallions, United States</subject>
+            
+        <corpname authfilenumber="n89602345" source="lcnaf">Numismatic Association of Southern California</corpname>
+        <subject authfilenumber="sh85012026" source="">Baseball</subject></controlaccess>
+        <scopecontent>
+            <p>A one-page press release announcing the sale of the Dodger Stadium dedicatory medallion and containing the following information; the number of medallions produced in both silver and bronze (7,000); the images and words on the medallion; and the opening date of the stadium, which was built by Dodgers president Walter O’Malley (April 10, 1962). It is noted that the medallion, designed by Frederick Hammargren, was struck by the Medallic Art Company of New York and was unveiled in February 1962 at the Southern California Numismatic Association meeting at the Statler Hilton Hotel in Los Angeles. The photograph shows plaster casts of the obverse and reverse of the medallion. Attached is a short note about it, “from the desk of Joseph J. Micciche.”</p>
+            <head>Scope and Content Notes</head>
+        </scopecontent>
+        <bioghist>
+            
+            
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>No provenance information on file.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No custodial information on file.</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Dodger Stadium dedicatory medallion press release and photograph, circa 1962, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

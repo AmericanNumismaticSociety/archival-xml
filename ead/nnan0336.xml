@@ -1,0 +1,77 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0336</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Arthur Frank report and analysis of Greek and Roman coins.</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-01-14">January 14, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user Philip Quinn-Simmons.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Arthur Frank report and analysis of Greek and Roman coins</unittitle>
+            <abstract>Report, analysis, and descriptions of coins sold by the Santa Barbara Museum of Art.
+</abstract>
+            <physloc>Archives Pamphlet--Box 16, Folder 5</physloc>
+            <physdesc>
+                <extent>2 binders</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Frank, Arthur J. (1948-2022)</persname>
+            </origination>
+            <unitdate normal="1974" type="inclusive">1974</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Typed Manuscript</genreform>
+            <genreform>Handwritten Annotations</genreform>
+            <subject>Coins, Ancient Roman</subject>
+            <genreform>Maps and Illustrations</genreform>
+            <subject>Coins, Ancient Greek</subject>
+            <subject>Coins, French</subject>
+            <subject>Coins, Russian</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Description</head>
+            <p>Binder containing a full report and analysis of 77 ancient Greek and Roman gold coins on exhibit at the Santa Barbara Museum of Art from 1956 to 1974. The coins were sold at auction by Numismatic Fine Arts in 1975. Includes typed text and handwritten annotations; drawn illustrations; and cutout maps and illustrations pasted into the document. Also includes another binder containing photocopies of catalog descriptions of slides of French and Russian coins from Santa Barbara Museum of Art also sold at auction by Numismatic Fine Arts, compiled in 1986.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Arthur J. Frank (1948-2022) was an avid coin collector and self-made numismatist.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            
+        <p>Arthur Frank report and analysis of Greek and Roman coins, 1974, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

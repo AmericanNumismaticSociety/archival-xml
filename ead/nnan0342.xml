@@ -1,0 +1,75 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0342</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>James Grant typed transcription of letter to Henry Bouquet, 1759</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-01-28">January 28, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>James Grant typed transcription of letter to Henry Bouquet</unittitle>
+            <abstract>Typed transcription of letter from James Grant to Henry Bouquet.
+</abstract>
+            <physloc>Archives Pamphlet--Box 17, Folder 5</physloc>
+            <physdesc>
+                <extent>1 letter</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Grant, James (1720-1806)</persname>
+            </origination>
+            <unitdate normal="1759" type="inclusive">1759</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Correspondence</genreform>
+            <subject>Medals, American Colonial</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains a typed transcription of a letter (February 20, 1759) from James Grant to Colonel Henry Bouquet detailing a medal commissioned for and to be worn by the officers of General Forbes’s army. The letter has handwritten annotations. Also contains an envelope with a handwritten description of the letter contents. From the papers of Henry Boquet, published by the Pennsylvania Historical Commissions, Series 21644, page 46, Darlington Memorial Library, University of Pittsburgh.
+</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Henry Bouquet (1719-1765) was a Swiss mercenary in the Royal American Army present at the battle for Fort Duquesne in General John Forbes’ army.
+</p>
+        <p>James Grant (1720-1806) was part of the expeditionary forces of General John Forbes, present during the battle of Fort Duquesne. 
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>James Grant typed transcription of letter to Henry Bouquet, 1759, Archives, American Numismatic Society. </p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

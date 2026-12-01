@@ -1,0 +1,73 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0192</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Francis E. Spinner correspondence to Thomas Cunningham, 1889</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-24">May 24, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Francis E. Spinner correspondence to Thomas Cunningham</unittitle>
+            <abstract>Letter from Francis E. Spinner to Thomas Cunningham about fractional currency.</abstract>
+            <physloc>Archives Pamphlet--Box 3, Folder 20</physloc>
+            <physdesc>
+                <extent>1 letter (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="63270721" source="viaf">Spinner, Francis Elias, 1802-1890</persname>
+            </origination>
+            <unitdate normal="1889-11-30" type="inclusive">November 30, 1889</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Two-page handwritten letter from Francis E. Spinner to Thomas Cunningham, dated November 30, 1889, in which Spinner declines a request to write an article about fractional currency.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="63270721" source="viaf">Spinner, Francis Elias, 1802-1890</persname>
+            <persname>Cunningham, Thomas</persname>
+            <subject>Fractional Currency</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Francis Elias Spinner (1802-1890) was the Treasurer of the United States from 1861 to 1875. He was the first person to employ women in government offices and his distinctive signature was well known from its use on paper money.</p>
+        <p>Thomas Cunningham was an American numismatist and member of the American Numismatic Society. He and Spinner had been frequent correspondents.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Francis E. Spinner correspondence to Thomas Cunningham, 1889, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

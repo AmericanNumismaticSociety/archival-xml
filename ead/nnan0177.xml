@@ -1,0 +1,81 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0177</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>J. P. Morgan Collection Coin Inventory Notebook and List of Gold and Silver Coins, 1902-1908</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-17">May 17, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user David Hill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>J. P. Morgan Collection Coin Inventory Notebook and List of Gold and Silver Coins</unittitle>
+            <abstract>Notebook and list pertaining to the collection of J. P. Morgan.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 3, Folder 29</physloc>
+            <physdesc>
+                <extent>1 notebook and 1 typed list (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="57410770" source="viaf">Morgan, J. Pierpont (John Pierpont), 1837-1913.</persname>
+            </origination>
+            <unitdate normal="1902/1908" type="inclusive">1902 - 1908</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform authfilenumber="300027119" source="aat">lists (document genres)</genreform>
+            <genreform authfilenumber="300264354" source="aat">notebooks</genreform>
+            <persname>Brock, Robert C. H. </persname>
+        <persname authfilenumber="n85073820" source="lcnaf">Morgan, J. Pierpont (John Pierpont), 1837-1913</persname>
+            <persname authfilenumber="45606719" source="viaf">Low, Lyman Haynes</persname>
+            <subject>Coin collectors, United States</subject>
+            <subject>Coins, American</subject>
+            <subject>Coin collections</subject>
+            <corpname authfilenumber="no2017014316" source="lcnaf">American Numismatic Society (1907- )</corpname>
+            <corpname>American Museum of Natural History</corpname>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Handwritten notebook dated September 1902, entitled “J. Pierpont Morgan’s Collection of United States Coins now in the Gem Room of the American Museum of Natural History.” The hundreds of coins, dating from the late eighteenth century to the beginning of the twentieth century, were subsequently transferred to the American Numismatic Society by the museum with Morgan’s permission in 1908.  As reported in the New York Times on April 4, 1908, the “collection was originally brought together by a well-known Philadelphia numismatist [Robert C. H. Brock], and upon his death was offered for sale. A well-known New York coin expert, Lymon H. Low, appraised the value at $10,000 and it was purchased by J. Pierpont Morgan, who presented the collection to the Museum of Natural History.”</p>
+            <p>Also contains a forty-page typewritten listing of coins from the notebook entitled “List of the Coins from the Philadelphia Mint presented to the American Numismatic Society by the American Museum of Natural History, March, 1908, with the consent and approval of Mr. J. Pierpont Morgan, the original donor.”</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>John Pierpont Morgan Sr. (1837-1913) was a wealthy financier and investment banker who maintained an extensive collection of art objects including books, paintings and coins.</p>
+        <p>Robert Coleman Hall Brock (1861-1906) was a prominent Philadelphia lawyer and was an active member of organizations such as the Historical Society, the Philatelic Society, and the Numismatic Society.</p>
+            <p>Lyman Haynes Low (1844-1924) was a New York coin dealer and numismatist. Between 1886 and 1891 he served as the librarian of the American Numismatic Society.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>J. P. Morgan Collection Coin Inventory Notebook and List of Gold and Silver Coins, 1902-1908, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

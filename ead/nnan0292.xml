@@ -1,0 +1,77 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0292</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>New York Numismatic Society records, 1863-1864</titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-02">May 2, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>New York Numismatic Society records</unittitle>
+            <abstract>Minute book and other records of the New York Numismatic Society.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 12, Folder 7</physloc>
+            <physdesc>
+                <extent>0.12 cubic feet (2 folders)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>New York Numismatic Society</corpname>
+            </origination>
+            <unitdate normal="1863/1864" type="inclusive">1863 - 1864</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Records of the New York Numismatic Society, including a handwritten invitation (1863) to a meeting at the house of Robert Hewitt, Jr., to consider the feasibility of forming a numismatic society. Names mentioned in the records include Joseph N. T. Levick, John F. McCoy, Frank S. Edwards, Charles De F. Burns, O. J. Bucknell, William H. Strobridge, Hoffman, Abbey, Lilliendahl, Mason, and Lightbody, among others. There are printed invitations to a meeting of the Society at the residence of James Earle, issued by Charles De F. Burns to Robert Hewitt, Jr., February 10, 1864, and another from Charles De F. Burns to Robert Hewitt, Jr., for a meeting at the rooms of the Society near Union Square on May 9, 1864. Included is the Society’s minute book, checks for payment of dues (from Geo Hodgson, E.A. Woodward, William Anderson, James Earle, and others), receipts, and a printed copy of the Society’s by-laws (1864), listing the original founders as Joseph N. T. Levick, Robert Hewitt, Jr., William C. Prime, John F. McCoy, Frank S. Edwards, Charles De F. Burns, John A. Nexsen, Joseph E. Gay, William H. Strobridge, Loring Watson, and James Earle.</p>
+        </scopecontent>
+        <controlaccess>
+            
+            <subject>Numismatics, American--19th century</subject>
+            <subject>American Civil War--1861</subject>
+            <genreform>Notes</genreform>
+            <genreform>Notebooks</genreform>
+            <genreform>Bylaws (Administrative Records)</genreform>
+            <genreform>Checks (Bank Checks)</genreform>
+            <genreform>Invitations</genreform>
+        <subject>Societies</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Historical Note</head>
+            <p>The American Numismatic Society was founded in 1858, following a decade in which the country’s coins had changed significantly, inspiring popular interest in their study and collection. Three years later the American Civil War commenced, creating uncertainty and upheaval, including draft riots in New York City in 1863. Against this turmoil, the newly founded American Numismatic Society faltered. Between October 1859 and January 1864, members were unable to assemble a quorum and hold meetings. During this period a second, short-lived group called the New York Numismatic Society was founded, meeting in the home of Robert Hewitt, Jr. The first meeting was held on January 23, 1864. A new constitution was written and approved by the next meeting in February 1864. But the club appears to have gone dormant for the next two years. It merged with the American Numismatic and Archaeological Society in October 1866.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>New York Numismatic Society records, 1863-1864, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

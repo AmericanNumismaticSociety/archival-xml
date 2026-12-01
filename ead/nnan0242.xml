@@ -1,0 +1,77 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0242</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>George Defendorf Military Academy report, 1836</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-07-10">July 10, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Wilson Defendorf Military Academy report</unittitle>
+            <abstract>Wilson Defendorf’s class report from the U.S. Military Academy.</abstract>
+            <physloc>Archives Pamphlet--Box 6, Folder 12</physloc>
+            <physdesc>
+                <extent>1 folder (1 letter, 1 clipping, 1 photograph, 1 envelope)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Wilson Defendorf</persname>
+                
+            </origination>
+            <unitdate normal="1836-11-28" type="inclusive">November 28, 1836</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Wilson Defendorf’s class report from the Engineer Department of the U.S. Military Academy in Washington, dated November 28, 1836. Also included are a black and white photograph of Wilson Defendorf in military uniform, a clipping of George Defendorf’s obituary from a newspaper, and a short note on the back of an envelope describing the other items. The name is spelled Defandorf on the class report and obituary.</p>
+            <p>A portion of what was likely Wilson Defendorf’s coin collection is held by the ANS (accession number 1938.127).</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <genreform authfilenumber="gf2017027249" source="lcgft">Photographs</genreform>
+            <genreform authfilenumber="300429554" source="aat">newspaper clippings</genreform>
+            <subject authfilenumber="sh85085189" source="">Military education</subject>
+            
+            <corpname authfilenumber="133396889" source="viaf">United States Military Academy</corpname>
+        <persname>George Defendorf</persname>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Wilson Defendorf was born in 1820 in Pennsylvania. He served as a captain during the American Civil War and was a real estate developer, living on an estate in Nyack, New York. He was reportedly, at the time of his death, the richest man in Rockland County.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Wilson Defendorf Military Academy report, 1836, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

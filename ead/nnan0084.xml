@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd"
-     id="nnan0084">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd" id="nnan0084">
    <eadheader>
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0084</eadid>
       <filedesc>
@@ -40,24 +36,16 @@
          <unitdate normal="1920/1967" type="inclusive">1920 - 1967</unitdate>
          <repository>American Numismatic Society</repository>
          <physdesc>
-            <extent>6 cubic feet (6 boxes)</extent>
+            <extent>8 cubic feet (8 boxes)</extent>
          </physdesc>
          <daogrp>
             <daodesc>
                <p>Edward T. Newell (Image courtesy of the American Numismatic Association)</p>
             </daodesc>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6055/6283425989_933744e8c3_s.jpg"
-                    xlink:label="Square"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6055/6283425989_933744e8c3_t.jpg"
-                    xlink:label="Thumbnail"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6055/6283425989_933744e8c3_m.jpg"
-                    xlink:label="Small"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6055/6283425989_933744e8c3.jpg"
-                    xlink:label="Medium"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6055/6283425989_933744e8c3_s.jpg" xlink:label="Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6055/6283425989_933744e8c3_t.jpg" xlink:label="Thumbnail"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6055/6283425989_933744e8c3_m.jpg" xlink:label="Small"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6055/6283425989_933744e8c3.jpg" xlink:label="Medium"/>
          </daogrp>
       </did>
       <bioghist>
@@ -97,8 +85,7 @@
          <genreform authfilenumber="300028577" source="aat">Typescripts</genreform>
          <genreform source="aat" authfilenumber="300028569">Manuscripts (Document genre)</genreform>
          <genreform source="aat" authfilenumber="300028569">Sales catalogs</genreform>
-         <persname authfilenumber="http://numismatics.org/authority/wood_howland"
-                   role="xeac:entity">Wood, Howland, 1877-1938</persname>
+         <persname authfilenumber="http://numismatics.org/authority/wood_howland" role="xeac:entity">Wood, Howland, 1877-1938</persname>
          <persname>Newell, Adra</persname>
          <persname authfilenumber="http://numismatics.org/authority/noe" role="xeac:entity">Noe, Sydney P. (Sydney Philip), 1885-1969</persname>
          <persname authfilenumber="297003282" source="viaf">Bonner, Campbell, 1876-1954</persname>
@@ -124,5 +111,1017 @@
          <head>Scope and Content Note</head>
          <p>Contains correspondence, notebooks, invoices, card indexes, and photographs. Much of the correspondence relates to the buying and selling of coins and the gathering of information about them (1920-1940). Some letters also have to do with American Numismatic Society business, such as the loan of Metropolitan Museum of Art coins to the ANS (1930), the resignation of a woman in charge of making casts, and ANS figures Howland Wood and Sydney Noe. There is a letter regarding Hoyt Newell Land Company business (1920), a group of letters with Greek professor Campbell Bonner at the University of Michigan, including one mentioning Newell’s being appointed honorary curator there (1930-1934), and a letter from coin dealer Hans Schulman mentioning German aggression in 1938, the year before he emigrated to the United States from the Netherlands. In addition, there are letters to Newell’s widow, Adra (1946, 1959-1964). Also includes letters and invoices from dealers such as Spink &amp; Son (1926-1928, 1937-1940), St. Louis Stamp &amp; Coin (1929-1940), Ram Dass &amp; Company of India (1930-1936), and Brüder Egger (1926-1928). There are about 39 notebooks listing coins and containing notes, some with hand drawn illustrations, coin photographs, and rubbings. One is labeled “Hoard Book” and another is labeled “F. Munroe Endicott, American Legation Christiania, Record of Coin Collection, Purchases and Sales" (1908-1929). There is a set of photographic prints and negatives of Howland Wood, Edward T. Newell, Edward P. Robinson, Farran Zerbe, William S. Dewey, William L. Clark, and Sawyer McA. Mosser (1935-1936). Other older photographs are possibly related to a George W. Ball, one of which is labeled “The Old Nelson Homestead opposite West Point near what is now called Garrison.” There is a file containing a 1936 manuscript and typescript for a catalog of coins from the excavations at Beisen that went unpublished until 2008 (American Numismatic Society Magazine vol. 7, no. 3, Winter 2008), along with a 1967 letter from ANS executive director George C. Miles. Also present are card indexes, including “Alexanders – Early” and “Posthumous Alexanders”; several annotated coin sale catalogs, including one relating to Jean Babelon with loose photographs of sculptures (1898, 1923, 1936); a handwritten directory listing collectors and their collections; a list of exhibitions of Roman coins from the Newell collection (1945); and loose coin photographs.</p>
       </scopecontent>
-   </archdesc>
+   <dsc>
+            <c id="c_b430934a247a41f29ef80883774df3df" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 1</unittitle>
+    
+    </did>
+<c id="c_5d746f1479e8e2ad6be119e00d49b93d" level="file">
+    <did>
+        <unittitle>1.	Notebook unbound:  Roman Imperial, Ostrogoths &amp; Vandals, Italian City States, papal currency</unittitle>
+    
+    </did>
+</c>
+            <c id="c_67fad515da709fd9b5f22f34879b96ff" level="file">
+    <did>
+        <unittitle>2.	Coins from Beisan, correspondence and manuscript</unittitle>
+    
+    </did>
+</c>
+                <c id="c_48a991098c6c64d51a177846d5de8f60" level="file">
+    <did>
+        <unittitle>3.	Notes: Hoards of Egypt, Constantine, Antioch</unittitle>
+    
+    </did>
+</c>
+                <c id="c_a9747f1fee5b76be81d91831fd30a367" level="file">
+    <did>
+        <unittitle>4.	Notes: Coins of Alexander the Great and Phillipp III</unittitle>
+    
+    </did>
+</c>
+                <c id="c_fd37421d7a034a607533e0618e575908" level="file">
+    <did>
+        <unittitle>5.	Notebooks (2) of notes on cuneiform  </unittitle>
+    
+    </did>
+</c>
+                <c id="c_60d5b0faadf861c595a68b60ae8b1e8e" level="file">
+    <did>
+        <unittitle>6.	Photographs of “Newell plaque” and Wood, Robinson, Newell, Clark, Zerbe, Noe, Dewey, 1935-1936, 1943</unittitle>
+    
+    </did>
+</c>
+                <c id="c_5c578360d49fe93d5b534249ef7eb38b" level="file">
+    <did>
+        <unittitle>7.	Notebook: Roman (Tiberius, Nero, Hadrian, Galianus, Aurelius, Trajan) </unittitle>
+    
+    </did>
+</c>
+                <c id="c_ea22c15bd775e1368f449f41e5d65df7" level="file">
+    <did>
+        <unittitle>8.	Notebook: Seleucid Kings</unittitle>
+    
+    </did>
+</c>
+                <c id="c_43536b8f5f80f54f58014a487ca7d5a4" level="file">
+    <did>
+        <unittitle>9.	Notebook: Caliphates, Arab Dynasties, Fatimids </unittitle>
+    
+    </did>
+</c>
+                <c id="c_fde26aec3f777a18e09efe7f9745fccd" level="file">
+    <did>
+        <unittitle>10.	Notebook: Early Medieval France/Lowlands</unittitle>
+    
+    </did>
+</c>
+                <c id="c_b2a8b0f27e4877ec2812c1dd725ed334" level="file">
+    <did>
+        <unittitle>11.	Notebooks (2): Roman Imperial and Athens; and Roman Imperial, especially bronze</unittitle>
+    
+    </did>
+</c>
+                <c id="c_44f0c32dae63c0ddeed59867ac0c6b36" level="file">
+    <did>
+        <unittitle>12.	Notebooks (3): Imperial Rome; Sulla; and Roman Imperial coins</unittitle>
+    
+    </did>
+</c>
+                <c id="c_24d8e09c07b1272b2fc7c603499b254b" level="file">
+    <did>
+        <unittitle>13.	Notebook: Coin lists from other collections </unittitle>
+    
+    </did>
+</c>
+                <c id="c_1708eb1d8737e0b151eec935b9f030cb" level="file">
+    <did>
+        <unittitle>14.	Notebook and index cards: Ptolemies, Gaul, Antioch, Nike etc. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_158b3bcb077e73e3825c94706a6f8d81" level="file">
+    <did>
+        <unittitle>15.	Notebook and index cards: Arabic letters, coats of arms, Cleopatra VII, Demetrius I, Antiochus XIII, N. E Gaul, N.W. Gaul, W Gaul. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_68eac72ab440f1a90c8041e3d89e5a79" level="file">
+    <did>
+        <unittitle>16.	Notebook: Ancient Mediterranean coin list</unittitle>
+    
+    </did>
+</c>
+                <c id="c_f9f1f91468803c4f1d6f19ea917ae286" level="file">
+    <did>
+        <unittitle>17.	Notebook: International coins including Roman Republic, Italian; Turkish; Egyptian; Chinese</unittitle>
+    
+    </did>
+</c>
+                <c id="c_487ad3db0f95e258cb34c58ed6873b98" level="file">
+    <did>
+        <unittitle>18.	Notebook: Roman Coinage, Roman Coins</unittitle>
+    
+    </did>
+</c>
+            </c>
+        <c id="c_63d462f70a61dbfb0f84a4f886893cc8" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 2</unittitle>
+    
+    </did>
+<c id="c_f0a9ee8d6748e13abbe13be46458c3cd" level="file">
+    <did>
+        <unittitle>1.	Correspondence and Invoices: including Kurt Regling, 1913, 1929-1951</unittitle>
+    
+    </did>
+</c>
+                <c id="c_533622fc535214dabf42c8f8f29925af" level="file">
+    <did>
+        <unittitle>2.	Correspondence 1929-1936</unittitle>
+    
+    </did>
+</c>
+                <c id="c_4b7c1fb7ee908fb10d4b55307c1f567a" level="file">
+    <did>
+        <unittitle>3.	Correspondence: India, includes Adra Newell, 1929-1964</unittitle>
+    
+    </did>
+</c>
+                <c id="c_d16964ac28c71b4a7a7dcbf56d4acb93" level="file">
+    <did>
+        <unittitle>4.	Correspondence: India, includes Adra Newell, 1935-1939, 1965</unittitle>
+    
+    </did>
+</c>
+                <c id="c_79ac9cfa6acbcbbd32de00456d93d0b8" level="file">
+    <did>
+        <unittitle>5.	Invoices: Spink, 1922-1940</unittitle>
+    
+    </did>
+</c>
+                <c id="c_505e28bd193548537989abb5851ea406" level="file">
+    <did>
+        <unittitle>6.	Correspondence: Including M. Rostovtzoff and donation of Babylonian clay tablets to Yale, 1930-1938</unittitle>
+    
+    </did>
+</c>
+                <c id="c_921672381fdd95e42344a7abcb946f2f" level="file">
+    <did>
+        <unittitle>7.	Correspondence: Campbell Bonner at University of Michigan, 1930-1934</unittitle>
+    
+    </did>
+</c>
+                <c id="c_1d3219a9941bde6610e757b09846b8de" level="file">
+    <did>
+        <unittitle>8.	Correspondence: Includes Spink and Wilson College, 1916, 1919, 1925, 1936-1939</unittitle>
+    
+    </did>
+</c>
+                <c id="c_52224aceb0a6b0369cc011f27a28b77f" level="file">
+    <did>
+        <unittitle>9.	Correspondence: Includes Comparette, 1917-1918, 1935-1939</unittitle>
+    
+    </did>
+</c>
+                <c id="c_860b36c5beeb8af6a6eccfd2a9664e08" level="file">
+    <did>
+        <unittitle>10.	Correspondence: Includes Spink and Bruder Egger, 1926-1929, 1939</unittitle>
+    
+    </did>
+</c>
+                <c id="c_e6358f9e9d28cda885544213314b29e3" level="file">
+    <did>
+        <unittitle>11.	Correspondence: Includes Bimillenary of Augustus and death of Howland Wood, 1938</unittitle>
+    
+    </did>
+</c>
+                <c id="c_e721712b61f3b544404a9f2741999352" level="file">
+    <did>
+        <unittitle>12.	Correspondence: Zoumpoulakis, 1930-1932</unittitle>
+    
+    </did>
+</c>
+                <c id="c_02f7313d89bf6bd4adbeac9e107cbcb9" level="file">
+    <did>
+        <unittitle>13.	Correspondence: Letter and notes on Ptolemy coins, 1939 </unittitle>
+    
+    </did>
+</c>
+                <c id="c_ea6f5cb03c3cb1425db218927b6e03fa" level="file">
+    <did>
+        <unittitle>14.	Correspondence and Invoices: Includes J Schulman, St Louis Coin, George Pipes, and Adra Newell, 1930-1958</unittitle>
+    
+    </did>
+</c>
+                <c id="c_971e691894d031ae9aa7aab968b00005" level="file">
+    <did>
+        <unittitle>15.	Correspondence and Notes: Including Nies Estate and American School of Oriental Research, 1924, 1940, 1967</unittitle>
+    
+    </did>
+</c>
+                <c id="c_85daa61df65c2ba79f4d3ef845da5bc8" level="file">
+    <did>
+        <unittitle>16.	Correspondence and Notes: Including Yale, newspaper articles in German and concert ticket, 1918, 1938, 1941, 1958</unittitle>
+    
+    </did>
+</c>
+                <c id="c_46372c14648d46aeca67400e8484ba72" level="file">
+    <did>
+        <unittitle>17.	Correspondence: Including Howland Wood, Sydney Noe and Henry Kercher, 1914, 1922, 1936</unittitle>
+    
+    </did>
+</c>
+                <c id="c_5b9db2c17392edf1288b27579b1ce748" level="file">
+    <did>
+        <unittitle>18.	Correspondence and transcript: Megiddo coins, 1933-1938</unittitle>
+    
+    </did>
+</c>
+                <c id="c_d8db9ef1f2bfd1925b237460e6c5e47f" level="file">
+    <did>
+        <unittitle>19.	Correspondence and Notes: Including post cards and S.C. Newman, 1920-1923</unittitle>
+    
+    </did>
+</c>
+                <c id="c_707109f8080a365986c545c40b4cac77" level="file">
+    <did>
+        <unittitle>20.	Correspondence: Including Edgar Rogers, Metropolitan Museum and George Blake, 1922-1939</unittitle>
+    
+    </did>
+</c>
+                <c id="c_4e95542d24909003e254fd8a4efee07f" level="file">
+    <did>
+        <unittitle>21.	Correspondence: Letter from Newell to Alfred Bellinger, August 22, 1931</unittitle>
+    
+    </did>
+</c>
+                <c id="c_d8fca308e6de0a7be135e35909e7a15d" level="file">
+    <did>
+        <unittitle>22.	Correspondence and Notes: Including drafts and coin photographs, 1938-1939</unittitle>
+    
+    </did>
+</c>
+                <c id="c_ef63a938fab83e50d586e75d2b87f46f" level="file">
+    <did>
+        <unittitle>23.	Reports/ Catalog drafts (3): Alismar, catalog of coins procured during the 1928-1932 Anatolian expedition of the University of Chicago.  With handwritten notes. Scanned and on file</unittitle>
+    
+    </did>
+</c>
+                <c id="c_46280b23b29d475706237c242de9e4f8" level="file">
+    <did>
+        <unittitle>24.	Photographs: Egyptian statues held in folder “Catalogue de la collection de Luynes”</unittitle>
+    
+    </did>
+</c>
+                <c id="c_437dd970b4cc238541f0a4d46f7d0694" level="file">
+    <did>
+        <unittitle>25.	Photographs: coins and impressions, 1934</unittitle>
+    
+    </did>
+</c>
+                <c id="c_9a88ea4843f71b6b00ad6f31377d3e64" level="file">
+    <did>
+        <unittitle>26.	Photographs, articles and plates: Mint at Myriandros, 1920-1921</unittitle>
+    
+    </did>
+</c>
+                <c id="c_9f31cd4355745eb77c77bd3f5afaae30" level="file">
+    <did>
+        <unittitle>27.	Photographs: coins and tablets</unittitle>
+    
+    </did>
+</c>
+                <c id="c_de77cc4d2411ceb231e3c101a87582dc" level="file">
+    <did>
+        <unittitle>28.	Photographs: George Ball</unittitle>
+    
+    </did>
+</c>
+                <c id="c_1eff60571f31feeeaabc9e8215a0e219" level="file">
+    <did>
+        <unittitle>29.	Photographs: mostly Alexander coins from P. Saroglos collection in Athens</unittitle>
+    
+    </did>
+</c>
+                <c id="c_0f0175c26cd2e0f79f1ee9feff403582" level="file">
+    <did>
+        <unittitle>30.	Photographs: coins</unittitle>
+    
+    </did>
+</c>
+            </c>
+            <c id="c_e65cf1e1e058ec2893e62825e0b27f62" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 3</unittitle>
+    
+    </did>
+<c id="c_822c4809196763598c1d7b536d860a57" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>1.	Box: wood with four compartments, all filled with empty coin envelopes, many with handwritten notes </unittitle>
+    
+    </did>
+</c>
+                <c id="c_fb5c0ee929bc32e80dcf7fb18eb800ed" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>2.	Box: archival cardboard with index cards of notes on coins and some smaller boxes with casts and impressions of coins</unittitle>
+    
+    </did>
+</c>
+                <c id="c_9afff7ed20e478bdcc8e19c5d036edcc" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>3.	Box: “ETN card record (Alexanders early)”</unittitle>
+    
+    </did>
+</c>
+                <c id="c_732b89b94e759379844954d58e08b5b6" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>4.	Box: “ETN card record (Posthumous Alexander)”</unittitle>
+    
+    </did>
+</c>
+            </c>
+            <c id="c_9197f0be6a17b0ed6ef87698114ca1db" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 4</unittitle>
+    
+    </did>
+<c id="c_e512dbf90fc7b9d4db99304090890edf" level="file">
+    <did>
+        <unittitle>1.	Manuscript in French (in multiple parts).  No title page, manuscript starts with table of abbreviations. The first chapter is titled “Arados: Periode Prealexandrine,” the text has multiple corrections in red ink and pages of additions to the text. Interspersed in the text are pages of graph paper with handwritten notes. Part 1 of 3, pages 1-192</unittitle>
+    
+    </did>
+</c>
+                <c id="c_c874a9eb8e86d2b21a1de94f95470d16" level="file">
+    <did>
+        <unittitle>2.	Manuscript in French (in multiple parts).  No title page, manuscript starts with table of abbreviations. The first chapter is titled “Arados: Periode Prealexandrine,” the text has multiple corrections in red ink and pages of additions to the text. Interspersed in the text are pages of graph paper with handwritten notes. 2.	Part 2 of 3, pages 193-432 </unittitle>
+    
+    </did>
+</c>
+                <c id="c_5530dfa5bbef818a9184fb92398e7f1d" level="file">
+    <did>
+        <unittitle>3.	Manuscript in French (in multiple parts).  No title page, manuscript starts with table of abbreviations. The first chapter is titled “Arados: Periode Prealexandrine,” the text has multiple corrections in red ink and pages of additions to the text. Interspersed in the text are pages of graph paper with handwritten notes. Part 3 of 3, pages 433-628</unittitle>
+    
+    </did>
+</c>
+                <c id="c_aac9d0fb7d64aacb3804308df7b7b1b3" level="file">
+    <did>
+        <unittitle>4.	Manuscript: The Coinage of Philip of Macedon </unittitle>
+    
+    </did>
+</c>
+                <c id="c_670acf2b219eff65c98846be20082cda" level="file">
+    <did>
+        <unittitle>5.	Typescript: Tyrus Redivivus</unittitle>
+    
+    </did>
+</c>
+                <c id="c_e2930f6a0ef64b49d4860ff4219104d7" level="file">
+    <did>
+        <unittitle>6.	Manuscript: The Coinage of Demetrius Poliorcetes</unittitle>
+    
+    </did>
+</c>
+                <c id="c_561973eabbeb6ab78de00f48bccb110b" level="file">
+    <did>
+        <unittitle>7.	Manuscript: Untitled, regarding coinage of the early Seleucid kings, dedicated to George McDonald</unittitle>
+    
+    </did>
+</c>
+                <c id="c_6deb925f0c0970667756278f9052eb0a" level="file">
+    <did>
+        <unittitle>8.	Notebook: Catalogue of AES Grave, and letters to Wulfing and Ratto re Reati As, and coins in Volterra, 1916, 1922</unittitle>
+    
+    </did>
+</c>
+                <c id="c_8fe8b6546ee30efc661558879f7f3dc3" level="file">
+    <did>
+        <unittitle>9.	Notebook: Ancient Near Eastern Coins, Archaic to Syro-Hittite</unittitle>
+    
+    </did>
+</c>
+                <c id="c_80a008c4b6708e0b9f0dc23cd1f5d139" level="file">
+    <did>
+        <unittitle>10.	Notebook: F. Monroe Endicott coin collection, a record of purchases and sales, 1908-1929</unittitle>
+    
+    </did>
+</c>
+                <c id="c_704f9a14c1034b4a73c75a5bcb77e29c" level="file">
+    <did>
+        <unittitle>11.	Notebook: Persian, Bactrian, and Byzantine coins</unittitle>
+    
+    </did>
+</c>
+                <c id="c_7c3dbe670cb6aef4b413dc91f155a194" level="file">
+    <did>
+        <unittitle>12.	Notebooks (6): Inscriptions, biblical quotations, miscellaneous</unittitle>
+    
+    </did>
+</c>
+                <c id="c_c958802275a886b7a87136af4c95c974" level="file">
+    <did>
+        <unittitle>13.	Notebook: Containing Greek history notes, notes on early renaissance music and sculpture, personal diary of Adra Newell November 1, 1918- December 26, 1919, notes on St. Bernard and the first and second crusades</unittitle>
+    
+    </did>
+</c>
+                <c id="c_e820791f01fce1b27f82936f856b5eb7" level="file">
+    <did>
+        <unittitle>14.	Notebooks (3): “Edward T Newell Archaeology,” “Roman Republic,” and “Coins, Mints/Alexander”</unittitle>
+    
+    </did>
+</c>
+                <c id="c_6193c5c72fe3bfeb9f6b071733523020" level="file">
+    <did>
+        <unittitle>15.	Notebook: Greek coinage and history</unittitle>
+    
+    </did>
+</c>
+                <c id="c_c0821c28500a15dbceaedd5d01f3e1ff" level="file">
+    <did>
+        <unittitle>16.	Notebook: Indian states, Sasanian, and Arab Sasanian coinage</unittitle>
+    
+    </did>
+</c>
+                <c id="c_70e9729709000218b0f72ad16f821222" level="file">
+    <did>
+        <unittitle>17.	Notebook: Greek coin mints </unittitle>
+    
+    </did>
+</c>
+                <c id="c_5f78d5e0ce1f0d18285ce56d96403f41" level="file">
+    <did>
+        <unittitle>18.	Notebook: Including Kings of Bactria and Northwest India, Greek Kings in Paropanisadae, Greek Kings in Eastern Gandhara etc. with barcode 38060000279737</unittitle>
+    
+    </did>
+</c>
+            </c>
+            <c id="c_59e77135405fbb2474e5f110ce2ca3ed" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 5</unittitle>
+    
+    </did>
+<c id="c_ec6380c3ab388c5ebf507cba4465baf6" level="file">
+    <did>
+        <unittitle>1.	Catalog: “Greek coins in Gold, Electrum, and Silver property of T. M.Whitehead and H. Clark” Sotheby, Wilkinson &amp; Hodge, January 20, 1898</unittitle>
+    
+    </did>
+</c>
+                <c id="c_2e773ad2275ef96d02b8dac6381a2742" level="file">
+    <did>
+        <unittitle>2.	Catalog: “Medailles Grecques, antiques, collection de Edgar Altounian,” October 16, 1923, with prices realized. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_7f4dc93cd4bf0b0e8f3e6bc10b4c4d82" level="file">
+    <did>
+        <unittitle>3.	Notebook:  Photographs of ANS Augustan Exhibition, 1938</unittitle>
+    
+    </did>
+</c>
+                <c id="c_d19c5cf75d2cbcf72ef8b1a1e71f1951" level="file">
+    <did>
+        <unittitle>4.	Notebook: Newell notes on coins of the Seleucid empire (barcode 38060000279745) but not scanned in ARCHER, undated</unittitle>
+    
+    </did>
+</c>
+                <c id="c_14f073b7864043446c6aa5153cf5fd44" level="file">
+    <did>
+        <unittitle>5.	Notebook: Photographs of coins of Tarsus, Sidon, Ake</unittitle>
+    
+    </did>
+</c>
+                <c id="c_0c90eedadfe1c407b6d775a87bc2d1ce" level="file">
+    <did>
+        <unittitle>6.	Notebook: Order book of coins sold to Kalled, 1939</unittitle>
+    
+    </did>
+</c>
+                <c id="c_ae872d85932b9e46d6b3aca707ab3f9e" level="file">
+    <did>
+        <unittitle>7.	Notebook: Coin collectors and their collections, mostly purchased or recorded in the 1920s</unittitle>
+    
+    </did>
+</c>
+                <c id="c_3724598a637a4a46fdf6ec2e59754598" level="file">
+    <did>
+        <unittitle>8.	Notebook: Copy of Rev. E Rogers manuscript of Seleucid AE coins.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_0ceaed18d0726957f2f46ba4ef32fdd8" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>9.	Archival box: Index cards of coin notes</unittitle>
+    
+    </did>
+</c>
+                <c id="c_83042c935becdf920dd4478db91c0869" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>10.	Box (blue): Coin notes &amp; photos</unittitle>
+    
+    </did>
+</c>
+                <c id="c_1eae496fa32a819f96ddd46ab4feec72" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>11.	Box (black): Index cards of coin notes</unittitle>
+    
+    </did>
+</c>
+                <c id="c_c9a490738f1fd82073c0d4415fa016f4" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>12.	Box “Photographic Dry plates”: 3 glass plate negatives (fragile)</unittitle>
+    
+    </did>
+</c>
+            </c>
+            <c id="c_321fc53973dc556b0cb69c196a7cb528" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 6</unittitle>
+    
+    </did>
+<c id="c_0a9a240552ca7a12de58e0662fbd085a" level="file">
+    <did>
+        <unittitle>1.	Notebook: “The posthumous coins of Lysimachus, Part II” (ARCHER 188568; barcode 38060000279653)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_0f8b85f4b70829a48b82c5526855935d" level="file">
+    <did>
+        <unittitle>2.	Notebook: Record of coins in different collections, “Property of Mrs Edward Newell,” (ARCHER 188324; barcode 38060000279588)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_b6c53bdb247dce387ec04818e7dbdabc" level="file">
+    <did>
+        <unittitle>3.	Notebook: Lampsacus, Abydus, Tarsus, Misc, “Property of Mrs. Edward Newell” (ARCHER 18832; barcode 38060000279570)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_9dc07511828381f00933fbf05c483125" level="file">
+    <did>
+        <unittitle>4.	Notebook: Coins of Pella, uncertain Macedonia, and Peloponnesus (ARCHER 188311; barcode 38060000279554)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_b3917831668dda6c9b8da0539cdea3d5" level="file">
+    <did>
+        <unittitle>5.	Notebook: Indo-Greek rulers (ARCHER 188318; barcode 38060000279562)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_5af6ae8f70b477d3887c3da75e3ffcb0" level="file">
+    <did>
+        <unittitle>6.	Notebook: Coinage of Phillipp of Macedon (notes and MS), (ARCHER 188310; barcode 38060000279547)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_094b7951a23042e97687b2d439171672" level="file">
+    <did>
+        <unittitle>7.	Notebook: Amphipolis (ARCHER 188306; barcode 38060000279521)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_299f77589ff68575e6ac0515e7577ebe" level="file">
+    <did>
+        <unittitle>8.	Notebook: William Wallace notebook “Some Hoards of Histiaian tetrobols (ARCHER 188307; barcode 38060000279539)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_f857f3f001835f14452bb37a17706436" level="file">
+    <did>
+        <unittitle>9.	Notebook: “E Newell’s preliminary notes for WSM,” notes and drafts of western Seleucid mints, 1940 (ARCHER 188527; barcode 38060000279604)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_caaa6d7fd8c4b266f05dab76ccc6dc06" level="file">
+    <did>
+        <unittitle>10.	Notebook: Edward Newell notes and drafts on western Seleucid mints, Seleucid I to Antiochos III, 1940s (ARCHER 188524; barcode 38060000279596)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_a9cb686e11dfdeef5ab64399dd8d38a4" level="file">
+    <did>
+        <unittitle>11.	Notebook: “Cypress, Syria, Phoenicia, Babylon, Alexandria, East” (ARCHER 188538; barcode 38060000279612)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_8b8e97206c3838345ee95b6aed0735a6" level="file">
+    <did>
+        <unittitle>12.	Notebook: Coins of ancient Greek mints (Antioch, Tyre, Sidon, Ascalon, Damascus, Susa, Byblus), (ARCHER 188556; barcode 38060000279638)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_becc5b8a14f094b9d8c3a37f19280cd5" level="file">
+    <did>
+        <unittitle>13.	Notebook: “Alexanders (Late Civic)” (ARCHER 188557; barcode 38060000279646)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_f09cfcfc82f7c8bffd61f07c7be8eb74" level="file">
+    <did>
+        <unittitle>14.	Notebook: Hoards (ARCHER 188555; barcode 38060000279620)</unittitle>
+    
+    </did>
+</c>
+            </c>
+            <c id="c_524ec939deba96fa3ee59cbeaf608d0a" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 7</unittitle>
+    
+    </did>
+<c id="c_8cf63887798c2b0fe0835d880c76ef25" level="file">
+    <did>
+        <unittitle>1.	Notebook: Hoard II, with letters from 1968 (ARCHER 189000, barcode 38060000279661)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_f644ea4698e31384ef0e4bd19fd3c8c2" level="file">
+    <did>
+        <unittitle>2.	Notebook: Hoard, circa 1939, “property of Mrs. E Newell” (ARCHER 187715, barcode 38060000279414)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_08735ebab1008017aacd8bba39c67e53" level="file">
+    <did>
+        <unittitle>3.	Notebook: Theodosius, Constantine V, Leon III, lists of various finds of coin hoards (ARCHER 188043; barcode 38060000279513)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_4820cc3fc7d27d6aea0ca5d2c62bb8d7" level="file">
+    <did>
+        <unittitle>4.	Notebook: Gallic tribes (ARCHER 189144; barcode 38060000279687)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_070cd8c7917c1023cee1559dd0f78ee1" level="file">
+    <did>
+        <unittitle>5.	Notebook: Private collections of Greek coins, 1917-1938, (ARCHER 189072, 38060000279679)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_5ede5b93a882fdc1ca7fcce677f270de" level="file">
+    <did>
+        <unittitle>6.	Notebooks: (2) Alexander III, Au coin photos (sales catalogs), ARCHER 187963, 38060000279471 and Philip II, Au coin photos (sales catalogs), ARCHER 188033; barcode 38060000279505)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_d0cdc5da8bdd9c3f4d8b8576b639cefb" level="file">
+    <did>
+        <unittitle>7.	Notebook/ book: The Euboian League and its coinage, by W P Wallace, 1956, with marginalia and pictures of coins inserted (scan not in ARCHER; barcode 38060000631937) </unittitle>
+    
+    </did>
+</c>
+                <c id="c_c4580c4f6593762fc9b07170d43da6ff" level="file">
+    <did>
+        <unittitle>8.	Notebook: Susa find (ARCHER 189145; (barcode 38060000279695)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_fda66155f0af871617e6ae5c6e924224" level="file">
+    <did>
+        <unittitle>9.	Notebooks: (2) Vienna cabinet, Philip III, Seleucus and Vienna cabinet, Alexander III</unittitle>
+    
+    </did>
+</c>
+                <c id="c_f2a808b0a3073063a3714f6e0aea8651" level="file">
+    <did>
+        <unittitle>10.	Notebooks: (4) 1. Dresden, ARCHER 187918, 2. Dresden/Munich/Gotha, 3. Munich, 4. Germany private collections (Wertheim and Gieseeke)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_2afa81c382012783bbad1aa0cd4d4638" level="file">
+    <did>
+        <unittitle>11.	Notebooks (5) 1. Berlin I (ARCHER 189221; barcode 38060000279802), 2.  Berlin 2, (ARCHER 189222; barcode 38060000279810), 3. Berlin, (ARCHER 189223; barcode 38060000279828), 4. Berlin -Alexander III (ARCHER 189224, barcode 38060000279836), 5. Berlin- Alexander III (ARCHER 189225; barcode 38060000279844)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_599bfcd0a225efa03c09ab26289bb1fa" level="file">
+    <did>
+        <unittitle>12.	Notebooks (3) 1. France- Private and Provincial collections (ARCHER 187744; barcode 38060000279430), 2. Paris- Philip II, Alexander III, 3. Paris- Alexander III, Philip III</unittitle>
+    
+    </did>
+</c>
+                <c id="c_2a2630ed3e19f1200cf7f5e1f78b481e" level="file">
+    <did>
+        <unittitle>13.	Notebooks (4) 1. Great Britain- Private collections (ARCHER 189219; 38060000279786), 2. Great Britain- Provincial collections (ARCHER 187919; barcode 38060000279463), 3. British Museum (ARCHER 187890, barcode 38060000279422), 4. Bodleian Library (ARCHER 189148; 38060000279711)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_a8f2823d1f2dc50088422fb77c214d4f" level="file">
+    <did>
+        <unittitle>14.	Notebooks (4) 1. Massachusetts (6 collections - Harvard, Museum of Fine Arts, Massachusetts Historical Society, etc.) (ARCHER 189216; barcode 38060000279752), 2. Yale, University of Michigan, Adana Museum (ARCHER 189146; barcode 38060000279703), 3. Toronto, NY Public Library, Princeton etc. (ARCHER 189220; barcode 38060000279794), 4. American private collections (Zimmerman, Bauer, Gillette), ARCHER 189217, 38060000279760</unittitle>
+    
+    </did>
+</c>
+                <c id="c_d17718325c93360b75c900441d3beedb" level="file">
+    <did>
+        <unittitle>15.	Notebooks (4) 1. Italy, ARCHER 189218, 38060000279778, 2. Turin- Hague, ARCHER 187917, 38060000279448, 3. Egypt -Alexandria, Storrs and Dattari 4. Athens National Museum (ARCHER 188011, barcode 38060000279489)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_128b1a1b257c7ac02b8faf438d9014a5" level="file">
+    <did>
+        <unittitle>16.	Notebooks (2) 1. Greek coins from uncertain collections (ARCHER 188023; 38060000279497), 2. Soutso collection (ARCHER 189149; 38060000279729)</unittitle>
+    
+    </did>
+</c>
+            </c>
+            <c id="c_7c876e6a6782257a29d3fb50aca8d0ef" level="otherlevel" otherlevel="Container">
+    <did>
+        <unittitle>Box 8</unittitle>
+    
+    </did>
+<c id="c_d326677b728a1b3dbdac17f80a01025c" level="file">
+    <did>
+        <unittitle>1.	Correspondence: Royal Ontario Museum of Archeology, 1929</unittitle>
+    
+    </did>
+</c><c id="c_b152ae62f08183d7521f0d0393a47e16" level="file">
+    <did>
+        <unittitle>2.	Manuscript: Region of the Hellespont. Lampsacus. </unittitle>
+    
+    </did>
+</c><c id="c_27e52d9b66d4433c7dba87062bc9938b" level="file">
+    <did>
+        <unittitle>3.	Notes: Worksheets for Mesembria, Odessus, Dionysopolis, Tomi, Amisus, Perinthus</unittitle>
+    
+    </did>
+</c><c id="c_c2dc2c930054aaf1b48d4b43cb2a2dd4" level="file">
+    <did>
+        <unittitle>4.	Notes: Worksheets for Euxine mints (missing)</unittitle>
+    
+    </did>
+</c><c id="c_dda42c62d65380c74de2908156ff655f" level="file">
+    <did>
+        <unittitle>5.	Manuscript: “Hellenistic Tyre: its coinages under Antigonide, Lagide and Seeucide Dominion. </unittitle>
+    
+    </did>
+</c><c id="c_505b844af025273544d08914ab6bd0bc" level="file">
+    <did>
+        <unittitle>6.	Manuscript: The Egyptian coinages of Ptolemy I</unittitle>
+    
+    </did>
+</c><c id="c_98f573eef64d7b80df071e362637414f" level="file">
+    <did>
+        <unittitle>7.	Manuscript: Thrace/Alexander’s Cardia</unittitle>
+    
+    </did>
+</c><c id="c_8ad2f0b3ce5917ccd38f9051e77509e7" level="file">
+    <did>
+        <unittitle>8.	Manuscript: Byzantine Hoard of Lagbe, with correspondence, 1932-1933</unittitle>
+    
+    </did>
+</c><c id="c_498286773878aaf71714c9efeefa29d0" level="file">
+    <did>
+        <unittitle>9.	Manuscript: Lysimachus, Chapter II, “The earliest issues,” with notes and correspondence, 1969 (Note: Lysimachus manuscript lacks chapters I, VI, VII, XIV)</unittitle>
+    
+    </did>
+</c><c id="c_47bc6dd9d006dd73522f75dfdb367b45" level="file">
+    <did>
+        <unittitle>10.	Manuscript: Lysimachus, Chapter III, “Lampsacus”</unittitle>
+    
+    </did>
+</c><c id="c_c988652b0c5f553d8e25e8aaf6c79856" level="file">
+    <did>
+        <unittitle>11.	Manuscript: Lysimachus, Chapter IV, “Abydus and Sestus”</unittitle>
+    
+    </did>
+</c><c id="c_06d5cad6b99947920c83a88e436714f8" level="file">
+    <did>
+        <unittitle>12.	Manuscript: Lysimachus, Chapter V, “Alexandria Troas”</unittitle>
+    
+    </did>
+</c><c id="c_7f038e8fbc2b567f79c1c13e64c3617b" level="file">
+    <did>
+        <unittitle>13.	Manuscript: Lysimachus, Chapter VIII, “Cius”</unittitle>
+    
+    </did>
+</c><c id="c_72a3d5013d6c745b4f1f1098339b923b" level="file">
+    <did>
+        <unittitle>14.	Manuscript: Lysimachus, Chapter IX, “Hereclea Pontica”</unittitle>
+    
+    </did>
+</c><c id="c_c47179adc8f7bb72a7327c552b232d48" level="file">
+    <did>
+        <unittitle>15.	Manuscript: Lysimachus, Chapter X, “Smyrna and Clazomemae”</unittitle>
+    
+    </did>
+</c><c id="c_24bcad08498ca146efab4097b2528d92" level="file">
+    <did>
+        <unittitle>16.	Manuscript: Lysimachus, Chapter XI, “Teos”</unittitle>
+    
+    </did>
+</c><c id="c_aca4b412f36f7151fc5e633ae8e05c5f" level="file">
+    <did>
+        <unittitle>17.	Manuscript: Lysimachus, Chapter XII, “Colophon”</unittitle>
+    
+    </did>
+</c><c id="c_98e27d2fac69ee13be2b3f789f057a6a" level="file">
+    <did>
+        <unittitle>18.	Manuscript: Lysimachus, Chapter XIII, “Ephesus -Arsinoeia”</unittitle>
+    
+    </did>
+</c><c id="c_033f0dc6339d8f7cd4aec654879d6426" level="file">
+    <did>
+        <unittitle>19.	Manuscript: Lysimachus, Chapter XV, “Miletus”</unittitle>
+    
+    </did>
+</c><c id="c_50014f84e354f41e6b53e2bef38e89a6" level="file">
+    <did>
+        <unittitle>20.	Manuscript: Lysimachus, Chapter XVI, “Sardes”</unittitle>
+    
+    </did>
+</c><c id="c_692b982e95cdd0e0e5fc561436e2144e" level="file">
+    <did>
+        <unittitle>21.	Manuscript: Lysimachus, Chapter XVII, “Uncertain issues in Asia Minor”</unittitle>
+    
+    </did>
+</c><c id="c_745f373524653d0f1d4371933ef4a3d0" level="file">
+    <did>
+        <unittitle>22.	Manuscript: Lysimachus, Chapter XVIII, “Pella”</unittitle>
+    
+    </did>
+</c><c id="c_d2c82ada1044c4072085ffe782f0de23" level="file">
+    <did>
+        <unittitle>23.	Manuscript: Lysimachus, Chapter XIX, “Amphipolis”</unittitle>
+    
+    </did>
+</c><c id="c_a98af230b692c02e760a56fd3b068392" level="file">
+    <did>
+        <unittitle>24.	Manuscript: Lysimachus, Chapter XX, “Uncertain Macedonian or Thessalian mints”</unittitle>
+    
+    </did>
+</c><c id="c_d177356275ae0fa1a817df380c901555" level="file">
+    <did>
+        <unittitle>25.	Manuscript: Lysimachus, Chapter XXI, “Lysimachia”</unittitle>
+    
+    </did>
+</c><c id="c_fd471939730c44ad0c9ac6fd03e7d026" level="file">
+    <did>
+        <unittitle>26.	Manuscript: Lysimachus, Chapter XXII, “Various Thracian mints”</unittitle>
+    
+    </did>
+</c><c id="c_563ef90cc3e07312cb99e38a90a699a4" level="file">
+    <did>
+        <unittitle>27.	Manuscript: Lysimachus, Chapter XXIII, “Odessus/ Byzantium?”</unittitle>
+    
+    </did>
+</c><c id="c_1da18201d59effdc36a24871cced68d2" level="file">
+    <did>
+        <unittitle>28.	Manuscript: Lysimachus, Chapter XXIV, “Miscellaneous issues/ uncertain mints in Thrace or Macedonia”</unittitle>
+    
+    </did>
+</c><c id="c_268689b5107a2eba127c1b1f557084ad" level="file">
+    <did>
+        <unittitle>29.	Notes for Lysimachus manuscript</unittitle>
+    
+    </did>
+</c><c id="c_047ca1d259a00784f7e40acb3a11faf3" level="file">
+    <did>
+        <unittitle>30.	Lecture/talks notes: “Coin collecting” and “The coinage of the Greeks”</unittitle>
+    
+    </did>
+</c><c id="c_22dd6f220788b484d688541809331c9b" level="file">
+    <did>
+        <unittitle>31.	Notes: Phillip II</unittitle>
+    
+    </did>
+</c><c id="c_73b63aaaf10cd29cf23b2acbf2a1574f" level="file">
+    <did>
+        <unittitle>32.	Notes: Alexander - Amphipolis</unittitle>
+    
+    </did>
+</c><c id="c_f0af7e3667bbabac72e1c0178624b5a8" level="file">
+    <did>
+        <unittitle>33.	Notes: Alexander- Pella</unittitle>
+    
+    </did>
+</c><c id="c_b5bae5a51a1f816f5e6859d95b78596a" level="file">
+    <did>
+        <unittitle>34.	Notes: Alexander- Pontus, Sinope</unittitle>
+    
+    </did>
+</c><c id="c_09b5b01adbf3f232754bed0efb3722ba" level="file">
+    <did>
+        <unittitle>35.	Notes: Alexander and later - Cypress</unittitle>
+    
+    </did>
+</c><c id="c_8b76ead59cff8f13265e8000ddd7f0cc" level="file">
+    <did>
+        <unittitle>36.	Notes: Alexander mints: Amphipolis, rough notes</unittitle>
+    
+    </did>
+</c><c id="c_88b97ba0a75175ac2a526cd6eff57294" level="file">
+    <did>
+        <unittitle>37.	Notes: Phoenicia, Palestine, Egypt</unittitle>
+    
+    </did>
+</c><c id="c_a67a146b0e85aa7dfd589050ea0b0230" level="file">
+    <did>
+        <unittitle>38.	Notes: Hoards, Damascus</unittitle>
+    
+    </did>
+</c><c id="c_f006468d97645694373ce833459c96d3" level="file">
+    <did>
+        <unittitle>39.	Notes: Ptolemaic holdings outside Egypt</unittitle>
+    
+    </did>
+</c><c id="c_745c66ff7b9f7b354a1d798d0e0bc594" level="file">
+    <did>
+        <unittitle>40.	Notes: Eastern coinages- Seleucids</unittitle>
+    
+    </did>
+</c><c id="c_7b60f8f2a1e445d311be0ada19d7f311" level="file">
+    <did>
+        <unittitle>41.	Notes: Eastern coinages-Achaemenids</unittitle>
+    
+    </did>
+</c><c id="c_d2afc842d5e034a9f17b2006d1e75673" level="file">
+    <did>
+        <unittitle>42.	Notes: Eastern coinages- Indo-Greek, Bactrian</unittitle>
+    
+    </did>
+</c><c id="c_a5f3b9318010a222ecb7e3906371445c" level="file">
+    <did>
+        <unittitle>43.	Notes: Alexander III, with pictures</unittitle>
+    
+    </did>
+</c><c id="c_043ff0f95d71a53e1be39d65a6dfee57" level="file">
+    <did>
+        <unittitle>44.	Miscellaneous: Horn silver, Fulmen, correspondence re Gaebler, Megara coinage, 1936</unittitle>
+    
+    </did>
+</c><c id="c_2e98586b1bfd35044e16746a337704aa" level="file">
+    <did>
+        <unittitle>45.	Historical notes and chronologies: 400BC-100BC</unittitle>
+    
+    </did>
+</c><c id="c_963888dbca7493304c7042fbbb712ec1" level="file">
+    <did>
+        <unittitle>46.	Notes: National Museum of Teheran, Lischius collection</unittitle>
+    
+    </did>
+</c><c id="c_51cf780679ef1c7a832f7d4ed783ae21" level="file">
+    <did>
+        <unittitle>47.	Notes: Geography of Anatolia, Syria, Iran, Zagros range, Amanus passes</unittitle>
+    
+    </did>
+</c><c id="c_48d6a8ad6ed477873944f2ffbc8f738f" level="file">
+    <did>
+        <unittitle>48.	Notes: Afium Kara Hissar hoard, Alexander drachm</unittitle>
+    
+    </did>
+</c><c id="c_f937324bbf6981a5cc017956add0b4c7" level="file">
+    <did>
+        <unittitle>49.	Notes: Public and private collections, Karl Hollschek collection, Cleveland Museum of Fine Arts</unittitle>
+    
+    </did>
+</c><c id="c_03bc22ffde76196e59925cc660e40d45" level="file">
+    <did>
+        <unittitle>50.	Notes: Troxell die-charts: Alexander’s (and Phillip II’s posthumous) Amphipolis tetradrachms</unittitle>
+    
+    </did>
+</c><c id="c_765a9940ab2df371a1aef0d2283f42cf" level="file">
+    <did>
+        <unittitle>51.	Notes: Troxell catalogues of Alexander’s Amphipolis distaters and triobols</unittitle>
+    
+    </did>
+</c><c id="c_3d53db09deaffa5eae799f86245df6f8" level="file">
+    <did>
+        <unittitle>52.	Photographs: Newell collection, coin plates, June 1944</unittitle>
+    
+    </did>
+</c><c id="c_3f947b2960d73942b6c7e6ab53aaa225" level="file">
+    <did>
+        <unittitle>53.	Photographs: Newell collection, May 1944</unittitle>
+    
+    </did>
+</c><c id="c_6952fc4eddd653b535372f106fd357c6" level="file">
+    <did>
+        <unittitle>54.	Notes and coin rubbings: Antioch hoard, 1935</unittitle>
+    
+    </did>
+</c><c id="c_09e123483318109bb820289ecec3fdd5" level="file">
+    <did>
+        <unittitle>55.	Correspondence and notes: Newell and F. M. Endicott , 1911-1929</unittitle>
+    
+    </did>
+</c><c id="c_9e95ffd7779c3c97fefd7094dd81940f" level="file">
+    <did>
+        <unittitle>56.	Notes: Listing of coins from Hibis excavations with references, 1909-1910  </unittitle>
+    
+    </did>
+</c><c id="c_e883887c3b6087c2a65e65081b1262d9" level="file">
+    <did>
+        <unittitle>57.	Notes: Symbols on Alexandrian Athens coins </unittitle>
+    
+    </did>
+</c><c id="c_5dcf9b393019f5941a6f309365d1781e" level="file">
+    <did>
+        <unittitle>58.	Notes: Hoard de Folles, purchased in Cairo, 1914 (length of box)</unittitle>
+    
+    </did>
+</c></c>
+        </dsc>
+    </archdesc>
 </ead>

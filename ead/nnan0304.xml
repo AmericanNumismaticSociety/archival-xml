@@ -1,0 +1,80 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0304</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Annotated photograph of portrait medallion made by Theodore Spicer-Simson for George Bernard Shaw, 1922</titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-13">May 13, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Annotated photograph of portrait medallion made by Theodore Spicer-Simson for George Bernard Shaw</unittitle>
+            <abstract>Annotated photograph of George Bernard Shaw’s portrait medallion commissioned from Theodor Spicer-Simson. 
+ 
+</abstract>
+            <physloc>Archives Pamphlet--Box 14, Folder 9</physloc>
+            <physdesc>
+                <extent>1 photograph</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname source="lcnaf" authfilenumber="n79006533">Shaw, Bernard, 1856-1950</persname>
+                <persname>Spicer-Simson, Theodore, 1871-1959</persname>
+            </origination>
+            <unitdate normal="1922" type="inclusive">1922</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Photograph of George Bernard Shaw’s portrait medallion, commissioned from sculptor and medalist Theodore Spicer-Simson, with typewritten note on the back that gives background and some quotations from correspondence between Spicer-Simson and Bernard Shaw. The note indicates that Bernard Shaw was so pleased with the medallion that he commissioned another for his wife. There is also some quoted correspondence surrounding Bernard Shaw’s compliment of the photograph, his surprise at not knowing an artist of Spicer-Simson’s caliber, and some discussion around a book that Bernard Shaw thought would be almost as good as a one man show.</p>
+        </scopecontent>
+        <controlaccess>
+            <subject>Portrait medallions</subject>
+            <subject>Writers</subject>
+            <genreform>Photographs</genreform>
+            <genreform>Notes</genreform>
+            <subject>Sculptors</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Theodore Spicer-Simson (1871-1959) was a French sculptor and medalist. His medallions included engravings of famous contemporaries, such as Leo and Ella Mielziner, Henri Monod, James Stephens, and George Bernard Shaw. He died in Miami after a long illness.</p>
+        <p>George Bernard Shaw (1856-1950) was an Irish playwright and novelist, born in Dublin, who moved to London in 1876. He established himself as a respected theater and music critic as he gained recognition for his own work. In 1925, he was awarded the Nobel Prize in Literature. He was the author of more than 60 plays and several novels, a renowned political activist, and member of the Fabian Society.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Found uncataloged in the rare book room.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Annotated photograph of portrait medallion made by Theodore Spicer-Simson for George Bernard Shaw, 1922, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

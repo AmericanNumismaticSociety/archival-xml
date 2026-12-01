@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd"
-     id="nnan0044">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd" id="nnan0044">
    <eadheader>
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0044</eadid>
       <filedesc>
@@ -12,7 +8,7 @@
          </titlestmt>
          <publicationstmt>
             <publisher>ANS Archives</publisher>
-            <date normal="2011">©2011</date>
+            <date normal="2011">2011</date>
             <address>
                <addressline>American Numismatic Society Archives</addressline>
                <addressline>75 Varick Street, 11th floor</addressline>
@@ -36,9 +32,10 @@
             <language langcode="eng">English</language>
          </langmaterial>
          <origination>
-            <persname authfilenumber="http://numismatics.org/authority/douglas" role="xeac:entity">Douglas, Damon G., d. 1974</persname>
+                <persname>Douglas, Damon G., 1898-1974</persname>
+            
          </origination>
-         <unitdate type="inclusive" normal="1774/1961">1774-1793, 1943-1961</unitdate>
+         <unitdate type="inclusive" normal="1774/1961">1774 - 1961</unitdate>
          <repository>American Numismatic Society</repository>
          <physdesc>
             <extent>1.3 cubic feet (4 boxes)</extent>
@@ -47,37 +44,27 @@
             <daodesc>
                <p>A 1792 document used by Douglas for his research on New Jersey coppers</p>
             </daodesc>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6049/6238082711_d2806c88f6_s.jpg"
-                    xlink:label="Square"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6049/6238082711_d2806c88f6_t.jpg"
-                    xlink:label="Thumbnail"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6049/6238082711_d2806c88f6_m.jpg"
-                    xlink:label="Small"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6049/6238082711_d2806c88f6.jpg"
-                    xlink:label="Medium"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6049/6238082711_d2806c88f6_z.jpg"
-                    xlink:label="Medium 640"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6049/6238082711_d2806c88f6_b.jpg"
-                    xlink:label="Large"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6049/6238082711_d2806c88f6_s.jpg" xlink:label="Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6049/6238082711_d2806c88f6_t.jpg" xlink:label="Thumbnail"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6049/6238082711_d2806c88f6_m.jpg" xlink:label="Small"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6049/6238082711_d2806c88f6.jpg" xlink:label="Medium"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6049/6238082711_d2806c88f6_z.jpg" xlink:label="Medium 640"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6049/6238082711_d2806c88f6_b.jpg" xlink:label="Large"/>
          </daogrp>
       </did>
+        <relatedmaterial>
+            
+            <p>Twenty digital phone photographs of Damon Douglas in Digital Archives folder.</p>
+        </relatedmaterial>
       <bioghist>
          <head>Biographical Note</head>
-         <p>Numismatist and engineer Damon G. Douglas (d. 1974) was born in Worcester, Massachusetts, and grew up in Jacksonville, Florida. He graduated from Cornell College of Civil Engineering
-				and went to work at Turner Construction Co. in New York City. In 1931 he started the Damon G. Douglas Construction Co. in Newark, New Jersey. He became a fellow of the American
-				Numismatic Society in 1943 and was a member of the Society’s standing committee on United States coins. He also served as president of the New York Numismatic Club from 1949 to 1951.
-				Beginning in the 1940s, he published articles on numismatics in The Numismatist, the monthly journal of the American Numismatic Association, and other publications.</p>
+         <p>Numismatist and engineer Damon G. Douglas (1898-1974) was born in Worcester, Massachusetts, and grew up in Jacksonville, Florida. He graduated from Cornell College of Civil Engineering and went to work at Turner Construction Co. in New York City. In 1931 he started the Damon G. Douglas Construction Co. in Newark, New Jersey. He became a fellow of the American Numismatic Society in 1943 and was a member of the Society’s standing committee on United States coins. He also served as president of the New York Numismatic Club from 1949 to 1951. Beginning in the 1940s, he published articles on numismatics in The Numismatist, the monthly journal of the American Numismatic Association, and other publications.</p>
       </bioghist>
       <acqinfo audience="internal">
          <head>Provenance</head>
          <p>Materials were donated to the ANS by Douglas' son shortly after his death in 1974.</p>
-      </acqinfo>
+      <p>Ten ring binders and a stack of photocopied 18th-century documents added to collection on March 4, 2025. Donated by Daniel Gingert, Douglas’s great-grandson.</p>
+        </acqinfo>
       <accessrestrict>
          <head>Access</head>
          <p>Collection open to all researchers.</p>
@@ -85,7 +72,8 @@
       <custodhist audience="internal">
          <head>Custodial History</head>
          <p>The materials were produced and kept by Damon Douglas, and when he died in 1974 they passed to his son, who donated them shortly thereafter to the ANS.</p>
-      </custodhist>
+      <p>Binders and other materials held by the family donated in 2025.</p>
+        </custodhist>
       <prefercite>
          <head>Preferred Citation</head>
          <p>Damon G. Douglas papers, 1774-1793, 1943-1961, Archives, American Numismatic Society.</p>
@@ -110,11 +98,7 @@
       </controlaccess>
       <scopecontent>
          <head>Scope and Content Note</head>
-         <p>Correspondence, notes, research transcripts, coin photographs and pictures, and original eighteenth century documents, all relating to Douglas’s research into post-1783 U.S. state
-				coinage. Includes annotated, unpublished typescripts for Bungtowns, James Jarvis and the Fugio Coppers, and The Copper Coinage of the State of New Jersey, the latter edited by Gary A.
-				Trudgen and published posthumously in 2003 by the American Numismatic Society. Correspondence (1943-1961) concerns research on topics such as the origin of the term “Bungtown,”
-				individuals such as Matthias Ogden and James Jarvis, and Fugio coppers. Also includes typed transcripts, photographs, and copies of documents (1774-1802) as well as original late
-				eighteenth century documents (1786-1793). One box contains photocopies of the unpublished typescripts.</p>
+         <p>Correspondence, notes, research transcripts, coin photographs and pictures, and original eighteenth century documents, all relating to Douglas’s research into post-1783 U.S. state coinage. Includes annotated, unpublished typescripts for Bungtowns, James Jarvis and the Fugio Coppers, and The Copper Coinage of the State of New Jersey, the latter edited by Gary A. Trudgen and published posthumously in 2003 by the American Numismatic Society. Correspondence (1943-1961) concerns research on topics such as the origin of the term “Bungtown,” individuals such as Matthias Ogden and James Jarvis, and Fugio coppers. Also includes typed transcripts, photographs, and copies of documents (1774-1802) as well as original late eighteenth century documents (1786-1793). One box contains photocopies of the unpublished typescripts. Another holds ten binders full of Douglas’s research notes, including typed and handwritten copies of 18th century newspaper articles and other sources on topics like counterfeiting, along with a draft of his work on the Fugio cents.</p>
       </scopecontent>
    </archdesc>
 </ead>

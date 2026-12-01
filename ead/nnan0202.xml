@@ -1,0 +1,81 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0202</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Fred Jacobs correspondence, 1957-1978</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-30">May 30, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Fred Jacobs correspondence</unittitle>
+            <abstract>A collection of letters to Fred Jacobs from Wolf Wirgin, a numismatic scholar; Leo Kadman, Chairman of the Israel Numismatic Society; Baruch Kanael of the Department of History at Bar-Ilan University; Ya’akov Meshorer, Chief Curator for archaeology at the Israel Museum; and Arie Kindler, a numismatist at the Museum Haaretz.</abstract>
+            <physloc>Archives Pamphlet--Box 3, Folder 21</physloc>
+            <physdesc>
+                <extent>20 letters and 15 envelopes (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Jacobs, Fred</persname>
+            </origination>
+            <unitdate normal="1957/1978" type="inclusive">1957 - 1978</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Letters to Fred Jacobs who had a collection of ancient Jewish coins that were of interest to scholars and museum curators in Israel. An undated postcard from Wolf Wirgin declining the offer of a coin from Jacobs because Wirgin already had it in his collection; an undated postcard from Baruch Kanael asking to see Jacobs’ coin collection; a letter from Kanael, dated December 20, 1963, asking for information about the 685 coins from Jordan mentioned in the Israel Numismatic Bulletin; a letter from Leo Kadman of the Israel Numismatic Society, dated June 15, 1962, asking for a list of Jacobs’ collection and plaster casts of the more interesting coins; a letter from Kadman, dated July 24, 1957, giving a list of the books published by the Israel Numismatic Society; a letter from Kadman, dated June 20, 1958, explaining the publishing of two series of books by the Israel Numismatic Society; a letter from Kadman, dated January 23, 1960, thanking Jacobs for the list of his collection and asking for a plaster cast of a coin; a letter from Kadman, undated, asking whether the Society can include some of Jacobs’ coins in the third volume of their Corpus Nummorum Palaestinensium; a letter from Kadman dated February 16, 1959 commenting on a plaster cast sent by Jacobs; a letter from Kadman, dated April 19, 1960 saying some of Jacobs’ coins will be mentioned in a book by Kadman and asking for more plaster casts; a letter from Kadman, dated November 11, 1960 asking for plaster casts of two coins; a letter from Kadman, dated November 8, 1963, requesting information about a coin of the year three “Herut Zion”; a letter from  Kadman, dated July 17, 1961, giving the dates of the Fifth Numismatic Convention in Israel; a letter from Kadman, dated December 26, 1960, regarding a “Ptolemais” coin; a letter from Kadman, dated March 25, 1963, regarding a subscription to “Israel Numismatic Journal”;  a letter from Kadman, dated December 6, 1962, requesting to buy three coins from Jacobs and detailing the acquisitions of and visitors to the newly opened Israel Numismatic Museum; fifteen empty envelopes addressed to Jacobs, mostly airmail envelopes from Israel; a letter from Arie Kindler, dated November 6, 1960, identifying a coin for Jacobs; a letter from Kindler, dated July 28, 1958, regarding a coin of Alexander Jannaeus; a letter from Ya’akov Meshorer, dated August 1, 1978, regarding his trip to the US; and a letter from Meshorer, dated May 10, 1975, regarding the coin market in Jerusalem.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname>Wirgin, Wolf, 1902-1982</persname>
+            <persname authfilenumber="29563112" source="viaf">Meshorer, Yaʿaḳov, 1935-2004</persname>
+            <persname authfilenumber="42118792" source="viaf">Kadman, Leo</persname>
+            <persname authfilenumber="25076617" source="viaf">Kanael, Baruch</persname>
+            <persname>Jacobs, Fred</persname>
+            <subject>Coins, Jewish</subject>
+        <persname authfilenumber="46779806" source="viaf">Kindler, Arie</persname>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Wolf Wirgin (1902-1982) was a numismatist who published several books on the subject of ancient Jewish coins.</p>
+        <p>Ya’akov Meshorer (1935-2004) was an Israeli numismatist and Chief Curator of archaeology at the Israel Museum.</p>
+            <p>Leo Kadman (1895-1963) was a German-born Israeli numismatist. He founded the Israel Numismatic Society and donated his collection to the Kadman Numismatic Museum, now part of the Eretz Israel Museum.</p>
+            <p>Baruch Kanael was an Israeli historian.</p>
+            <p>Fred Jacobs was a New York numismatist with a particular interest in Jewish coins.</p>
+            <p>Arie Kindler (1920-2014) was a German-born numismatist and member of the Israeli Numismatic Society. He founded the Kadman Numismatic Pavilion at the Eretz Israel Museum in Tel-Aviv and served as its director. He taught at the Department of Classical Studies of Tel-Aviv University and at Bar-Ilan University.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Fred Jacobs correspondence, 1957-1978, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

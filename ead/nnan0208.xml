@@ -1,0 +1,72 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0208</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Advertisements for Presidential Campaign Medals, 1884</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-31">May 31, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Advertisements for Presidential Campaign Medals</unittitle>
+            <abstract>Two circulars from 1884 advertising the services of M. E. Smith and W. H. Sheafer to manufacture presidential campaign medals.</abstract>
+            <physloc>Archives Pamphlet--Box 3, Folder 2</physloc>
+            <physdesc>
+                <extent>2 pages (1 letter)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>M. E. Smith &amp; Co.</corpname>
+            </origination>
+            <unitdate normal="1884" type="inclusive">1884</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>An advertisement from M. E. Smith &amp; Co. reporting their preparedness to strike presidential campaign medals as soon as the Republicans and Democrats have nominated their candidates on June 3rd and July 8th respectively. Handwritten marginalia in pencil dates this circular as May 1884. The second advertisement is from W. H. Sheafer &amp; Co. dated June, 1884, seeking the “opportunity to furnish Designs and Estimates for any special work in Artistic Jewelry.” The letter has a stamp, origin unknown, specifying “Campaign Medals in Gold, Silver and Copper.”</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300203068" source="aat">circulars (fliers)</genreform>
+            <corpname>W. H. Sheafer &amp; Co.</corpname>
+            <corpname>M. E. Smith &amp; Co.</corpname>
+            <subject>Campaign medals</subject>
+        </controlaccess>
+        <bioghist>
+            
+            
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Advertisements for Presidential Campaign Medals, 1884, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

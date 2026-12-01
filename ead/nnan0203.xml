@@ -1,0 +1,79 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0203</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Daniel M. Friedenberg correspondence, 1964-1991</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-30">May 30, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Daniel M. Friedenberg correspondence</unittitle>
+            <abstract>A collection of letters to Daniel M. Friedenberg at the Jewish Museum in New York from H. Edmund Hohertz, Dr. Arthur Polak in Amsterdam, Arie Kindler at Kadman Numismatic Museum, and L. Mildenberg at Bank Leu.</abstract>
+            <physloc>Archives Pamphlet--Box 3, Folder 10</physloc>
+            <physdesc>
+                <extent>13 letters (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="91492628" source="viaf">Friedenberg, Daniel M.</persname>
+            </origination>
+            <unitdate normal="1964/1991" type="inclusive">1964 - 1991</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A letter from H. Edmund Hohertz, May 27, 1977, about medieval Jewish seals; a letter from Arthur Polak, August 13, 1964, inquiring about the coin collection of Friedenberg’s late father; a letter from Polak, September 9, 1964, with comments on Friedenberg’s collection; a letter from Polak, September 28, 1970, about a review of Friedenberg’s book “Jewish Medals”; a letter from Polak, July 1, 1970, about the recent publication of “Jewish Medals”; a letter from Polak, August 15, 1970, promising to send Friedenberg a copy of the journal featuring Polak’s critique of “Jewish Medals”; a letter from Polak, April 7, 1971, about an exposition at the Amsterdam Historical Museum; a letter from Arie Kindler, November 1991, wishing Friedenberg well in his publications; a letter from Kindler, October 16, 1991, regarding Marrano medals for an exhibition on Spanish history; a letter from L. Mildenberg, June 21, 1981, about his collection of ancient animals in various metals; a letter from Mildenberg, May 20, 1981, regarding problems in publishing numismatic materials; a letter from Mildenberg, April 14, 1981, about having sent an off-print of Mildenberg’s Harvard lecture; a letter from Mildenberg, April 6, 1981, offering an off-print of Mildenberg’s Harvard lecture “Bar Kokhba Coins and Documents”.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname authfilenumber="91492628" source="viaf">Friedenberg, Daniel M.</persname>
+            <persname authfilenumber="170886193" source="viaf">Hohertz, H. Edmund</persname>
+            <persname>Polak, Arthur, 1908-1971</persname>
+            <persname authfilenumber="46779806" source="viaf">Kindler, Arie</persname>
+            <subject>Coins, Jewish</subject>
+            <persname authfilenumber="9867019" source="viaf">Mildenberg, Leo</persname>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Daniel M. Friedenberg was curator of coins and medals for the Jewish Museum in New York City.</p>
+        <p>H. Edmund Hohertz was a numismatist who wrote about Islamic coins and symbols used on Jewish coins.</p>
+            <p>Arthur Polak (1908-1971) was the director of the Centraal Israëlietische Ziekenverpleging and was chairman of the Jewish Historical Museum in Amsterdam.</p>
+            <p>Arie Kindler (1920-2014) was a German-born numismatist and member of the Israeli Numismatic Society. He founded the Kadman Numismatic Pavilion at the Eretz Israel Museum in Tel-Aviv and served as its director. He taught at the Department of Classical Studies of Tel-Aviv University and at Bar-Ilan University.</p>
+            <p>Leo Mildenberg (1913-2001) was a German numismatist, collector, and dealer.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Daniel M. Friedenberg correspondence, 1964-1991, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

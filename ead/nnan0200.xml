@@ -1,0 +1,85 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0200</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Travel notes and itineraries for Luristan, Iran, 1934</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-30">May 30, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Travel notes and itineraries for Luristan, Iran</unittitle>
+            <abstract>A folder with a collection of handwritten and typed notes, maps, and lists pertaining to a trip to Luristan province in Iran in 1934. Some documents are in English and some are in Farsi.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 3, Folder 41</physloc>
+            <physdesc>
+                <extent>59 pages and 2 maps (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            <language langcode="per">Persian</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="14853424" source="viaf">Miles, George Carpenter, 1904-1975</persname>
+            </origination>
+            <unitdate normal="1934" type="inclusive">1934</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A typed five-page document titled “Luristan Trip---Points, Sights, Times, Altitudes (GCM’s observations)”, dated 9/25/34-10/4/34, giving an hourly itinerary of a trip in the Luristan province with information about geography and elevations.</p>
+            <p>A typed fourteen-page document titled “Luristan Log, September-October, 1934 (Continued) Khorramabad, Kermanshah, Mahidasht, Dinavar” which covers October 2-6. It is a continuation of a document that is not in the folder. These 14 pages are a log with the following columns: Date, Sketch Map Point No., Mileage, Time and text description. The text description includes things like the condition of the road, the elevation, efforts to procure a guide, sighting of a ruined watchtower, and sighting of a donkey.</p>
+            <p>Two hand-drawn maps, possibly the sketch maps referred to in the “Luristan Log”, on waxed paper, with ink in red, black, and blue (for rivers). Both depict the area around the city Khorramabad with numbers in black, possibly indicating elevation. Place names are in black and red. The first map includes numbered points that do not seem to correspond with the points given in “Luristan Log”, though they may have been referred to in the missing part of that document. There is an index of the numbers in red in the margin. The scale is given as 1:2,000,000. The second map appears to depict the same region in greater detail and has a scale of 1:1,000,000.</p>
+            <p>A table on four pages, typed and handwritten. Undated. The columns are Name (in Farsi script), Transcription (in Latin script), Local Pronunciation, and Rabino etc. This appears to be a list of place names in the Luristan province.</p>
+            <p>A table on three pages, typed and handwritten. Undated. The table is titled “A list of Names of Villages, Tribes and Clans, Mounds, Ruins and Mountains in the Rūmishkān and Parānparīz Valleys”. The columns are Remarks, Transliteration, Lurish, and Persian.</p>
+            <p>Four pages of handwritten notes with what appears to be a family tree. The first page includes the date 1348, probably a year in the Islamic calendar which would be approximately 1929.</p>
+            <p>Five pages of handwritten notes. Undated. “Geometric Patterns” is written at the top. This appears to be a list of items, identified by alphanumeric combinations (e.g. KI-145) with descriptive text such as “Double line zigzag enclosed by continuous double line border”.</p>
+            <p>An official document in Farsi, four pages handwritten with the Lion and the Sun symbol of the Iranian government at the time. The last page appears to be a map with place names in latin script in the Luristan province.</p>
+            <p>One handwritten page titled “Transcription of Geographical Names in Luristan”. Undated.</p>
+            <p>One handwritten page with columns of numbers, names, and Farsi script. Undated.</p>
+            <p>Sixteen loose sheets of a 6 ½ by 8 ½ notebook containing handwritten notes in English. Each page seems to be a place name with accompanying notes.</p>
+            <p>Two typed pages titled “Tentative Program of Explorations in Luristan/Kurdistan with Alternatives.” The document lays out a proposed itinerary of the region with modes of transport and days spent in each location.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300027201" source="aat">field notes</genreform>
+            <geogname authfilenumber="125605" source="geonames">Lorestan Province (Iran)</geogname>
+            <persname authfilenumber="14853424" source="viaf">Miles, George Carpenter, 1904-1975</persname>
+            <subject>Travel</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>George Carpenter Miles (1904-1975) was a noted Islamic numismatist. He was responsible for the American Numismatic Society's Islamic and Hispanic collections from 1946 until his retirement in 1972; he also served as Chief Curator from 1954 through 1969. In his latter years (1966-72), Miles also helped administer the Society, serving as its Executive Director and Secretary.</p>
+        <p>Luristan (or Lorestan) is a province of western Iran in the Zagros Mountains. This area was populated by migrant tribes in the 3rd and 4th millennium BC. An ancient people known as the Kassites, who had no Semitic or Indo-European language, originated in Luristan. In the 2nd millennium BC, the region was invaded and settled by the Iranian Medes, and then by the Persians a millennium later.” (Wikipedia)  The Encyclopedia Iranica reports, under the heading “BRONZES OF LURISTAN, the accepted term for a distinct body of metalwork produced in the first half of the first millennium B.C. and characterized by a wide range of idiosyncratic forms and a highly stylized conception of human and animal representation. These bronzes are to be distinguished from material excavated in Luristan but belonging to earlier periods and from material incorrectly attributed to Luristan. Typical categories of canonical Luristan bronze artifacts include cast animal finials, standards with masters of animals, horse cheekpieces, and harness attachments in the form of naturalistic or fantastic creatures, figured and disc pins, whetstone handles, and bracelets. Among the weapons are swords, daggers, axes, maces, quivers, and halberds. Both casting and repoussé techniques were employed. Among the highly stylized human and animal forms the zoomorphic juncture plays an important part, especially on pins, bracelets, and weapons (for more detailed description and discussion of the characteristics of Luristan bronzes, see Vanden Berghe, 1968, pp. 149ff., figs. 6, 8, 9, 11-14; Muscarella, 1988b, pp. 114f.).</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Travel notes and itineraries for Luristan, Iran, 1934, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

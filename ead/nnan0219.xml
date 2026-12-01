@@ -1,0 +1,85 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0219</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Nation of Celestial Space records, 1948-2022</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-06-13">June 13, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Nation of Celestial Space records</unittitle>
+            <abstract>Records relating to the Nation of Celestial Space, a micronation formed in Oak Lawn, Illinois, with particular reference to its coinage.</abstract>
+            <physloc>Archives Pamphlet--Box 4, Folder 11</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>Nation of Celestial Space</corpname>
+            </origination>
+            <unitdate normal="1948/2022" type="inclusive">1948 - 2022</unitdate>
+            <repository>American Numismatic Society</repository>
+        <unitdate normal="1960/1965" type="bulk">1960 - 1965</unitdate>
+        </did>
+        <separatedmaterial>
+            <head>Separated Material</head>
+            <p>Coins that were part of the same donation are cataloged under the accession number 2023.39.</p>
+        </separatedmaterial>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>This collection documents the publicity materials and correspondence of the Nation of Celestial Space (“Celestia”). It consists of various official stationery and stamps; a passport to the Moon, 1960; the nation’s official charter, 1948; promotional materials for the issue of Celestia’s coinage; two black and white photographic negatives of the coin; correspondence with NASA relating to Celestia’s coinage and stamps and NASA’s GT-4 flight, 1961-1965; flag designs for Mars, Venus, Selenia, and Demos and Phobos; a letter from the Office of the Chief of Staff of the U.S. Army acknowledging the Celestia’s claim to territory in space, 1955; and copies of various articles about Celestia’s history and coinage, 1990-2022.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <genreform authfilenumber="300026867" source="aat">clippings (information artifacts)</genreform>
+            <persname authfilenumber="16869055" source="viaf">Mangan, James T. (James Thomas), 1896-1970</persname>
+            <subject authfilenumber="Q52255939" source="wikidata">Micronations</subject>
+            <subject>Fantasy coins</subject>
+            <corpname>Nation of Celestial Space</corpname>
+            <subject authfilenumber="sh85096159" source="">Outer space--Exploration</subject>
+            <genreform authfilenumber="300127173" source="aat">negatives (photographs)</genreform>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>The Nation of Celestial Space (“Celestia”) is a micronation formed in Oak Lawn, Illinois, by James Thomas Mangan on December 21, 1948. Celestia laid claim to the complete possession of all space in all directions with the exception of celestial bodies. Activities of the micronation appear to have declined after the death of its founder.</p>
+        <p> James Thomas Mangan (1896-1970) was a public relations man and author of self-help books such as “The Secrets of Selling Yourself to People” and “The Secret of Perfect Living”. He established the Nation of Celestial Space in order to foster international peace during the Cold War and attracted citizens with offers to sell Earth-sized areas of outer space for $1.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>This collection was donated by Bill Burd, May 11, 2023.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Nation of Celestial Space records, 1948-2022, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

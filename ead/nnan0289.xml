@@ -1,0 +1,74 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0289</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Zvi Griliches research materials</titleproper>
+                <author>Fiona Hubbard</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-04-25">April 25, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Zvi Griliches research materials</unittitle>
+            <abstract>Research materials compiled by economist Zvi Griliches on Russian medalists Avenir and Abraham Griliches, including emails.
+</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 11, Folder 8, Folder 9</physloc>
+            <physdesc>
+                <extent>0.15 cubic feet (2 folders)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname source="lcnaf" authfilenumber="n83053993">Griliches, Zvi, 1930-1999</persname>
+            </origination>
+            <unitdate normal="1990/2000" type="inclusive">1990 - 2000</unitdate>
+            
+        </did>
+        <controlaccess>
+            <genreform>Notes</genreform>
+            <subject>Russia--Medals, badges, decorations, etc.</subject>
+            <persname>Griliches, Avenir, 1822-1905</persname>
+            <persname>Griliches, Abraham Avenirovich, 1852-1912</persname>
+        <genreform>Correspondence</genreform>
+        </controlaccess>
+        <scopecontent>
+            <p>Research materials compiled by economist Zvi Griliches on Russian medalists Avenir and Abraham Griliches. Includes a file with emails, handwritten notes, and photocopies of publications and archival documents related to Russian numismatics, medalists, and medal iconography and newspaper clippings about Griliches. Materials are in English, Russian, and Yiddish. A paper titled The Griliches Engravers: Biographical Notes co-authored by Zvi Griliches and Anatolij I. Chayesh is present. Also includes emails between Griliches and Anatoliy Chayesh and Griliches and Karina Ter-Akopian on Griliches’s research, council meeting minutes, works on the medal art of Russia; four archival files from the Russian State Historical Archives Fund 570 “Petrograd Mint”; a plastic folder containing documents from the Academy of Russian Arts of the Russian State Historical Archive; and a letter from the Ministry of the Imperial Court.</p>
+            <head>Scope and Content Note</head>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Zvi Griliches (1930-1999) of Kaunas, Lithuania, was an economics professor at Harvard University. He published important works on the logistic curve, economic growth, and productivity, as well as econometrics. He served as the president of the Econometric Society (1975) and the American Economic Association (1993) and was an editor of the journal Econometrica. Griliches also co-authored the paper The Griliches Engravers: Biographical Notes with Anatolij I. Chayesh, on the Russian medalists Avenir and Abraham Griliches.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Zvi Griliches research materials, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

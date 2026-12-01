@@ -1,0 +1,76 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0378</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Robert Oliver coin collection values and auction sales, 1815-1910</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-06-10">June 10, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Robert Oliver coin collection values and auction sales</unittitle>
+            <abstract>Robert Oliver collection inventory and sales record
+</abstract>
+            <physloc>Archive Pamphlet--Box 20, Folder 1</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Oliver, Robert</persname>
+            </origination>
+            <unitdate normal="1815/1910" type="inclusive">1815 - 1910</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains a bound scrapbook with two ledgers of coin values handwritten by Robert Oliver, one in 1815 and the second in 1845. Also includes a catalog from the 1910 Robert Oliver collection auction, with catalog pages pasted side-by-side with handwritten selling prices and purchaser names for each lot. Sticker on the front of the scrapbook says ‘K. Mack 5/10/10’. Scrapbook has extensive water damage. Compilation of scrapbook assumed to be no earlier than 1910 but no definitive creation date available.
+</p>
+        </scopecontent>
+        <controlaccess>
+            <subject>Coins, English</subject>
+            <subject>Silver tokens</subject>
+            <subject>Copper tokens</subject>
+            <genreform>Inventories</genreform>
+            <genreform>Ledgers</genreform>
+            <genreform>Auction catalogs</genreform>
+        <genreform>Scrapbooks</genreform></controlaccess>
+        <bioghist>
+            
+            
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Robert Oliver coin collection values and auction sales, 1815-1910, Archives, American Numismatic Society. </p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

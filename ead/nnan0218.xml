@@ -1,0 +1,84 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0218</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Alexandre Orlowski notebooks, 1948</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-06-07">June 7, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Alexandre Orlowski notebooks</unittitle>
+            <abstract>Two notebooks used by Alexandre Orlowski to document his collection of Polish coins and medals. Includes some related letters.</abstract>
+            <physloc>Archives Pamphlet--Box 4, Folder 2</physloc>
+            <physdesc>
+                <extent>2 notebooks, 3 letters, 3 loose pages (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Orlowski, Alexandre, 1892-1975</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">approximately 1948</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <relatedmaterial>
+            <head>Related Material</head>
+            <p>Orlowski's donations to the ANS are cataloged under the accession numbers 1948.30, 1949.1, and 1950.1.</p>
+        </relatedmaterial>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>One notebook containing details of Polish medals including the year of issue, the subject, the composition, and reference numbers. Also included is a loose scrap of paper that contains a tally of different medal or coin types.</p>
+            <p>A letter dated September 29, 1948, from Alexandre Orlowski to Sydney Noe requesting the return of medal #463 that had been sent in error.</p>
+            <p>Two sheets of paper containing a list of medals returned to Orlowski as duplicates. A later note includes medal #463 as returned to Orlowski.</p>
+            <p>A letter from Alexandre Orlowski to Sydney Noe, dated February 27, 1948, requesting that Noe set aside some coins for him, making an enquiry about Roman coins, and offering approximately 250 Polish American badges to the American Numismatic Society. A letter from Noe to Orlowski, dated March 5, 1948, responding to Orlowski’s questions.</p>
+            <p>One notebook containing details of Polish coins including the year of issue, the subject, and the denomination.</p>
+        </scopecontent>
+        <controlaccess>
+            <persname>Orlowski, Alexandre, 1892-1975</persname>
+            <persname authfilenumber="48015556" source="viaf">Noe, Sydney P. (Sydney Philip), 1885-1969</persname>
+            <corpname authfilenumber="126085739" source="viaf">American Numismatic Society (1907-)</corpname>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <genreform authfilenumber="300264354" source="aat">notebooks</genreform>
+            <subject authfilenumber="sh85027854" source="">Coins, Polish</subject>
+        <subject authfilenumber="sh85082821" source="">Medals, Polish</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Alexandre Orlowski (1892-1975) was a French-born traveler and numismatist with a fascination for the culture of Poland where his family originated. He was a member of the American Numismatic Society, to which he donated a number of books and a large number of Polish coins and medals. Orlowski’s donations form the core of the ANS’ Polish holdings today.</p>
+        <p>Sydney P. Noe (1885-1969) was an American numismatist who served as the librarian and later as a curator at the American Numismatic Society.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Alexandre Orlowski notebooks, 1948, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

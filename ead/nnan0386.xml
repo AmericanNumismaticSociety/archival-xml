@@ -1,0 +1,66 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0386</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Shroud of Turin numismatic claims documentation, 1981-1982</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-07-01">July 1, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Shroud of Turin numismatic claims documentation</unittitle>
+            <abstract>Shroud of Turin numismatic find materials
+</abstract>
+            <physloc>Archives pamphlet--Box 20, Folders 6-7</physloc>
+            <physdesc>
+                <extent>2 folders</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination><corpname audience="internal">Various</corpname></origination>
+            <unitdate normal="1981/1982" type="inclusive">1981 - 1982</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did><controlaccess><persname>Filas, Francis, Reverend (1915-1985) </persname><persname>Whanger, Alan, M. D. (1930-2017)</persname><genreform>Newsletters</genreform><genreform>Newspaper clippings</genreform><genreform>Correspondence</genreform><genreform>Articles</genreform><genreform>Manuscripts (documents)</genreform><genreform>News releases</genreform><genreform>Cassette tapes (audiocassettes)</genreform><genreform>Filmstrips</genreform><corpname>Loyola University--Chicago</corpname><corpname>Coin World--magazine</corpname><subject>Shroud of Turin</subject><subject>Coins, ancient Roman</subject><subject>Analysis of Roman coins</subject></controlaccess><scopecontent><head>Scope and Content Note</head><p>Documentation relating to numismatic claims about the Shroud of Turin, particularly the work of Alan Whanger and Francis Filas concerning alleged coin impressions visible on the cloth. Includes: a manuscript of a Guideposts magazine article about the Shroud of Turin with an attached letter from William Deerfield to American Numismatic Society curator Nancy Waggoner thanking her for assisting with the article (May 12, 1981); a typed statement by Alan Whanger (January 27, 1982); typed biographical sketches on Alan Whanger, Adam Otterbein, and Joe Wesley Dickerson; a typed chronology of the lifecycle of the Shroud of Turin; a typed manuscript of an article by Beverly Wolter for Duke University News Service on new Shroud of Turin evidence, and cutlines for included images; a photocopy of a Durham Morning Herald article about Alan Whanger’s findings around coin imprints in the Shroud of Turin; eight projector slides of images supporting Whanger’s claims; a typed document entitled ‘Instructions for Comparing Superimposed Images’ by Alan Whanger; a Durham Sun article by Teresa Damiano about Whanger’s findings; a Coin World article about Rev. Francis Filas’ discoveries around the Shroud of Turin; two copies of an order form mailer with prices and descriptions of filmstrips related to the Shroud of Turin from Filas Filmstrips; a typed manuscript for a news release by Loyola University about Filas and Whanger’s numismatic findings relating to the Shroud (April 12, 1982); a news release from Loyola University about the content and availability of Filas’s filmstrips (January 12, 1982); images of the Pontius Pilate coin with a description by William Pettit and Alan Whanger; a Coin World article about the second coin used in Filas numismatic claims surrounding the dating of the Shroud (December 2, 1981); a Coin World article discussing the opposition to the Shroud’s authenticity and to Filas’ claims (November 18, 1981); a news release from Loyola University about the ‘missing link’ coin (September 1, 1981); a Loyola University news release about Filas’s second ‘misspelled’ coin (November 16, 1981), a photograph of the coin, and an ANS envelope with a projector slide in it; a photograph by Rob Weber of the ‘missing link’ coin and a photocopy of the photograph; another Weber photograph of the coin and a photocopy surrounded by typed excerpts describing the coin and its significance; a photocopy of a July 1978 article in The Numismatist about the coin and the Shroud; a typed letter from Filas to multiple recipients claiming definitive proof of the ‘missing link’ coin theory through 3D imaging (June 2, 1981); a news release from Loyola University about the 3D image verification process by Filas (June 11, 1981); and a filmstrip and accompanying audio cassette tape entitled ‘Pontius Pilate Coins on the Turin Shroud.’
+</p></scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Reverend Francis Filas (1915-1985) was a professor of theology at Loyola University of Chicago and was associated with the university for more than 35 years. In 1981, Father Filas investigated the imprint of a coin on the Shroud of Turin, traditionally venerated as the burial cloth of Jesus Christ. He said the imprint matched a coin that numismatists say was produced in Palestine between A.D. 29 and A.D. 32, in the reign of Pontius Pilate, governor of Palestine.
+</p>
+        <p>Alan Whanger, M. D. (1930-2017) graduated in 1956 from the Duke University School of Medicine. He remained on the Duke faculty as a professor of psychiatry until his retirement in 1993. Retirement brought Alan the opportunity to turn his considerable energies full-time to what had been a part-time interest since 1977: the Shroud of Turin. A casual purchase of a book with an intriguing photograph on the cover–The Sacred Shroud, by Thomas Humber–led to many years of intense research, which he claimed provided evidence in support of the authenticity of the Shroud as the burial cloth of Jesus, carrying indications not only of his death but of his resurrection. In pursuit of this research, Whanger applied his existing expertise in photography and image analysis and acquired insights into areas as diverse as Byzantine iconography, Middle Eastern botany, ancient coins, and Jewish burial customs. 
+
+</p></bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Shroud of Turin numismatic claims documentation, 1981-1982, Archives, American Numismatic Society
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

@@ -1,0 +1,84 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0293</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper> Louis C. West papers, likely before 1941</titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-02">May 2, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle> Louis C. West papers</unittitle>
+            <abstract>Notebook containing research notes and drafts for a book.</abstract>
+            <physloc audience="external">Oversize Box 2 and Archives Pamphlet--Box 13, Folder 3 and 4</physloc>
+            <physdesc>
+                <extent>0.16 linear feet (3 folders) </extent>
+            <physfacet type=""/>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="no2001029759" source="lcnaf">West, Louis C. (Louis Caulton), 1882-</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">likely before 1941</unitdate>
+            
+        </did>
+        <controlaccess>
+            
+            <genreform>Research Notes</genreform>
+            <genreform>Inventories</genreform>
+            
+            <subject>Coins, Roman Imperial--Gold</subject>
+            <subject>Coins, Roman Imperial--Silver</subject>
+            <subject>Economic History--Rome</subject>
+        <genreform>Drafts (Documents)</genreform>
+            <genreform>Bibliographies</genreform>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Papers of Louis C. West include: research notes and draft for Gold and Silver Standards in the Roman Empire, published in 1941; a catalog of amphora stamps; and a cardboard chart giving obverse and reverse descriptions of coins. </p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Louis C. West was the 15th president of the ANS, a professor in the Classics department at Princeton University, and the author of six books on Roman economics. He also published articles on various other topics.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Received from Sylvia Lassam, Trinity College Archives, Toronto, August 2015.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Processing</head>
+            <p>Non-numismatic drafts of books deaccessioned 2025: approximately one cubic foot. Two files and one chart on cardboard remain.</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p> Louis C. West papers, likely before 1941, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

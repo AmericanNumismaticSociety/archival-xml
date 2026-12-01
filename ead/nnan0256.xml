@@ -1,0 +1,81 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0256</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Edward Gans stock book of the Sigmund Morgenroth consignment, 1947-1950</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-07-25">July 25, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Edward Gans stock book of the Sigmund Morgenroth consignment</unittitle>
+            <abstract>Notes detailing a consignment of coins from Sigmund Morgenroth.</abstract>
+            <physloc>General Works - Rare - G267 E39</physloc>
+            <physdesc>
+                <extent>126 leaves (1 book)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="ger">German</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="9741377" source="viaf">Gans, Edward</persname>
+            </origination>
+            <unitdate normal="1947/1950" type="inclusive">1947 - 1950</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>This book collects typewritten and handwritten pages that document a consignment of coins from Sigmund Morgenroth from 1947 to 1950. These pages, originally loose, have been bound by Gans with the title “1-6447 My Property ‘Lagerstucke’ Is Consignment Morgenroth” on the cover and “Morgenroth Consignment &amp; Stock Book - 1947-1950” on the spine. Catalog numbers, descriptions, and prices are given for the coins that comprise the consignment.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300028577" source="aat">typescripts</genreform>
+            <genreform authfilenumber="300264354" source="aat">notebooks</genreform>
+            <persname authfilenumber="63428077" source="viaf">Morgenroth, Sigmund</persname>
+            <persname authfilenumber="9741377" source="viaf">Gans, Edward</persname>
+            <subject authfilenumber="sh85027802" source="">Coins--Private collections</subject>
+            <subject authfilenumber="sh85027830" source="">Coins, French</subject>
+            <subject authfilenumber="sh85027832" source="">Coins, German</subject>
+            <subject authfilenumber="sh85027838" source="">Coins, Italian</subject>
+            <subject>Coins, Ancient Greek</subject>
+            <subject>Coins, Ancient Roman</subject>
+            <subject>Medals, European</subject>
+            <subject>Coins, World</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Edward Gans (1887-1991) was a German-born banker who moved to New York in 1938 and later Berkeley in 1953. After he immigrated to the United States he became a dealer in ancient coins and fine arts. He donated his coin collection, library, and archives to the Department of Near Eastern Studies of the University of California at Berkeley.</p>
+        <p>Sigmund Morgenroth (1874-1964) was a German-born art collector. He left Germany for Paris in 1933 and subsequently immigrated to the United States. He built a significant collection of medals and plaquettes which can today be found in the collection of the Art, Design &amp; Architecture Museum at the University of California, Santa Barbara.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Edward Gans stock book of the Sigmund Morgenroth consignment, 1947-1950, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

@@ -1,0 +1,78 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0307</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Correspondence and prints of coin spectra and comparisons, 1945</titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-14">May 14, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Correspondence and prints of coin spectra and comparisons</unittitle>
+            <abstract>Letter to George H. Clapp along with prints of coin spectra and comparisons helping in the analysis of coin metal.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 14, Folder 13</physloc>
+            <physdesc>
+                <extent>1 envelope</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Unknown</persname>
+                
+            </origination>
+            <unitdate normal="1945" type="inclusive">1945</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Envelope addressed to Sydney P. Noe, a curator at the American Numismatic Society, from George H. Clapp. The envelope now contains a typewritten letter addressed to George H. Clapp on Allegheny Observatory University of Pittsburgh letterhead, presumably sent from a scholar, along with  prints of coin spectra and comparisons, wavelength scale, and ruled cardboard, used in the identification of elements. They are meant to help with metal analysis of coins, including the Bermuda XII.</p>
+        </scopecontent>
+        <controlaccess>
+            <subject>Metal analysis</subject>
+            <genreform>Correspondence</genreform>
+        <persname>Clapp, George H. </persname>
+            <persname> Noe, Sydney P.</persname>
+            <subject>Allegheny Observatory</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>George Hubbard Clapp (1858-1949) was a Pennsylvanian coin collector and founder of the Aluminum Company of America as well as the Western Pennsylvania Numismatic Society. He is known for purchasing, from his brother Charles, the Ellsworth collection of copper cents. He wrote a number of studies on cents, most notably “The United States Cents of the Years 1798-1799,” published in 1931. In 1937 he announced he would eventually donate his collection of cents to the American Numismatic Society, and did so in 1946-1947. By that time he had acquired 324 of the 327 die varieties of the 1793-1814 cents then known to exist. </p>
+        <p>Sydney P. Noe was a librarian at ANS from 1915 to 1938. He succeeded Howland Wood as curator in 1938 and also served as secretary for the ANS from 1917 until 1947, when he was named chief curator. He was the first person to hold that position.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Found uncataloged in aisle 25/20 of the rare book room, 10/11/2024</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Correspondence and prints of coin spectra and comparisons, 1945, Archives, American Numismatic Society. </p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

@@ -1,0 +1,93 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0397</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Robert M. Martin Connecticut coppers research materials, circa 1990</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-08-31">August 31, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Robert M. Martin Connecticut coppers research materials</unittitle>
+            <abstract>Robert Martin Connecticut coppers materials
+</abstract>
+            <physloc>Rare Book Room</physloc>
+            <physdesc>
+                <extent>8 binders</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Martin, Robert M. (1946-2017)</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">1990</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains eight three-ring binders sold at Stack’s Bowers November 19, 2019 (lot 5056) representing Martin’s life’s work relating to five decades of research on Connecticut coppers. Martin would copy, cut, and paste onto sturdy 8.5“x11” 3-hole punched pages auction appearances, fixed price listings, reports from fellow collectors, images, emails, articles, photocopies from the Hall manuscripts and just about any information he could find about Connecticut coppers, including die marriages, history, and technical details. In addition to items pasted onto ruled 8.5“x11” pages, there are miscellaneous cuttings, letters, emails, and photos in packets in the front of each binder. The core of the compilation work was done between the 1970s and the 1990s, with seemingly very few items added afterward, while there are a few items pasted in as recently as the 2010s. The more recent research is generally found in the packets in the fronts and backs of the binders. Robert has at least one page for every die marriage known in the Connecticut Copper series, including ones that have been delisted, except maybe for the more recently discovered “Bungtowns,” though there is evidence of some copies of work related to these. There are auction listings and fixed price listings, and reappearances of coins in multiple venues are also noted. Coins plated in the major references like Crosby, Miller, Vlack, Breen, and Taxay are indicated. Notes on the collection taken from the Stack’s catalogue lot description. 
+
+
+</p>
+        <p>Contents: 
+Binder 1: 1785 Miller 1-E through 1786 Miller 8-O.1 
+Binder 2: 1787 Miller 1.1-A through 1787 Miller 26-kk.1 
+Binder 3: 1787 Miller 27-a.1 through 1787 Miller 33.19-q 
+Binder 4: 1787 Miller 33.20-Z.9 through 1787 Miller 41-ii 
+Binder 5: 1787 Miller 42-kk.2 through 1788 Ryder 129-I; Brockages; Counterstamps; Retooled Connecticuts and State Coppers; Double Headed Connecticuts; Uniface Strike Connecticut. Binder 6: Photocopies of research related to Connecticut Coppers from the major reference works on Colonials and Connecticut Coppers, copies of generally relevant articles on Connecticut Coppers from the Colonial Newsletter (CNL) and other periodicals, photocopies of the biographies of collectors from major-name sale auction catalogs, photocopies of and research on the old collector tickets that so fascinated Martin, research on the Hall Collection of Connecticuts. 
+Binders 7 and 8: Glossy color images by Bill Noyes of nearly 600 Connecticut Coppers in the collections of the American Numismatic Society; Colonial Coin Collectors Club certificates with images of 18 significant Connecticut Coppers from the collection of Eric P. Newman and 16 pieces of Massachusetts Silver Coinage from the collection of Robert Martin. Generally arranged with photos of four coins per leaf. 
+Has similar content to catalog number Colonial 2008, ‘Colonial Coin Collectors Club photographs of colonial coins, circa 2008’. </p></scopecontent>
+        <controlaccess>
+            <genreform>Notebooks</genreform>
+            <genreform>Illustrations</genreform>
+            <genreform>Photographs</genreform>
+            <corpname>Colonial coin collectors club</corpname>
+            <subject>Copper (coin)--Connecticut</subject>
+            <subject>Coin collectors and collections--United States</subject>
+            <subject>Numismatic collections--Martin, Robert</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Robert M. Martin (1946-2017) was an avid collector during several numismatic generations. He started with Large Cents in the 1960s and 1970s as a member of Early American Coppers, Inc (after serving in the military in Vietnam), and always prided himself as having a very early EAC (Early American Coppers) membership number. As prices for Federal copper grew, he became an early enthusiast of Colonial Coins and in the 1970s and 1980s began focusing on Connecticut coppers (and Massachusetts Silver). He had many peers in the early days of the Colonial Coin Collectors Club (C4) organization who sought his opinions, knowledge and friendship. In the 1990s and 2000s he cultivated and taught a new crop of colonial collectors and researchers, particularly those focusing on his favored Connecticut coppers. Robert was a strong advocate of “color &amp; surfaces” when choosing his coins, and was a master of knowing Connecticut copper “condition-rarity,” focusing on the best pieces of each variety that only those with knowledge depth could identify.
+</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>After Martin’s death, these binders were scanned for the Newman Numismatic Portal. Purchased from Stack’s in November 2019 for the ANS by Syd Martin, Roger Siboni, and Tony Terranova. 
+
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Robert M. Martin Connecticut coppers research materials, circa 1990, Archives, American Numismatic Society
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

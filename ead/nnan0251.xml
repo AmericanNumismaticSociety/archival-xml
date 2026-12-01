@@ -1,0 +1,75 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0251</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>George Miles Fatimid coins manuscript</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-07-18">July 18, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>George Miles Fatimid coins manuscript</unittitle>
+            <abstract>A manuscript by George Miles of a draft catalog of Fatimid coins.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 8, Folder 7</physloc>
+            <physdesc>
+                <extent>260 pages (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            <language langcode="per">Persian</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="14853424" source="viaf">Miles, George Carpenter, 1904-1975</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">undated</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A manuscript by George Miles that catalogs Fatimid coins. This appears to be a draft of a catalog that was never published. It is a compendium of known examples of Fatimid coins and does not contain any narrative history.</p>
+        </scopecontent>
+        <controlaccess>
+            <persname authfilenumber="14853424" source="viaf">Miles, George Carpenter, 1904-1975</persname>
+            <subject>Coins, Fatimid</subject>
+            <genreform authfilenumber="300028569" source="aat">manuscripts (documents)</genreform>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>George C. Miles (1904-1975) was a noted Islamic numismatist. He was responsible for the American Numismatic Society's Islamic and Hispanic collections from 1946 until his retirement in 1972; he also served as Chief Curator from 1954 through 1969. In his latter years (1966-72), Miles also helped administer the Society, serving as its Executive Director and Secretary.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>This manuscript was found in the library office. It was subsequently identified by Michael Bates (2022-12-24).</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>George Miles Fatimid coins manuscript, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

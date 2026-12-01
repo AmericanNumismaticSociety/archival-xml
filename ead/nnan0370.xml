@@ -1,0 +1,64 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0370</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Joan of Arc medal photographs, 1913</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-05-11">May 11, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Joan of Arc medal photographs</unittitle>
+            <abstract>Collection of Joan of Arc medal photography.
+</abstract>
+            <physloc>Archives Pamphlet--Box 19, Folder 2</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination><persname audience="internal">Unknown</persname></origination>
+            <unitdate normal="1913" type="inclusive">1913</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did><scopecontent><head>Scope and Content Note</head><p>Contains photographs, cutouts, and cut-and-pasted identifying cards of Joan of Arc medals, some with the sculptor's name written on them: Vernon, Domard, and Dropsy. Also includes a postcard of Jeanne D’Arc Prisoniere statue in Bonsecours, France. 
+
+</p></scopecontent><controlaccess><genreform>Picture postcards</genreform><genreform>Photographs</genreform><persname>Dropsy, Jean-Baptiste Emile (1848-1923) </persname><persname>De Vernon, Frederic-Charles-Victor (1858-1912)</persname><persname>Domard, Joseph-Francois (1792-1858)</persname><subject>Medals, French</subject><subject>Monuments--France</subject><persname>Joan of Arc--Saint, (1412-1431)</persname></controlaccess>
+        <bioghist>
+            
+            
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Joan of Arc medal photographs, 1913, Archives, American Numismatic Society
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

@@ -1,0 +1,81 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0352</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Court documents from the United States of America vs. L. G. Barnard civil case, 1947.</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-03-02">March 2, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Court documents from the United States of America vs. L. G. Barnard civil case</unittitle>
+            <abstract>Court documents of the 1947 case of U.S.A vs. L.G. Barnard.
+</abstract>
+            <physloc>Archives Pamphlet--Box 17, Folder 12</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>Tennessee District Court of the United States, western district</corpname>
+            </origination>
+            <unitdate normal="1947" type="inclusive">1947</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Notes</head>
+            <p>Contains the ‘answer of defendant’ document in the case of the United States vs. L. G. Barnard, the court decisions in the case of the United States vs L. G. Barnard, and evidence exhibit files from the prosecution, labeled A-Y, showing records from the U.S. Mint in Pennsylvania and the Annual Assay Commission of 1934. 
+</p>
+        </scopecontent>
+        <controlaccess>
+            <persname>L.G. Barnard</persname>
+            
+            
+            
+            <genreform>Ledgers</genreform>
+            
+        
+        <genreform>Court documents</genreform>
+            <genreform>Photocopies</genreform>
+        <subject>Double eagle (Coin)</subject><subject>Gold coins--United States</subject></controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>The 1947 case of U.S.A vs. L. G. Barnard was a part of the U.S. Treasury’s retrieval of about a dozen 1933 Double Eagle gold coins that were taken illegally from the U.S. Mint in Pennsylvania in 1933. L. G. Barnard’s $20 gold coin was seized by the government and litigated in the U.S. District Court in Tennessee on a theory of replevin, or returning property that the claimant believes he has superior title to. The government had the coin, which it seized from the collector, who claimed he was an innocent purchaser for value.
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Court documents from the United States of America vs. L. G. Barnard civil case, 1947, Archives, American Numismatic Society.
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

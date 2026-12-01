@@ -1,0 +1,82 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0241</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Howard Daniel correspondence, 1998-2002</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-07-05">July 5, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Howard Daniel correspondence</unittitle>
+            <abstract>Howard Daniel’s correspondence concerning Vietnamese banknotes and a numismatic event attended by Pope John Paul II.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 5, Folder 4</physloc>
+            <physdesc>
+                <extent>1 folder (4 letters, 1 folio, 1 news clipping, 1 newspaper)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            <language langcode="ita">Italian</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="50640806" source="viaf">Daniel, Howard A., III</persname>
+            </origination>
+            <unitdate normal="1998/2002" type="inclusive">1998 - 2002</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>This collection consists of Howard Daniel’s correspondence about banknotes. Included are two letters between Daniel and H. M. Wallace, dated July 10 and July 14, 1998, concerning the identification and grading of a Vietnamese 20 dong note; and a custom printed booklet from Guido Crapanzano documenting a private audience with Pope John Paul II on February 1, 2002. The booklet has a number of items inserted between its pages: two letters from Crapanzano, both dated March 3, 2002; a photocopy of news clippings about the meeting with the pope; and an issue of “World Collections News” newspaper, dated March 3, 2002, with a front-page article about the same event.</p>
+        </scopecontent>
+        <controlaccess>
+            <persname authfilenumber="50640806" source="viaf">Daniel, Howard A., III</persname>
+            <persname>Wallace, R. M.</persname>
+            <persname authfilenumber="9125764" source="viaf">Crapanzano, Guido</persname>
+            <corpname authfilenumber="142417124" source="viaf">International Bank Note Society</corpname>
+            <persname authfilenumber="35605" source="viaf">John Paul II, Pope, 1920-2005</persname>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <subject>Currency, Vietnamese</subject>
+            <subject>Numismatics, Italian</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Howard A. Daniel III (1941-2023) was an American numismatist and expert on the currency of South-East Asia. He served as first vice president and director of the International Bank Note Society and was a Life Member of the American Numismatic Association.</p>
+        <p>H. M. Wallace is the proprietor of R. E. Wallace, an antique, stamp, and coin dealership.</p>
+            <p>Guido Crapanzano (1938-) is an Italian musician and pioneer of Italian rock and roll. He served as a numismatic consultant to the Bank of Italy and as president of the International Bank Note Society.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>This collection was donated by Howard Daniel (2022-01-28).</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Howard Daniel correspondence, 1998-2002, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

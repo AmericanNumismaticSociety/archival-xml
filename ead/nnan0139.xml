@@ -1,9 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xmlns:xlink="http://www.w3.org/1999/xlink"
-     id="nnan0139"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" id="nnan0139" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
    <eadheader langencoding="iso639-2b">
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0139</eadid>
       <filedesc>
@@ -31,14 +26,14 @@
          <head>Descriptive Summary</head>
          <unittitle>List of Canadian coins and tokens belonging to the American Numismatic Society numbered according to Breton</unittitle>
          <abstract>Two copies of a three-page inventory of Canadian coins and tokens in the collection of the American Numismatic Society</abstract>
-         <physloc audience="internal">Rare Book Room - Pamphlet - Archives 1</physloc>
+         <physloc audience="internal">Archives Pamphlet--Box 1, Folder 11</physloc>
          <physdesc>
             <extent>1 folder</extent>
          </physdesc>
          <langmaterial>
             <language langcode="eng">English</language>
          </langmaterial>
-         <unitdate normal="1900/1950">early 1900s</unitdate>
+         <unitdate normal="1900/1950">1900 - 1950</unitdate>
          <repository>American Numismatic Society</repository>
       </did>
       <controlaccess>

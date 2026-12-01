@@ -1,14 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xmlns:xlink="http://www.w3.org/1999/xlink"
-     id="nnan0140"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" id="nnan0140" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
    <eadheader langencoding="iso639-2b">
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0140</eadid>
       <filedesc>
          <titlestmt>
-            <titleproper>S.H. Chapman circular announcing the sale of the David S. Wilson collection, 1907</titleproper>
+            <titleproper>S. H. Chapman circular announcing the sale of the David S. Wilson collection, 1907</titleproper>
             <author>Arnold Tescher</author>
          </titlestmt>
          <publicationstmt>
@@ -29,9 +24,9 @@
    <archdesc level="collection">
       <did>
          <head>Descriptive Summary</head>
-         <unittitle>S.H. Chapman circular announcing the sale of the David S. Wilson collection</unittitle>
+         <unittitle>S. H. Chapman circular announcing the sale of the David S. Wilson collection</unittitle>
          <abstract>Announcement of the sale of the David S. Wilson collection</abstract>
-         <physloc audience="internal">Rare Book Room - Pamphlet - Archives 1</physloc>
+         <physloc audience="internal">Archives Pamphlet--Box 1, Folder 16</physloc>
          <physdesc>
             <extent>1 folder</extent>
          </physdesc>
@@ -60,7 +55,7 @@
       </accessrestrict>
       <prefercite>
          <head>Preferred Citation</head>
-         <p>S.H. Chapman circular announcing the sale of the David S. Wilson collection, Archives, American Numismatic Society</p>
+         <p>S. H. Chapman circular announcing the sale of the David S. Wilson collection, Archives, American Numismatic Society</p>
       </prefercite>
       <userestrict>
          <head>Restrictions</head>

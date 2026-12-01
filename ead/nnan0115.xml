@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     id="nnan0115"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" id="nnan0115" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
    <eadheader langencoding="iso639-2b">
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0115</eadid>
       <filedesc>
@@ -39,30 +35,17 @@
             <language langcode="eng">English</language>
          </langmaterial>
          <origination>
-            <corpname authfilenumber="http://numismatics.org/authority/american_numismatic_society"
-                      role="xeac:entity">American Numismatic Society</corpname>
+            <corpname authfilenumber="http://numismatics.org/authority/american_numismatic_society" role="xeac:entity">American Numismatic Society</corpname>
          </origination>
          <unitdate>1858-ongoing</unitdate>
          <repository>American Numismatic Society</repository>
          <daogrp>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_s.jpg"
-                    xlink:label="Square"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_q.jpg"
-                    xlink:label="Large Square"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_t.jpg"
-                    xlink:label="Thumbnail"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_m.jpg"
-                    xlink:label="Small"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_n.jpg"
-                    xlink:label="Small 320"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef.jpg"
-                    xlink:label="Medium"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_s.jpg" xlink:label="Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_q.jpg" xlink:label="Large Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_t.jpg" xlink:label="Thumbnail"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_m.jpg" xlink:label="Small"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef_n.jpg" xlink:label="Small 320"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm8.staticflickr.com/7232/7314465768_9b0a0571ef.jpg" xlink:label="Medium"/>
          </daogrp>
          <note>
             <p>PORTIONS OF THE FINDING AID ARE SUPPRESSED FROM PUBLIC VIEW. ANS staff can log into Staff View for the full record group description.</p>
@@ -97,7 +80,7 @@
          <c id="c_0aab36a084829eb75b922c965cc295ad" level="series">
             <did>
                <unittitle>Series 1: Coin collection accession register log books</unittitle>
-               <unitdate normal="1858/2999">1858-ongoing</unitdate>
+               <unitdate normal="1858/2099">1858 - 2099</unitdate>
                <physloc audience="internal">Vault cabinet drawer</physloc>
                <physdesc>
                   <extent>3 cubic feet (7 bound items)</extent>
@@ -154,7 +137,7 @@
             <did>
                <unittitle>Series 2: Coin collection card index</unittitle>
                <physloc audience="internal">Vault</physloc>
-               <unitdate normal="1859/1901">1859-1904, bulk 1892-1901</unitdate>
+               <unitdate normal="1859/1901">1859 - 1901</unitdate>
                <physdesc>
                   <extent>0.5 cubic feet (5 boxes)</extent>
                </physdesc>
@@ -179,7 +162,7 @@
          <c id="c_2d0dc5812a7e49a684cd4eb93583401e" level="series">
             <did>
                <unittitle>Series 3: Coin collection accession records by accession number</unittitle>
-               <unitdate normal="1894/2004">1894, 1920-2004</unitdate>
+               <unitdate normal="1894/2004">1894 - 2004</unitdate>
                <physloc audience="internal">Vault</physloc>
                <physdesc>
                   <extent>2.5 cubic feet (3 boxes)</extent>
@@ -199,17 +182,14 @@
                <genreform source="aat" authfilenumber="300027119">Lists (Document genres)</genreform>
                <genreform source="aat" authfilenumber="300026867">Clippings (Information artifacts)</genreform>
                <genreform source="aat" authfilenumber="300026877">Correspondence</genreform>
-               <corpname authfilenumber="http://numismatics.org/authority/chase_manhattan_bank_money_museum"
-                         role="xeac:entity">Chase Manhattan Bank Money Museum</corpname>
+               <corpname authfilenumber="http://numismatics.org/authority/chase_manhattan_bank_money_museum" role="xeac:entity">Chase Manhattan Bank Money Museum</corpname>
             </controlaccess>
             <scopecontent>
                <p>Contains a variety of coin collection accession records, such as acknowledgment letters, other correspondence, and unrestricted gift forms. Not all of the files contain the same
 						types of records. Some contain materials such as wills, estate inventories, clippings, and coin lists. The “1980.66-1980.67 – Chase Manhattan Bank Money Museum” file has
 						correspondence relating to an 1804 silver dollar, and includes the earliest materials in the series, an 1894 letter relating to the dollar.</p>
             </scopecontent>
-            <c level="otherlevel" otherlevel="Container"
-               id="c_e2285dd3ddee1c9b43434606bdcbb826"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Container" id="c_e2285dd3ddee1c9b43434606bdcbb826" audience="internal">
                <did>
                   <unittitle>Box 1 of 3</unittitle>
                </did>
@@ -263,7 +243,13 @@
                      <unittitle>1939 – Edmund Zygman</unittitle>
                   </did>
                </c>
-               <c id="c_fde8a94495e9e557ec76db7e0691311d" level="file">
+               <c id="c_3de68fa67218cebc60e45799ed5433cf" level="file">
+    <did>
+        <unittitle>1940.54 – David Crockett Graham</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_fde8a94495e9e557ec76db7e0691311d" level="file">
                   <did>
                      <unittitle>1940.88 – John F. Jones</unittitle>
                   </did>
@@ -278,7 +264,13 @@
                      <unittitle>1944 – Alexandre Orlowski</unittitle>
                   </did>
                </c>
-               <c id="c_268c8e2daf6df9b46054390a0ed6d987" level="file">
+               <c id="c_1c3f66267a3c0418955e78a41c1c0fb7" level="file">
+    <did>
+        <unittitle>1944.78 – Alfred Bellinger </unittitle>
+    
+    </did>
+</c>
+                    <c id="c_268c8e2daf6df9b46054390a0ed6d987" level="file">
                   <did>
                      <unittitle>1946.143 – George H. Clapp</unittitle>
                   </did>
@@ -375,7 +367,7 @@
                </c>
                <c id="c_29d27c13c39bb331c99f70c841ce636f" level="file">
                   <did>
-                     <unittitle>1969.83 – Wilbert C. When</unittitle>
+                     <unittitle>1969.83 – Eugene R. Miles</unittitle>
                   </did>
                </c>
                <c id="c_829520560607c527cf3840f585da0a57" level="file">
@@ -583,7 +575,8 @@
                      <unittitle>1989.67 – William S. Kable</unittitle>
                   </did>
                </c>
-               <c id="c_4582152ffe7238f616747f5fa42a0b58" level="file">
+               
+                    <c id="c_4582152ffe7238f616747f5fa42a0b58" level="file">
                   <did>
                      <unittitle>1989.71 – George Lill III</unittitle>
                   </did>
@@ -828,9 +821,10 @@
                      </note>
                   </odd>
                </c>
-            </c>
-            <c id="c_11ad71754f6277030b8bc79914855019" level="otherlevel"
-               otherlevel="Container">
+            
+                
+                </c>
+            <c id="c_11ad71754f6277030b8bc79914855019" level="otherlevel" otherlevel="Container">
                <did>
                   <unittitle>Box 2 of 3</unittitle>
                </did>
@@ -840,8 +834,7 @@
                   </did>
                </c>
             </c>
-            <c id="c_9863c52fabdeef08a5293abc47702a1b" level="otherlevel"
-               otherlevel="Container">
+            <c id="c_9863c52fabdeef08a5293abc47702a1b" level="otherlevel" otherlevel="Container">
                <did>
                   <unittitle>Box 3 of 3</unittitle>
                </did>
@@ -859,7 +852,7 @@
                   <extent>1 cubic foot (1 box)</extent>
                </physdesc>
                <physloc audience="internal">Vault</physloc>
-               <unitdate normal="1911/2007">1911-2007</unitdate>
+               <unitdate normal="1911/2007">1911 - 2007</unitdate>
             </did>
             <relatedmaterial>
                <p>Users should also consult the following series in the Curatorial record group (RG2 [this record group]): Coin Collection Accession Records by Accession Number.</p>
@@ -881,9 +874,7 @@
 						accession number is written on the document. The series is a somewhat ad hoc gathering of materials relating to accessions that were filed in different ways over time, and
 						includes stray files not easily placed elsewhere.</p>
             </scopecontent>
-            <c level="otherlevel" otherlevel="Container"
-               id="c_0fbe92baf79aae6eb7a335b13a4e3a54"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Container" id="c_0fbe92baf79aae6eb7a335b13a4e3a54" audience="internal">
                <did>
                   <unittitle>Box 1 of 1</unittitle>
                </did>
@@ -1064,7 +1055,7 @@
                </c>
                <c id="c_810fdb9285181b0c864432e09eb99c41" level="file">
                   <did>
-                     <unittitle>Mark M. Salton, Bank Leu, British Art Medal Trust, Munzen and Medaileen, Brian Wall, 1991</unittitle>
+                     <unittitle>Mark M. Salton, Bank Leu, British Art Medal Trust, Munzen and Medaillen, Brian Wall, 1991</unittitle>
                   </did>
                </c>
                <c id="c_b762e81f4ff024f78cd2dfd8efa5f9b1" level="file">
@@ -1256,7 +1247,7 @@
                <physdesc>
                   <extent>1 cubic foot (1 box)</extent>
                </physdesc>
-               <unitdate normal="1958/2009">1958-2009</unitdate>
+               <unitdate normal="1958/2009">1958 - 2009</unitdate>
             </did>
             <accessrestrict>
                <p>Portions are closed to outside researchers.</p>
@@ -1270,8 +1261,7 @@
                <p>Correspondence, auction catalogs, lists of coins to be auctioned, and disposition forms, all relating to the deaccessioning and disposition of duplicate and otherwise
 						undesirable items in the collections.</p>
             </scopecontent>
-            <c level="otherlevel" otherlevel="Box" id="c_1154ae415474666e9127be58c8024c7b"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_1154ae415474666e9127be58c8024c7b" audience="internal">
                <did>
                   <unittitle>Box 1 of 1</unittitle>
                </did>
@@ -1392,7 +1382,7 @@
          <c id="c_ad72938baaae35bf05d73f8fc354b038" level="series">
             <did>
                <unittitle>Series 6: Curatorial loan records</unittitle>
-               <unitdate normal="1918/2007">1918-2007, bulk 1980-2007</unitdate>
+               <unitdate normal="1918/2007">1918 - 2007</unitdate>
                <physloc audience="internal">Vault</physloc>
                <physdesc>
                   <extent>6 cubic feet (7 boxes and 1 loose item)</extent>
@@ -1429,8 +1419,7 @@
 						ANS from 1931 to 1994; and the buy-back of coins on long term loan to the ANS by the Metropolitan Museum of Art that were scheduled to be auctioned in 1973. The earliest
 						materials are those pertaining to an ANS loan to the New-York Historical Society (1918).</p>
             </scopecontent>
-            <c level="otherlevel" otherlevel="Box" id="c_38b161d0586c77ebccfb6ffbc4a38a96"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_38b161d0586c77ebccfb6ffbc4a38a96" audience="internal">
                <did>
                   <unittitle>Box 1 of 7: Incoming Loans</unittitle>
                </did>
@@ -1805,8 +1794,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_3520a23f4ac7dea2ad58c60c3150d1d4"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_3520a23f4ac7dea2ad58c60c3150d1d4" audience="internal">
                <did>
                   <unittitle>Box 2 of 7: Incoming Loans (continued)</unittitle>
                </did>
@@ -2006,8 +1994,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_8d34f6bd02cb82ecbfde6f74c5ebe5f5"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_8d34f6bd02cb82ecbfde6f74c5ebe5f5" audience="internal">
                <did>
                   <unittitle>Box 3 of 7: Outgoing Loans</unittitle>
                </did>
@@ -2332,8 +2319,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_e671a58f52143a835ce9d3e1079ab196"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_e671a58f52143a835ce9d3e1079ab196" audience="internal">
                <did>
                   <unittitle>Box 4 of 7: Outgoing loans (continued)</unittitle>
                </did>
@@ -2693,8 +2679,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_1c61f6955bdc33cc28470631bad15aae"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_1c61f6955bdc33cc28470631bad15aae" audience="internal">
                <did>
                   <unittitle>Box 5 of 7: Outgoing loans (continued)</unittitle>
                </did>
@@ -2954,8 +2939,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_aa7ca57b5ed923758130e6fed58f40b8"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_aa7ca57b5ed923758130e6fed58f40b8" audience="internal">
                <did>
                   <unittitle>Box 6 of 7: Outgoing loans (continued)</unittitle>
                </did>
@@ -3050,8 +3034,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_e61d75b4246e42d98f608f2abd0392cc"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_e61d75b4246e42d98f608f2abd0392cc" audience="internal">
                <did>
                   <unittitle>Box 7 of 7: Incoming and Outgoing</unittitle>
                </did>
@@ -3143,7 +3126,7 @@
          <c id="c_2d4f0c3f4b96c55c1f6a2054d1beef26" level="series">
             <did>
                <unittitle>Series 7: Exhibition records</unittitle>
-               <unitdate normal="1900/2010">1900-2010</unitdate>
+               <unitdate normal="1900/2010">1900 - 2010</unitdate>
                <physloc audience="internal">Vault</physloc>
                <physdesc>
                   <extent>5.5 cubic feet (6 boxes and 1 loose item)</extent>
@@ -3934,7 +3917,7 @@
                <physdesc>
                   <extent>1.5 cubic feet (2 boxes)</extent>
                </physdesc>
-               <unitdate normal="1984/1985">1984-1985</unitdate>
+               <unitdate normal="1984/1985">1984 - 1985</unitdate>
             </did>
             <accessrestrict>
                <p>Open to all researchers.</p>
@@ -3963,9 +3946,9 @@
                <unittitle>Series 9: Howland Wood curator correspondence and other material</unittitle>
                <physloc audience="internal">Vault</physloc>
                <physdesc>
-                  <extent>10 cubic feet (12 boxes)</extent>
+                  <extent>13.5 cubic feet (14 boxes)</extent>
                </physdesc>
-               <unitdate normal="1913/1937">1913-1937</unitdate>
+               <unitdate normal="1913/1937">1913 - 1937</unitdate>
             </did>
             <accessrestrict>
                <p>Open to all researchers.</p>
@@ -3981,7 +3964,7 @@
 						addition to the building at Audubon Terrace (see Eidlitz, 1921-1934); the Bechtler coin press donated to the ANS (Tapp, 1926-1928); the loan of the Frederick A. Canfield
 						collection by the New Jersey Historical Society (1930-1931); psychologist and collector Edward B. Titchener of Cornell University; and the Henry A. Ramsden Far Eastern
 						collection, including a note to John Robinson about the terms of Ramsden’s will, a numbered list of Ramsden coins, and related materials, such as those pertaining to Far
-						Eastern collector Giuseppe Ros, Italian consulate general in Shangai (R, 1913-1921). In addition to the correspondence are research materials, including notebooks on Indian
+						Eastern collector Giuseppe Ros, Italian consulate general in Shanghai (R, 1913-1921). In addition to the correspondence are research materials, including notebooks on Indian
 						Bull and Horseman series; files on Bryan Money, Mexican coins, Ethiopian (Abyssinian) coins, American medals (1918-1921), and Indian Peace Medals (1917); a handwritten index to
 						the Journal of the Royal Asiatic Society of Great Britain and Ireland (1837-1911), The Indian Antiquary (1877-1919), and the Journal of the Asiatic Society of Bengal
 						(1832-1910); and typed curator and committee reports (1913-1927).</p>
@@ -4000,8 +3983,7 @@
                <p>See also Howland Wood personal correspondence, 1873, 1902-1938.</p>
             </relatedmaterial>
             <controlaccess>
-               <persname authfilenumber="http://numismatics.org/authority/wood_howland"
-                         role="xeac:entity">Wood, Howland, 1877-1938</persname>
+               <persname authfilenumber="http://numismatics.org/authority/wood_howland" role="xeac:entity">Wood, Howland, 1877-1938</persname>
                <persname authfilenumber="http://numismatics.org/authority/zabriskie" role="xeac:entity">Zabriskie, Andrew C. (Andrew Christian), 1853-1916</persname>
                <persname authfilenumber="18394487" source="viaf">Morgan, J. P. (John Pierpont), 1867-1943</persname>
                <persname authfilenumber="http://numismatics.org/authority/robertson" role="xeac:entity">Robertson, Robert, 1869-1937</persname>
@@ -4012,8 +3994,7 @@
                <persname authfilenumber="55604642" source="viaf">Canfield, Frederick A. (Frederick Alexander), 1849-1926</persname>
                <corpname authfilenumber="126658221" source="viaf">New Jersey Historical Society</corpname>
                <corpname>American Journal of Numismatics</corpname>
-               <corpname authfilenumber="http://numismatics.org/authority/american_numismatic_society"
-                         role="xeac:entity">American Numismatic Society</corpname>
+               <corpname authfilenumber="http://numismatics.org/authority/american_numismatic_society" role="xeac:entity">American Numismatic Society</corpname>
                <corpname authfilenumber="131496305" source="viaf">D.O. Mills &amp; Co. (Sacramento, Calif.)</corpname>
                <genreform source="aat" authfilenumber="300103035">Rubbings (Visual works)</genreform>
                <genreform source="aat" authfilenumber="300026877">Correspondence</genreform>
@@ -4024,7 +4005,7 @@
             </controlaccess>
             <c id="c_82e2963ef467461993c9ed13094e54bd" level="otherlevel" otherlevel="Box">
                <did>
-                  <unittitle>Box 1 of 12</unittitle>
+                  <unittitle>Contents</unittitle>
                </did>
                <c id="c_6baf0dad91f2c818f6f2b681d52e9166" level="file">
                   <did>
@@ -4344,7 +4325,7 @@
             </c>
             <c id="c_b8708dd7e961036d382a0d681dbb4891" level="otherlevel" otherlevel="Box">
                <did>
-                  <unittitle>Box 2 of 12</unittitle>
+                  <unittitle>Contents</unittitle>
                </did>
                <c id="c_7cdc7adc78c57eafd101953491f1b3d3" level="file">
                   <did>
@@ -4709,7 +4690,7 @@
             </c>
             <c id="c_006b9be939ed660173c10ccb1738cce9" level="otherlevel" otherlevel="Box">
                <did>
-                  <unittitle>Box 3 of 12</unittitle>
+                  <unittitle>Contents</unittitle>
                </did>
                <c id="c_c289b8595e329753092881619c5315c5" level="file">
                   <did>
@@ -5039,7 +5020,7 @@
             </c>
             <c id="c_dc3e886db187a8f260820b660d909798" level="otherlevel" otherlevel="Box">
                <did>
-                  <unittitle>Box 4 of 12</unittitle>
+                  <unittitle>Contents</unittitle>
                </did>
                <c id="c_fdbdd37ab5431224b60e4dfe154bcd7c" level="file">
                   <did>
@@ -5354,7 +5335,7 @@
             </c>
             <c id="c_706bafddc4a5405440ed89bf8487c538" level="otherlevel" otherlevel="Box">
                <did>
-                  <unittitle>Box 5 of 12</unittitle>
+                  <unittitle>Contents</unittitle>
                </did>
                <c id="c_7778d782afe7bd850b359bb153c0aa17" level="file">
                   <did>
@@ -5619,7 +5600,7 @@
             </c>
             <c id="c_d0335e10278da1c08a6ec9cce3d54b5e" level="otherlevel" otherlevel="Box">
                <did>
-                  <unittitle>Box 6 of 12</unittitle>
+                  <unittitle>Contents</unittitle>
                </did>
                <c id="c_1c96edf79da2cd7894d9682ff03a5015" level="file">
                   <did>
@@ -6024,7 +6005,7 @@
             </c>
             <c id="c_1034f2edd329bfea458b2f0742e0991f" level="otherlevel" otherlevel="Box">
                <did>
-                  <unittitle>Box 7 of 12</unittitle>
+                  <unittitle>Contents</unittitle>
                </did>
                <c id="c_096e0e38c025e8856b8194839a4d56bb" level="file">
                   <did>
@@ -6275,7 +6256,7 @@
             </c>
             <c id="c_0f916a30a5308a31f716d237ef1f354a" level="otherlevel" otherlevel="Box">
                <did>
-                  <unittitle>Box 8 of 12</unittitle>
+                  <unittitle>Contents</unittitle>
                </did>
                <c id="c_4309c8dc2b422d73bed6bca83bb1b40f" level="file">
                   <did>
@@ -6630,7 +6611,7 @@
             </c>
             <c id="c_dbe10d357136bf0ee4bf6c1e29197773" level="otherlevel" otherlevel="Box">
                <did>
-                  <unittitle>Box 9 of 12</unittitle>
+                  <unittitle>Contents</unittitle>
                </did>
                <c id="c_b0930e940596cbe56b68ff67dffed9be" level="file">
                   <did>
@@ -6930,7 +6911,7 @@
             </c>
             <c id="c_11d55a16c4206769ffbf4906359dc724" level="otherlevel" otherlevel="Box">
                <did>
-                  <unittitle>Box 10 of 12 - Notebooks</unittitle>
+                  <unittitle>Box 12 of 14 - Notebooks</unittitle>
                </did>
                <c id="c_18b8590f08a6ea638aa6aeab56e655bb" level="item">
                   <did>
@@ -6960,12 +6941,66 @@
             </c>
             <c id="c_3284c8fb4fc7fd6c832b54a57fc35c6d" level="otherlevel" otherlevel="Box">
                <did>
-                  <unittitle>Box 11 of 12 - Research Files</unittitle>
+                  <unittitle>Box 13 of 14 - Research Files</unittitle>
                </did>
-            </c>
+            <c id="c_a7ed8770b732da6204ff1fcb50ffe4e5" level="file">
+    <did>
+        <unittitle>Africa Draft, n.d.</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_23f6d35305502b5a499f085fa5f95b4d" level="file">
+    <did>
+        <unittitle>Argentine: Copy of letter in response to inquiry made to American Consul General, William Burdett, 1937</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_760cbd132c31af10b8e1224de5144434" level="file">
+    <did>
+        <unittitle>Blacksmith’s, parts 1&amp;2</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_501a3eb021b3c72b7237cd83cd25377f" level="file">
+    <did>
+        <unittitle>Bryan Money: Scrapbook of rubbings and descriptions of Bryan satirical pieces, 1921</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_fcedadef2dff6ebd3e32a29255454595" level="file">
+    <did>
+        <unittitle>Coinage of the West Indies and the Sou Marqué, 1915</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_a04e7913f80727e78292b52ccce065f1" level="file">
+    <did>
+        <unittitle>Ethiopian Coin Data (Abyssinia), 1907, 1921, 1924</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_b1f473a4973fa5adb221c40f3bdb2a71" level="file">
+    <did>
+        <unittitle>Mexico, 1930s (1 of 2)</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_552649f1b247bf324057799478f7f93c" level="file">
+    <did>
+        <unittitle>Mexico, 1930s (2 of 2)</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_ed1bc0fcad7e4e1f871ffcc2eecf2f7b" level="file">
+    <did>
+        <unittitle>Postcards, including photographs of Samuel S. Heal</unittitle>
+    
+    </did>
+</c>
+                </c>
             <c id="c_144a02e04b9adfe198869c68076e7a0d" level="otherlevel" otherlevel="Box">
                <did>
-                  <unittitle>Box 12 of 12 - Reports and Medals</unittitle>
+                  <unittitle>Box 14 of 14 - Reports and Medals</unittitle>
                </did>
                <c id="c_6625d57b4c644184412a775fe5063964" level="file">
                   <did>
@@ -7607,7 +7642,13 @@
                      <unittitle>Ghayunavid hoard</unittitle>
                   </did>
                </c>
-               <c id="c_b19096375037c4a681ab492a91e2f4fa" level="file">
+               <c id="c_607aedf805039761cf565c7683a2f816" level="file">
+    <did>
+        <unittitle>Images on Islamic Coins—Bull and Horseman, etc.</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_b19096375037c4a681ab492a91e2f4fa" level="file">
                   <did>
                      <unittitle>Istakhr – tables</unittitle>
                   </did>
@@ -7792,7 +7833,8 @@
                      <unittitle>Binder: History of the Crusades, correspondence, including of Michael Bates, 1970s, 1980s</unittitle>
                   </did>
                </c>
-            </c>
+            
+                </c>
             <c id="c_618ab280768b3d4f018726eac3fa1203" level="otherlevel" otherlevel="Box">
                <did>
                   <unittitle>Box 4 of 5 - Index card set</unittitle>
@@ -7817,7 +7859,7 @@
          <c id="c_362188d77e624b85440fdf2293fcd871" level="series">
             <did>
                <unittitle>Series 11: Henry Grunthal curator correspondence</unittitle>
-               <unitdate>1967-1969</unitdate>
+               <unitdate normal="1967/1969">1967 - 1969</unitdate>
                <physloc audience="internal">Rare Book Room</physloc>
                <physdesc>
                   <extent>2 cubic feet (2 boxes)</extent>
@@ -7866,9 +7908,9 @@
             <did>
                <unittitle>Series 12: Michael L. Bates curator correspondence and coin photographs</unittitle>
                <physdesc>
-                  <extent>5 cubic feet (5 boxes)</extent>
+                  <extent>6 cubic feet (5.5 boxes)</extent>
                </physdesc>
-               <unitdate normal="1958/2004">1958-2004</unitdate>
+               <unitdate normal="1958/2008">1958 - 2008</unitdate>
                <physloc audience="internal">Vault</physloc>
             </did>
             <accessrestrict>
@@ -7912,10 +7954,9 @@
 						American excavations at Fustat, the oldest Islamic section of Cairo. He was first elected a member of the International Numismatic Commission (INC) in 1979, and in addition to
 						publishing on a variety of topics, Bates also organized educational seminars at ANS on topics such as collecting Islamic coins and the Arab-Sasanian coinage of Iran.</p>
             </bioghist>
-            <c level="otherlevel" otherlevel="Box" id="c_c36a4f7de5e16a0a18997ce4222f8dc5"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_c36a4f7de5e16a0a18997ce4222f8dc5" audience="internal">
                <did>
-                  <unittitle>Box 1 of 5</unittitle>
+                  <unittitle>Box 1</unittitle>
                </did>
                <c id="c_a2f1a487c2f6b7f73c63b1f0beeea523" level="file">
                   <did>
@@ -8208,10 +8249,9 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_6375dda3659c8513a3395edde7a1cb9b"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_6375dda3659c8513a3395edde7a1cb9b" audience="internal">
                <did>
-                  <unittitle>Box 2 of 5</unittitle>
+                  <unittitle>Box 2</unittitle>
                </did>
                <c id="c_f6bcb7b30708e480aa95886da01f6a9c" level="file">
                   <did>
@@ -8248,7 +8288,13 @@
                      <unittitle>C, 1984-2003</unittitle>
                   </did>
                </c>
-               <c id="c_df0e0e4a98d31986661decd13db8b358" level="file">
+               <c id="c_150afc4467958a0eb24d0b20b89a5055" level="file">
+    <did>
+        <unittitle>Chinese workshop - Exhibits, 1998</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_df0e0e4a98d31986661decd13db8b358" level="file">
                   <did>
                      <unittitle>Country agents, 1993</unittitle>
                   </did>
@@ -8368,11 +8414,17 @@
                      <unittitle>Manzoor Mirza, 1992-1999</unittitle>
                   </did>
                </c>
-            </c>
-            <c level="otherlevel" otherlevel="Box" id="c_778bc2dd96b3284edaa48f2f9b2b176b"
-               audience="internal">
+            <c id="c_393a8a24fba07006843ac2e33250e2a5" level="file">
+    <did>
+        <unittitle>Chinese workshop - Correspondence, 1998</unittitle>
+    
+    </did>
+</c>
+                    
+                </c>
+            <c level="otherlevel" otherlevel="Box" id="c_778bc2dd96b3284edaa48f2f9b2b176b" audience="internal">
                <did>
-                  <unittitle>Box 3 of 5</unittitle>
+                  <unittitle>Box 3</unittitle>
                </did>
                <c id="c_5e663a23702f9d1bede7b2afddab0382" level="file">
                   <did>
@@ -8515,10 +8567,9 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_169ddfa9c23791fad08e8fa836016649"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_169ddfa9c23791fad08e8fa836016649" audience="internal">
                <did>
-                  <unittitle>Box 4 of 5</unittitle>
+                  <unittitle>Box 4</unittitle>
                </did>
                <c id="c_fbecda133bce4581ad4e0ed0a28dd28d" level="file">
                   <did>
@@ -8601,10 +8652,9 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_b0f66d7e2615946343206852c52b03e9"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_b0f66d7e2615946343206852c52b03e9" audience="internal">
                <did>
-                  <unittitle>Box 5 of 5</unittitle>
+                  <unittitle>Box 5</unittitle>
                </did>
                <c id="c_41e531b6078bfff3f6c5ad38b6030009" level="file">
                   <did>
@@ -8653,7 +8703,62 @@
                   </did>
                </c>
             </c>
-         </c>
+         <c audience="internal" id="c_5bd8c961bd7d41246a923fe77b32cdd3" level="otherlevel" otherlevel="Box">
+    <did>
+        <unittitle>Box 6</unittitle>
+    
+    </did>
+<c id="c_ea2977500d0d6535557b07d1324c0e9a" level="file">
+    <did>
+        <unittitle>DeShazo, A. S., 1971-1988</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_58f70421d5068e65b13d24bee5b7e6a8" level="file">
+    <did>
+        <unittitle>Mānādhar, 1977 – Lord of Rūdhbār, unpublished Dinar, Shirin Bayani</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_644250b6dd5f0b69e25af765001ef75e" level="file">
+    <did>
+        <unittitle>Office Scanning, 1988, 2002</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_f60700696a94c83473eca7985ab169cb" level="file">
+    <did>
+        <unittitle>MacArthur Foundation, 1981-1983</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_6e93b7413d81c65590473f33268fc465" level="file">
+    <did>
+        <unittitle>Vault work, 1999-2008</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_9f5a21c46fed82e3b7a2eca80ad748c5" level="file">
+    <did>
+        <unittitle>Crisis docs, 1999-2000 – Williams Street move, finances, restructuring, Mexican gold bars</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_b088427f5f45186d51aafc3fecca477e" level="file">
+    <did>
+        <unittitle>Zervos, O. H., 2006</unittitle>
+    
+    </did>
+</c>
+                
+                    <c id="c_c5f8731d947b0d568d4dab743dcea0d6" level="file">
+    <did>
+        <unittitle>Umayyad N/AR Graphs – Gold and silver ratios based on Adon A. Gordus</unittitle>
+    
+    </did>
+</c>
+                </c>
+            </c>
          <c id="c_3067ebdb8f607d717bd5f70a82c26fbb" level="series">
             <did>
                <unittitle>Series 13: Jeremiah D. Brady curator correspondence</unittitle>
@@ -8694,8 +8799,7 @@
 						medals, some correspondence, and photocopies from published sources as well as circulars (fliers) for some of the medals, such as Ernest Babelon (1912), Declaration of War
 						(1917), and Catskill Aqueduct (1917), Prince of Wales (1919), and Centennial (1958).</p>
             </scopecontent>
-            <c level="otherlevel" otherlevel="Box" id="c_1040651adc7b5a5827597b990f7a6263"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_1040651adc7b5a5827597b990f7a6263" audience="internal">
                <did>
                   <unittitle>Box 1 of 2</unittitle>
                </did>
@@ -8794,7 +8898,13 @@
                      <unittitle>Sabine Pass – Davis Guard medal, 1974-1975</unittitle>
                   </did>
                </c>
-            </c>
+            <c id="c_2abd4ba360ebd73532f769ed4711563e" level="file">
+    <did>
+        <unittitle>Weinberg, Alan – Correspondence regarding medal sales, including an interest in ANS duplicates, and other matters, 1977</unittitle>
+    
+    </did>
+</c>
+                </c>
             <c id="c_6379df1b8a1a008c36b02b6b6046f4d1" level="otherlevel" otherlevel="Box">
                <did>
                   <unittitle>Box 2 of 2</unittitle>
@@ -8809,7 +8919,7 @@
          <c id="c_a15f71bb80f81f95192291fb3cad1bf5" level="series">
             <did>
                <unittitle>Series 14: Nancy M. Waggoner curator correspondence and other material</unittitle>
-               <unitdate normal="1968/1989">1968-1989</unitdate>
+               <unitdate normal="1968/1989">1968 - 1989</unitdate>
                <physloc audience="internal">Vault</physloc>
                <physdesc>
                   <extent>1.5 cubic feet (2 boxes)</extent>
@@ -8847,8 +8957,7 @@
 						temporary deposit at ANS (1986); notes, research letters, and materials relating to her efforts in 1974 to build upon her 1968 dissertation on a die-study of the Alexander mint
 						at Babylon; and session lectures and student papers from the seminar she taught at Columbia University (1982-1989). </p>
             </scopecontent>
-            <c level="otherlevel" otherlevel="Box" id="c_876d3b08dd6e097867c592aff429371a"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_876d3b08dd6e097867c592aff429371a" audience="internal">
                <did>
                   <unittitle>Box 1 of 2</unittitle>
                </did>
@@ -9013,8 +9122,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_1a67e4a5df9cb6a691a061741f7cdfed"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_1a67e4a5df9cb6a691a061741f7cdfed" audience="internal">
                <did>
                   <unittitle>Box 2 of 2</unittitle>
                </did>
@@ -9069,7 +9177,7 @@
             <did>
                <unittitle>Series 15: Alan M. Stahl curator correspondence and other material</unittitle>
                <physloc audience="internal">Vault</physloc>
-               <unitdate normal="1914/2000">1914-2000, bulk 1982-2000</unitdate>
+               <unitdate normal="1914/2000">1914 - 2000</unitdate>
                <physdesc>
                   <extent>13 cubic feet (13 boxes)</extent>
                </physdesc>
@@ -9122,8 +9230,7 @@
 						Fédération Internationale de la Médaille (FIDEM) and the American Medallic Sculpture Association (AMSA). The earliest item in the records is a postcard from a "J.S.S." to
 						Bauman Belden (1914) filed with FIDEM materials (1996-2000).</p>
             </scopecontent>
-            <c level="otherlevel" otherlevel="Box" id="c_ee4f8bc3d42f525ba533c9887b62f7a9"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_ee4f8bc3d42f525ba533c9887b62f7a9" audience="internal">
                <did>
                   <unittitle>Box 1 of 13</unittitle>
                </did>
@@ -9333,8 +9440,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_c37dd7d5f8d7807a6bfb499604ffa297"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_c37dd7d5f8d7807a6bfb499604ffa297" audience="internal">
                <did>
                   <unittitle>Box 2 of 13</unittitle>
                </did>
@@ -9579,8 +9685,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_badf94b9dee00da3a32a063c185dd79d"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_badf94b9dee00da3a32a063c185dd79d" audience="internal">
                <did>
                   <unittitle>Box 3 of 13</unittitle>
                </did>
@@ -9890,8 +9995,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_ed289b5b4a52ff04397abae803deb772"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_ed289b5b4a52ff04397abae803deb772" audience="internal">
                <did>
                   <unittitle>Box 4 of 13</unittitle>
                </did>
@@ -10321,8 +10425,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_429083674b37a66abeaa3cb521bcc9fb"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_429083674b37a66abeaa3cb521bcc9fb" audience="internal">
                <did>
                   <unittitle>Box 5 of 13</unittitle>
                </did>
@@ -10613,8 +10716,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_6286a1e9b39f052737fa69473e3c3284"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_6286a1e9b39f052737fa69473e3c3284" audience="internal">
                <did>
                   <unittitle>Box 6 of 13</unittitle>
                </did>
@@ -10899,8 +11001,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_805e4071a59442609ab2835b9a1811ca"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_805e4071a59442609ab2835b9a1811ca" audience="internal">
                <did>
                   <unittitle>Box 7 of 13</unittitle>
                </did>
@@ -11155,8 +11256,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_289f0422a84929542bc6131031063e0a"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_289f0422a84929542bc6131031063e0a" audience="internal">
                <did>
                   <unittitle>Box 8 of 13</unittitle>
                </did>
@@ -11386,8 +11486,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_bfb9f178912480c9d0e662a9f6e84f61"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_bfb9f178912480c9d0e662a9f6e84f61" audience="internal">
                <did>
                   <unittitle>Box 9 of 13</unittitle>
                </did>
@@ -11612,8 +11711,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_ab3c5411164ed9b2f5bc2d2c337f15e5"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_ab3c5411164ed9b2f5bc2d2c337f15e5" audience="internal">
                <did>
                   <unittitle>Box 10 of 13</unittitle>
                </did>
@@ -11838,8 +11936,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_3faa4155d6cf1e63bf04c7cc4b7d568e"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_3faa4155d6cf1e63bf04c7cc4b7d568e" audience="internal">
                <did>
                   <unittitle>Box 11 of 13</unittitle>
                </did>
@@ -12023,7 +12120,13 @@
                      <unittitle>Indian Peace Medals – Treaty of Green Ville, 1986-1994</unittitle>
                   </did>
                </c>
-               <c id="c_84899391a7fff2acb1b6ea11cbc4645d" level="file">
+               <c id="c_15e95e1f061f3e2b8d6f70c8df02e668" level="file">
+    <did>
+        <unittitle>Indian Peace Medals – Inquiries with photographs, Mary Kach, Vincent Street, 2000</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_84899391a7fff2acb1b6ea11cbc4645d" level="file">
                   <did>
                      <unittitle>American Revolution Medals, 1995-1996</unittitle>
                   </did>
@@ -12078,9 +12181,9 @@
                      <unittitle>Peter Ilisch, 1994-1996</unittitle>
                   </did>
                </c>
-            </c>
-            <c level="otherlevel" otherlevel="Box" id="c_78c6b2f80c71cf4d92066fba4d7c1740"
-               audience="internal">
+            
+                </c>
+            <c level="otherlevel" otherlevel="Box" id="c_78c6b2f80c71cf4d92066fba4d7c1740" audience="internal">
                <did>
                   <unittitle>Box 12 of 13</unittitle>
                </did>
@@ -12420,8 +12523,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_1ff7504437958d4c08cb9bfa48532d42"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_1ff7504437958d4c08cb9bfa48532d42" audience="internal">
                <did>
                   <unittitle>Box 13 of 13</unittitle>
                </did>
@@ -12554,8 +12656,8 @@
          </c>
          <c id="c_61baceec94c2291a10e8e344bbdbbe67" level="series">
             <did>
-               <unittitle>Series 15: Carmen Arnold-Biucchi curator correspondence</unittitle>
-               <unitdate normal="1982/1999">1982-1999</unitdate>
+               <unittitle>Series 16: Carmen Arnold-Biucchi curator correspondence</unittitle>
+               <unitdate normal="1982/1999">1982 - 1999</unitdate>
                <physdesc>
                   <extent>2 cubic feet (2 boxes)</extent>
                </physdesc>
@@ -12586,8 +12688,7 @@
 						Mythologiae Classicae (LIMC) in Basle (1974-1977) and at Rutgers University in New Jersey (1979-1981) before her employment at ANS, which followed her attendance of the ANS
 						Graduate Summer Seminar in 1981. She currently holds the position of Damarete Curator of Ancient Coins, Division of Asian and Mediterranean Art, Harvard Art Museums.</p>
             </bioghist>
-            <c level="otherlevel" otherlevel="Box" id="c_26df4ff26f0033ddcb869da724ab287e"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_26df4ff26f0033ddcb869da724ab287e" audience="internal">
                <did>
                   <unittitle>Box 1 of 2</unittitle>
                </did>
@@ -12662,8 +12763,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_593435520c0ab4facd533ba92f6add56"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_593435520c0ab4facd533ba92f6add56" audience="internal">
                <did>
                   <unittitle>Box 2 of 2</unittitle>
                </did>
@@ -12751,12 +12851,12 @@
          </c>
          <c id="c_cf4b39ea69fc239837abf3a75cb08275" level="series">
             <did>
-               <unittitle>Series 16: Rose Chan Houston curator correspondence</unittitle>
+               <unittitle>Series 17: Rose Chan Houston curator correspondence</unittitle>
                <physloc audience="internal">Vault</physloc>
                <physdesc>
                   <extent>0.5 cubic feet (1 box)</extent>
                </physdesc>
-               <unitdate normal="1947/1988">1947-1988</unitdate>
+               <unitdate normal="1947/1988">1947 - 1988</unitdate>
             </did>
             <accessrestrict>
                <p>Portions are closed to outside researchers.</p>
@@ -12786,8 +12886,7 @@
 						to arrange for the study of the ANS’s collection of Chinese coins, and include the progress reports (1947) from Yü-ch'üan Wang, author of the ANS publication Early Chinese
 						Coinage (1951), and materials regarding later efforts to carry on the work, such as grant applications resulting in the appointment of researcher Chee-Nam Tay (1968).</p>
             </scopecontent>
-            <c level="otherlevel" otherlevel="Box" id="c_7722cd6cf83ad484b95ec50be37ad0a3"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_7722cd6cf83ad484b95ec50be37ad0a3" audience="internal">
                <did>
                   <unittitle>Box 1 of 1</unittitle>
                </did>
@@ -12905,12 +13004,12 @@
          </c>
          <c id="c_72e210726f13dd83e795409f0b4075dd" level="series">
             <did>
-               <unittitle>Series 17: William L. Bischoff curator correspondence</unittitle>
+               <unittitle>Series 18: William L. Bischoff curator correspondence</unittitle>
                <physloc audience="internal">Vault</physloc>
                <physdesc>
                   <extent>0.5 cubic feet (1 box)</extent>
                </physdesc>
-               <unitdate normal="1987">1987 </unitdate>
+               <unitdate normal="1987">1987</unitdate>
             </did>
             <accessrestrict>
                <p>Open to all researchers.</p>
@@ -12992,12 +13091,12 @@
          </c>
          <c id="c_ccae5ad8e2c68acdc6b3a32e2c7b67b5" level="series">
             <did>
-               <unittitle>Series 18: William E. Metcalf curator correspondence</unittitle>
+               <unittitle>Series 19: William E. Metcalf curator correspondence</unittitle>
                <physloc audience="internal">Vault</physloc>
                <physdesc>
                   <extent>10 cubic feet (10 boxes)</extent>
                </physdesc>
-               <unitdate normal="1954/2000">1954-2000, bulk 1982-2000</unitdate>
+               <unitdate normal="1954/2000">1954 - 2000</unitdate>
             </did>
             <arrangement>
                <p>Though some patterns can be discerned, the materials are unarranged. This disorder may have been the result of the packing and unpacking of the records during one of the
@@ -13035,8 +13134,7 @@
 						includes some files that Metcalf may have been using for research, such as the earliest materials found in these records: correspondence, notes, and photographs relating to
 						several hoards (1954-, Box 3), and letters and notes from Alexander Veglery to George Miles on Byzantine seals (1963).</p>
             </scopecontent>
-            <c level="otherlevel" otherlevel="Box" id="c_bb43fbf7a515f9138b94743d7188dd41"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_bb43fbf7a515f9138b94743d7188dd41" audience="internal">
                <did>
                   <unittitle>Box 1 of 10</unittitle>
                </did>
@@ -13151,8 +13249,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_3dce3e10db2b7f2cb7293098077ded20"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_3dce3e10db2b7f2cb7293098077ded20" audience="internal">
                <did>
                   <unittitle>Box 2 of 10</unittitle>
                </did>
@@ -13337,8 +13434,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_4da46e2fadb1208bd3be412ff35d54c4"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_4da46e2fadb1208bd3be412ff35d54c4" audience="internal">
                <did>
                   <unittitle>Box 3 of 10</unittitle>
                </did>
@@ -13498,8 +13594,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_0e53495a680d564d352cf72af2ac1966"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_0e53495a680d564d352cf72af2ac1966" audience="internal">
                <did>
                   <unittitle>Box 4 of 10</unittitle>
                </did>
@@ -13599,8 +13694,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_50a57b6af34ab5d1b183d52334afe215"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_50a57b6af34ab5d1b183d52334afe215" audience="internal">
                <did>
                   <unittitle>Box 5 of 10</unittitle>
                </did>
@@ -13870,8 +13964,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_6d4fd6a6badf9084c11ade05eb4f6b3a"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_6d4fd6a6badf9084c11ade05eb4f6b3a" audience="internal">
                <did>
                   <unittitle>Box 6 of 10</unittitle>
                </did>
@@ -14136,8 +14229,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_edc3e78b4177f06d63bf324f759b05cc"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_edc3e78b4177f06d63bf324f759b05cc" audience="internal">
                <did>
                   <unittitle>Box 7 of 10</unittitle>
                </did>
@@ -14377,8 +14469,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_541b387ae8fc97373828e96f18b39893"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_541b387ae8fc97373828e96f18b39893" audience="internal">
                <did>
                   <unittitle>Box 8 of 10</unittitle>
                </did>
@@ -14488,8 +14579,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_6a762640f203b9bdf98ce7d9d94020e5"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_6a762640f203b9bdf98ce7d9d94020e5" audience="internal">
                <did>
                   <unittitle>Box 9 of 10</unittitle>
                </did>
@@ -14549,8 +14639,7 @@
                   </did>
                </c>
             </c>
-            <c level="otherlevel" otherlevel="Box" id="c_7667cb12acde5d758d49c9cba3e2b686"
-               audience="internal">
+            <c level="otherlevel" otherlevel="Box" id="c_7667cb12acde5d758d49c9cba3e2b686" audience="internal">
                <did>
                   <unittitle>Box 10 of 10</unittitle>
                </did>
@@ -14603,12 +14692,12 @@
          </c>
          <c id="c_4b4109176e8b8f3dda899354005a85f6" level="series">
             <did>
-               <unittitle>Series 19: Miscellaneous curatorial records</unittitle>
+               <unittitle>Series 20: Miscellaneous curatorial records</unittitle>
                <physdesc>
-                  <extent>1 box</extent>
+                  <extent>2 boxes</extent>
                </physdesc>
                <physloc audience="internal">Vault</physloc>
-               <unitdate normal="1900/1940">1900-1940</unitdate>
+               <unitdate normal="1900/1940">1900 - 1940</unitdate>
             </did>
             <processinfo audience="internal">
                <p>Correspondence regarding unsolicited coins contains unaccessioned coins.</p>
@@ -14623,38 +14712,98 @@
                <persname>Gorman, Michael</persname>
             </controlaccess>
             <scopecontent>
-               <p>Various materials relating to ANS coin and other collections. Contains two handwritten inventories, one entitled “List of Pamphlets Etc. on Bottom of Case” (2 pages) and the
-						other a listing by section coins contained in a cabinet (27 pages) (circa 1900); an inventory of ANS token and store card holdings (circa 1903); a list of duplicate coins from
+               <p>Various materials relating to ANS coin and other collections, including card indexes. Contains two handwritten inventories, one entitled “List of Pamphlets Etc. on Bottom of Case” (2 pages) and the other a listing by section coins contained in a cabinet (27 pages) (circa 1900); an inventory of ANS token and store card holdings (circa 1903); a list of duplicate coins from the numismatic section of the Public Library, Museum, and Art Gallery of South Australia; photographs, a clipping, and descriptions relating to a theft of medals, including life-saving medals, from the ANS (1939) (includes a receipt and letters relating to a gift from Captain Michael Gorman, 1911-1912); and correspondence resulting from an attempt to contact people who had mailed in coins unsolicited nearly thirty years earlier (1940).						other a listing by section coins contained in a cabinet (27 pages) (circa 1900); an inventory of ANS token and store card holdings (circa 1903); a list of duplicate coins from
 						the numismatic section of the Public Library, Museum, and Art Gallery of South Australia; photographs, a clipping, and descriptions relating to a theft of medals, including
 						life-saving medals, from the ANS (1939) (includes a receipt and letters relating to a gift from Captain Michael Gorman, 1911-1912); and correspondence resulting from an attempt
 						to contact people who had mailed in coins unsolicited nearly thirty years earlier (1940).</p>
             </scopecontent>
-            <c id="c_d0f28cb0c18c04cf5c2e5b2f1b930583" level="file">
-               <did>
-                  <unittitle>Pamphlet and coin inventories, circa 1900</unittitle>
-               </did>
+            
+            
+            
+                
+            
+            
+         
+            <c id="c_4197670242a78a61ff0f0a0f516d7afe" level="otherlevel" otherlevel="Box">
+    <did>
+        <unittitle>Box 1</unittitle>
+    
+    </did>
+<c id="c_2fbc5d5df039e2b599a37bdfca7f0464" level="file">
+    <did>
+        <unittitle>Pamphlet and coin inventories, circa 1900</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_f21d5e11785d9e9a8429579099437553" level="file">
+    <did>
+        <unittitle>ANS token and store card holdings and accessions, circa 1903</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_b6f8eef669d08dbfc6d4cab049cebd13" level="file">
+    <did>
+        <unittitle>Notebook labeled ANS Ancient Coins Accession Book, no. 1, with 687 entries, circa 1905</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_d0b71b61c2e7809e7e4ca65d29529320" level="file">
+    <did>
+        <unittitle>Public Library, Museum, and Art Gallery of South Australia--Offer and list of duplicate coins</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_987176be61a8ba082a574675507fb83b" level="file">
+    <did>
+        <unittitle>Coin theft, 1939</unittitle>
+    
+    </did>
+</c>
+                    <c id="c_ac6c20370774cea2744e82b7cfe3bc0d" level="file">
+    <did>
+        <unittitle>Correspondence regarding unclaimed coins and other items, 1940</unittitle>
+    
+    </did>
+</c>
+                </c>
+            <c id="c_7c5d6fbb7eafa134146ae6767e23df28" level="otherlevel" otherlevel="Box">
+    <did>
+        <unittitle>Box 2</unittitle>
+    
+    </did><scopecontent><note><p>Card indexes in the following categories: United States Engravers and Medalists, including lists of works and occasional pieces of related ephemera and archival documentation (see for example Adam Pietz); Medal series; Award medals; Bank note engravers; Saltus inventory (of Saltus Award winner’s medals at the ANS); Sutton Hoo; French feudal sites; and French feudal—Eastern provenance.  </p></note></scopecontent>
+</c>
             </c>
-            <c id="c_61f7ca7195cbaa6e3dd5e489a23c8555" level="file">
-               <did>
-                  <unittitle>ANS token and store card holdings and accessions, ca. 1903</unittitle>
-               </did>
-            </c>
-            <c id="c_03ff8f0cecfa96f7474c9db8a6458247" level="file">
-               <did>
-                  <unittitle>Public Library, Museum, and Art Gallery of South Australia--Offer and list of duplicate coins</unittitle>
-               </did>
-            </c>
-            <c id="c_a84c42ff3f931f2add943bb4c0fe8e39" level="file">
-               <did>
-                  <unittitle>Coin theft, 1939</unittitle>
-               </did>
-            </c>
-            <c id="c_6fecbaf96d6051765c1d95742076b0e3" level="file">
-               <did>
-                  <unittitle>Correspondence regarding unclaimed coins and other items, 1940</unittitle>
-               </did>
-            </c>
-         </c>
-      </dsc>
+      <c id="c_6b71ac15ea2c4404612d6772f1a9b0b1" level="series">
+    <did>
+        <unittitle>Series 21: Elena Stolyarik miscellaneous collections manager records</unittitle>
+    <unitdate normal="2001/2011" type="inclusive">2001 - 2011</unitdate>
+    <physloc audience="internal">Vault</physloc>
+                    <physdesc/>
+                </did>
+                <controlaccess>
+                    <persname>Stolyarik, Elena</persname>
+                </controlaccess>
+                
+                <scopecontent>
+                    <p>Contains files relating to gifts, coins returned from bank storage, coins displayed at the Federal Reserve and other exhibits, and the ANS collections committee.</p>
+                </scopecontent>
+</c>
+            <c id="c_23ed31b83a52ca344f77db5ac91822de" level="series">
+    <did>
+        <unittitle>Series 22: Elena Stolyarik collections manager deaccession and accession records</unittitle>
+    <unitdate normal="2008/2018" type="inclusive">2008 - 2018</unitdate>
+    <physdesc>
+                        <extent>1 cubic foot (1 box)</extent>
+                    </physdesc>
+                    <physloc audience="internal">Vault</physloc>
+                </did>
+                <controlaccess>
+                    <persname>Stolyarik, Elena</persname>
+                </controlaccess>
+                <scopecontent>
+                    <p>Records pertaining to accessions and deaccessions of curatorial department materials, including the sales and purchase of objects. Includes items relating to the ANS collections committee and several completed American Numismatic Society Curatorial Diligence Questionnaires.</p>
+                </scopecontent>
+</c>
+        </dsc>
    </archdesc>
 </ead>

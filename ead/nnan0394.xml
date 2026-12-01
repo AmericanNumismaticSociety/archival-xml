@@ -1,0 +1,267 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0394</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Miscellaneous collections pertaining to military orders, honors, and decorations, 1774-1958</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-07-29">July 29, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Miscellaneous collections pertaining to military orders, honors, and decorations</unittitle>
+            <abstract>Various small collections pertaining to orders and decorations
+</abstract>
+            <physloc>Rare Book Room</physloc>
+            <physdesc>
+                <extent>1 cubic feet (2 boxes)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            <language langcode="fre">French</language>
+                <language langcode="ger">German</language>
+                <language langcode="ita">Italian</language>
+                <language langcode="spa">Spanish</language>
+                <language langcode="rus">Russian</language>
+            </langmaterial>
+            <origination>
+                <corpname>American Numismatic Society</corpname>
+            </origination>
+            <unitdate normal="1774/1958" type="inclusive">1774 - 1958</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Various small collections pertaining to global military orders, honors, and decorations.
+</p>
+        </scopecontent>
+        <controlaccess>
+            <persname> Forsyth, Frederic Gregory, Vicomte de Fronsac (1855-1925)</persname>
+            <persname>Risk, James Charles (1913-2005)</persname>
+            <persname>Pershing, John J., General Black Jack, (1860-1948)</persname>
+            <persname>Duckworth, John, Sir, (1748-1817)</persname>
+            <persname>Rèvoil, Pierre (1776-1842)</persname>
+            <persname>Gillingham, Harrold Edgar (1864-1954)</persname>
+            <persname>Perez, Dr. Gilbert S.</persname>
+            <corpname>New York (city) Air warden service</corpname>
+            <corpname>Royal Numismatic Society</corpname>
+            <corpname>Knights of Columbus</corpname>
+            <genreform>Posters</genreform>
+            <genreform>Newspaper clippings</genreform>
+            <genreform>Negatives (photographic)</genreform>
+            <genreform>Photographs</genreform>
+            <genreform>Illustrations</genreform>
+            <genreform>Rubbings</genreform>
+            <genreform>Manuscripts</genreform>
+            <genreform>Certificates</genreform>
+            <subject>Medal of honor--United States</subject>
+            <subject>Military order of the Purple Heart</subject>
+            <subject>Medals, war--Cambodia</subject>
+            <subject>Medals, Vietnamese</subject>
+            <subject>Medals, war--Morocco</subject>
+            <subject>Medals, war--Madagascar</subject>
+            <subject>Medals, war--Comoros</subject>
+            <subject>Medals, Tunisian</subject>
+            <subject>Medals, war--Benin</subject>
+            <subject>Medals, war--Indochina</subject>
+            <subject>Medals, war--Laos</subject>
+            <subject>Decorations, Mexican--War</subject>
+            <subject>Medals, Belgian</subject>
+            <subject>Medals, Spanish</subject>
+            <subject>Medals, French</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Frederic Gregory Forsyth, Vicomte de Fronsac (1855-1925) was born in Montreal. He is the herald marshal of the noblesse in Canada, and the founder of the United Empire Loyalist Association of Canada. He is known as an historian and has always been a British subject. He succeeded to the title of Vicomte de Fronsac in 1891. He is connected with the College of Arms, Archives Department, at Ottawa, Canada. 
+</p>
+        <p>James Charles Risk (1913-2005) grew up in Forest Hills, New York. In 1936 he graduated from Dartmouth and after graduate school at Harvard he taught at MIT. All during this time he studied and became an authority on Royal Orders and Decorations. He joined the Navy in 1940 and was soon serving in the North Atlantic on escort duty followed with participation in the invasion of Sicily. While serving he wrote his book and published it in 1943 on British Royal Orders. As the next chapter in his Navy career opens he writes the administrative  history of Mediterranean Naval Operations which in turn leads to his appointment to the Allied Commission On The Democratization Of Italy and Naval protocol officer between the Vatican and Quirinal palace. He developed a warm friendships with Pope Pious XII, King Umberto and the Duke of Wellington who would sit in the front row with him for the Garter service at Windsor. He served in Vietnam before the war and went on a hunting party with Emperor Bao Dai who publicly disrobed in front of his guests at a sumptuous dinner out in the jungle. After the war Queen Elizabeth enlisted his services to catalogue and put the nations Royal orders and decorations  back in order. They had to be found first because they had been hidden during the war in several locations. He was able to identify the orders and he knew who their recipients were. He cleaned, repaired, replaced ribbons and placed them back in order. The Queen was so impressed by his work and attention to detail that she would often visit him, even giving him a nickname. She bestowed on him the Royal Victorian Order making him the first American recipient at the time. After the war his numismatic abilities led to a 35 year career with Stacks Coin in New York City and during this time he discovered the lost Proof set of coins given to the King Of Siam by President Jackson in 1834 and wrote many books and articles about coins and medals.
+</p>
+            <p>General John J. Pershing (1860-1948) was an American army general, educator, and founder of the Pershing Rifles. He served as the commander of the American Expeditionary Forces (AEF) during World War I from 1917 to 1920. In addition to leading the AEF to victory in World War I, Pershing served as a mentor to many in the generation of generals who led the United States Army during World War II, including George C. Marshall, Dwight D. Eisenhower, Omar Bradley, Lesley J. McNair, George S. Patton, and Douglas MacArthur. 
+</p>
+            <p>Sir John Duckworth (1748-1817) was a Royal Navy officer, colonial administrator and politician who served in the Seven Years' War, American War of Independence, French Revolutionary and Napoleonic Wars and War of 1812. In addition to serving as the governor of Newfoundland, he was also a member of the British House of Commons during his semi-retirement. Duckworth, a vicar's son, achieved much in a naval career that began at the age of 11.
+</p>
+            <p>Gilbert Perez was a famed early numismatist in the Philippines. He wrote many works on Philippine numismatics, founded the Philippine Numismatic and Antiquarian Society in 1929, and served as the Technical Advisor and Acting Secretary of the Philippine Heraldry Committee. 
+</p>
+            <p>Pierre Revoil (1776-1842) was a French artist in the ‘Troubadour’ style.
+</p>
+            <p>H. E. Gillingham (1864-1954) of Germantown, Pennsylvania, was a transportation executive, collector of American antiques, and a numismatist scholar noted for publishing a series of monographs on medals of merit and decorations of honor. He was born in Hainsport, New Jersey, and attended Lauderbach Academy and Germantown Academy. He became an associate member of the American Numismatic Society in 1916, a life fellow and council member in 1918, and treasurer from 1924 to 1938. In 1931 he was awarded a Huntington Medal in recognition of his outstanding contributions to numismatic scholarship. Gillingham also served as vice president of the Historical Society of Pennsylvania and president of the Pennsylvania Federation of Historical Societies, writing articles on topics such as Philadelphia silversmiths, ship building, and early fire defenses of Philadelphia and New York City.
+</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>This is a gathering of the various piles of materials pertaining to honors and decorations left on the shelves of the ANS’s rare book room after other materials had been removed and cataloged over the years. July 2026.
+
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Miscellaneous collections pertaining to orders and decorations, 1774-1958, Archives, American Numismatic Society
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    <dsc>
+            <c id="c_9bc3536502010625d5917c14787b3848" level="otherlevel" otherlevel="Box">
+    <did>
+        <unittitle>Box 1 of 2</unittitle>
+    
+    </did>
+<c id="c_8eab005f9e95c7761b8bd664d30c7e68" level="item">
+    <did>
+        <unittitle>Folder 1-- Contains two letters from Vicomte de Fronsac from the College of Arms in Ottawa, Canada, to the American Numismatic Society about a Dorchester medal he shipped, 1920; a typed response from the ANS and a typed history and fact sheet about the Dorchester medal; two typed lists of war medals issued during the reign of Edward VII, with handwritten annotations; and a typed list of naval and military medals in the ANS cabinet that were struck during the reign of Queen Victoria, with handwritten annotations. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_8c5feb71193f673489f8a0968dcb0da3" level="item">
+    <did>
+        <unittitle>Folder 2-- Contains a poster of service insignia for the Civilian Defense, 1943; the outer cover of the November 21, 1943, issue of This Week Magazine from the New York Herald Tribune showcasing the new merchant seamen insignia for war duty; the front cover of the December 16, 1944, issue of Liberty depicting the United States Medal of Honor; a memorandum from John Morris, commander of the New York City Air Warden Service requiring familiarity of authorized insignia entitling bearers to move during air raids and a list of insignia for New York City protection forces, service corps, and auxiliary groups, 1942; a newspaper article clipping from the Nov 14, 1943, issue of the New York Times Magazine about infantry badges; an article from the Feb 25, 1945, issue of the Russian Voice/Daily (Russky Golos) showcasing orders and medals of the U.S.S.R.; four pages from the Philadelphia Inquirer’s ‘Picture Parade’ section showing decorations and service ribbons of the United States army, navy, marines, and merchant marines, Feb-Mar 1945; a June 1943 New York Times article about the Soviet Order of War for the Fatherland medal; a 1942 Hartford Times article about the George Merrow ancient coin collection on display at the Connecticut Historical Society; two 1943 New York Times articles about the Soviet army adopting ribbons to replace medals on active combat uniforms and the amounts awarded; an unidentified excerpt about Soviet Orders; a 1943 Popular Science segment on U.S. war medals; a collection of cut-out articles about British medals and honors bestowed upon high ranking U.S. officers after the Africa campaigns and one about a medal awarded to Hermann Goring; a cartoon depicting youth awarding distinguished service crosses; a typed page of Navy orders ALNAV 239 and 146; a handwritten note says ‘these are the Navy orders affecting the so-called “convoy medal” you were referring to’; a Life magazine article about medals awarded for bravery and a list of those receiving honors and battle flag manufacturing, 1942; a Time magazine article about the latest U.S. military decorations, 1942; August 1943 issues of the Sunday News showcasing U.S. Naval (2 copies) and Army medals and an image of workers sewing ribbons on Purple Heart medals; a Sunday Mirror article about Purple Heart awards to wounded soldiers and a full-page image of a boy wearing the medal of honor, 1943; a handwritten version of the oath sworn by initiates to the Knights of Columbus and a Catholic priest’s oath about harboring heretics; correspondence to Dr. De Greve of the Netherland Information Bureau, 1943; correspondence to H. E. Gillingham of the ANS from the Netherlands Embassy, 1944; correspondence from the Netherlands Information Bureau to Sawyer Mosser at the ANS detailing Dutch war medals, 1944; a postcard showing decorations being given to French officers, among whom is Charles Florange, 1919; a hand-drawn image of the Bulgarian Order of the Civil Heart medal; 2 photos of the front and back of the Brazilian war medal ‘Sangue Do Brasil’, 1945; and an illustration of Romanian war orders and decorations; a collection of images of fine bronze medals and badges of the U. S. Forces. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_08d41cc5c4805b8824e072404aca0be1" level="item">
+    <did>
+        <unittitle>Folder 3--  Letter from Spink and Son regarding a medal collection for the National American Allied Bazaar lent to the League of the Allies, 1917, and a thirty-one page inventory list of the collection of British naval and military orders of knighthood, decorations and medals, granted for war services and life saving from 1782 to the great war, 1914-16, list typed in 1916. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_10ce0a43421db42af240c2874b6989f4" level="item">
+    <did>
+        <unittitle>Folder 4-- Sixteen photographs of the decorations of the Earl and Lady of Athlone, 1944.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_4f406d83504805ee1e01c2581158b28b" level="item">
+    <did>
+        <unittitle>Folder 5-- Contains H. E. Gillingham miscellaneous photographs of Asian decorations. Includes Cambodian medal of Sisowath, Cambodian ‘Monisaraphon’ medal, Cambodian royal order of Cambodia and certificate, Cambodian royal medal of Sowathara, a plaque of honor from the Annam empire (Vietnam), Annam order of Kim-Khank (several photos, a certificate, and drawing), multiple photos of the Annam medal of the order of Kim-Boi (Tien tiers), two photos of the Moroccan Sharifian order of military merit, Moroccan order of Ouissam Alaouite, Madagascar order of Ranavanola, Madagascar medal of merit, Madagascar order of merit of Radama II, Annam imperial order of the dragon, Comoros nation Royal order of the star of Anjouan and order of the star, Comoros nation order of the Sultan, Tunisian Nichan Iftikhar (order of glory) 4th and 5th class and its certificate, Tadjourhi order of Nichan El-Anouar, two photos of Dahomey (Benin) order of the black star, Lao order of the million elephants and the white parasol, the order of merit of Indochina (Chuong My), and a picture of the King of Luang Prabang.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_0917b0b9be62ccad490de80cf5576ce1" level="item">
+    <did>
+        <unittitle>Folder 6-- Contains a typed letter from C. S. Gifford about orders and decorations; typed descriptions of the myth of St. George and an article about war medals; a collection of various medal rubbings, ‘giffographs’, and sketches; a U. S. Naval order establishing the Dominican Campaign Badge; a handwritten note about the medal of the friendly sons of St. Patrick; a letter thanking allied soldiers for fighting for Italy, 1918; and a list of the fellows of the Royal Numismatic Society. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_2e1622bb5493a9d649d63b4d1b2a933a" level="item">
+    <did>
+        <unittitle>Folder 7-- Photograph and negative of the Mexican order of Guadalupe and photos and negatives of the Mexican cross of the Guera de Independencia, 1831.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_8f6ce62b667a3b4fc7f4aaa3967b51ea" level="item">
+    <did>
+        <unittitle>Folder 8-- Letter from Lloyd’s of London to ANS about the Nelson Collar of the Order of the Bath, a description of the Order, and a photograph, 1958. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_73b3f2e83106f18d0abf2e36b12d16d0" level="item">
+    <did>
+        <unittitle>Folder 9-- Photographs of Vietnamese war medals: State of Vietnam War cross, National order of Vietnam officer’s badge, commander’s badge, star medal, and grand cross. Also contains a typed memo from ‘JCR’ about exchanging photos. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_8906c716899edc087b5f85d7813ec156" level="item">
+    <did>
+        <unittitle>Folder 10-- Various cut-out photographs and plates of medals and decorations from around the world and a poster of medals in color from Butterick magazines. Also includes a typed description of the U. S. medal of honor attached to a photograph of the same. Medals identified are French, Belgian, English, and Russian war crosses. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_6ef23df433d2713b5b17b631e048ae1c" level="item">
+    <did>
+        <unittitle>Folder 11-- Four cardstock panels with cut-out images of medals and handwritten descriptions. Includes U. S. Navy congressional medal of honor and distinguished service medal. Also contains loose photographs of the medals. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_a423a037baad903cd34e80956b41f16f" level="item">
+    <did>
+        <unittitle>Folder 12-- Twelve photographs of ‘lesser George medals’ from the Royal collection at Windsor castle. </unittitle>
+    
+    </did>
+</c>
+            </c>
+        <c id="c_f2e99a8ca3082691057865ddc66d7e24" level="otherlevel" otherlevel="Box">
+    <did>
+        <unittitle>Box 2 of 2</unittitle>
+    
+    </did>
+<c id="c_db1e93893dcbe579289810a773319a1c" level="item">
+    <did>
+        <unittitle>Folder 1-- Contains the statutes of the equestrian order of San Marino, St. Agatha, medals of military and civil valor, and merit of the most serene republic, 1932; and handwritten and typed images, history, and descriptions of the order of Stanislas-Xavier, medal of peace, medal of hope, and a French order as designed by Pierre Revoil.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_7923d27cd3610ecb30b583c0c4471b04" level="item">
+    <did>
+        <unittitle>Folder 2-- Contains official state blueprints and mock-ups of medals and seals for the Philippine Heraldry Committee, 1947-8, donated to ANS by Gilbert Perez, technical advisor and acting secretary of the PHC. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_10d5fd0f5de9e4a07b248d0798defaaa" level="item">
+    <did>
+        <unittitle>Folder 3-- Contains photostatic copies of descriptions of Soviet and German war decorations. Includes excerpts from a British war office publication from 1944 discussing Soviet decorations, a Soviet publication describing all Soviet decorations up until 1940, a German serial on “loose-leaf n.b?”, and a coin collector’s guide to Russian bronze coins from 1700-1725 during the reign of Peter I by A. Ilyina, 1918. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_17c73ec51d94a5ab12e103550cccdd3c" level="item">
+    <did>
+        <unittitle>Folder 4--  Contains a Frank Partridge &amp; Sons typed description of the Most Noble Order of the Garter medals and corresponding photographs; a photograph of the U.S. Navy’s Antarctic Expedition Medal (1939-1941) and correspondence between ANS and the Navy Department about the medal; a photograph of Lord Nelson’s insignia of the Order of St. Ferdinand; an unlabeled photograph of a star medal; photos of the obverse and reverse of the City of New York Medal of Valor awarded to Capt. Giles Stedman, 1933; colorized images of decorations from Siamese (Thai) orders without descriptions; and eight copies of a colored plate of nine American service decorations photographed by staff members for ‘the Coronet’ for appearance in that periodical. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_1cea20fdd7f28713399f803030ffea43" level="item">
+    <did>
+        <unittitle>Folder 5-- Photographs of the medals awarded to General Pershing over the course of his military career. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_6090a3922e6f480b0ea785fa17a3ae76" level="item">
+    <did>
+        <unittitle>Folder 6-- Contains cut-out photographs of global military decorations mounted on card stock likely for a catalog spread; cut up plates of medals and decorations; unlabeled photographs of global military decorations; three copies of a typed write-up on the Prussian Iron Cross sent to various publications; negatives of an unidentified medal; two illustrations of unidentified medals; a photograph of a painting of Sir John Duckworth wearing the flag officer’s medal for the Battle of St. Domingo; and a photograph of an unidentified soldier in parade dress. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_5c0fe190af18727f97ea9b479a19b522" level="item">
+    <did>
+        <unittitle>Folder 7-- Contains photographs of Lt. Commander James Charles Risk; three copies of a Roman newspaper discussing Risk’s awarded medals; a confirmation of Risk’s baptism; a copy of the award of the Order of the Constantinian Religion of St. George Under the Reign of St Basil awarded to Guisseppe (Joseph) Carlo (Charles) Risk; official typed letters awarding Risk the Order of the Crown of Italy and the Order of Sts Lazarus and Maurice; the original certificate awarding Risk the Order of the Crown of Italy; and the original certificate awarding Risk the Order of Sts Lazarus and Maurice. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_00a197063b6fae2f9f58ecddca164d0c" level="item">
+    <did>
+        <unittitle>Folder 8-- Contains a typed copy in Italian of the statutes for the Colonial Order of the Star of Italy; a typed copy in Italian of the history of the Military Order of Savoy; a copy of the history and merits of the Lateran Cross; an original printing of the establishment of the Order of the Crown of Italy, 1868; two copies of a typed brief on the Order of the Crown of Italy and the Order of Sts Lazarus and Maurice; stationery from Il Ministro Della Real Casa; and a handwritten and typed manuscript on the history of the Italian orders of Saints Lazarus and Maurice. </unittitle>
+    
+    </did>
+</c>
+                <c id="c_947315c78c7f124f49ae3eab462baa97" level="item">
+    <did>
+        <unittitle>Folder 9-- Contains an H. D. Hauermeyer medal collection photograph; colored plates for Hazelton’s Imperial Russian Orders; a cardboard-mounted plate of unidentified medals; a poster identifying Chinese decorations awarded to the U. S. Army in China; a printout from the United States Maritime Commission identifying merchant marine insignia and honor awards; an illustrated guide to the Order of Savoy Aosta Cavalry Regiment orders, hierarchy, battles fought, history, and officers from 1774-1934; a copy of the official statutes of the Military Order of Savoy; official forms and templates of the Order of Saints Lazarus and Maurice and other Italian military decorations; a large folio with official templates of certificates for the Royal Orders of Savoy; and the official certificates of honor for James Charles Risk. </unittitle>
+    
+    </did>
+</c>
+            </c>
+        </dsc>
+    </archdesc>
+</ead>

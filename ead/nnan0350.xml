@@ -1,0 +1,86 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0350</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Records of the Association of Ex-members of Company L, 2nd regiment, 1911-1918.</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-02-25">February 25, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user Philip Quinn-Simmons.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Records of the Association of Ex-members of Company L, 2nd regiment.</unittitle>
+            <abstract>Minutes, correspondence, and other records of Company L, 2nd Regiment, Massachusetts Volunteer Militia (Greenfield Light Infantry)
+</abstract>
+            <physloc>Archives Pamphlet--Box 17, Folder 9-10</physloc>
+            <physdesc>
+                <extent>2 folders</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>Association of Ex-Members of Company L, 2nd Regiment.</corpname>
+            </origination>
+            <unitdate normal="1911/1918" type="inclusive">1911 - 1918</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Notes</head>
+            <p>Contains a journal of meeting minutes, member lists, and correspondence between Thomas L. Comstock and various individuals concerning the formation and activities of the Association of Ex-Members of Company L, 2nd Regiment. Also includes handwritten receipts, tallies, and fee records for the club; a program for a concert sponsored by the club; handwritten and typescript versions of the club’s constitution; and Thomas L. Comstock’s handwritten notes.</p>
+        </scopecontent>
+        <controlaccess>
+            <subject>Membership</subject>
+            <corpname>Greenfield Light Infantry (Mass.)</corpname>
+            <persname>Thomas L. Comstock</persname>
+            <corpname>Company L, 2nd Regiment, Massachusetts Volunteer Militia</corpname>
+            <subject>Greenfield, Massachusetts</subject>
+            <genreform>Notes</genreform>
+            <genreform>Ledgers</genreform>
+            
+            <genreform>Correspondence</genreform>
+        <genreform>Minutes</genreform></controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Company L, 2nd Regiment, Massachusetts Volunteer Militia (Greenfield Light Infantry)
+was organized November 21, 1887. The company disbanded in 1910.
+</p>
+        <p>Thomas L. Comstock served Company L, 2nd Regiment, Massachusetts Volunteer Militia as first and second lieutenant. He was the secretary for its association of ex-members, formed in 1911. 
+</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Discovered uncataloged in the ANS Rare Book Room. Relationship to numismatics, if any, is unknown. 
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Records of the Association of Ex-members of Company L, 2nd regiment, 1911-1918, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

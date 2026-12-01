@@ -1,0 +1,82 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0374</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Francois Guizot documents about orders of merit awarded him, 1813-1874</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-05-27">May 27, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Francois Guizot documents about orders of merit awarded him</unittitle>
+            <abstract>Photographs of documents pertaining to distinctions of Francois Guizot.
+</abstract>
+            <physloc>Archives Pamphlet--Box 19, Folder 8</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="dut">Dutch</language>
+            <language langcode="fre">French</language>
+                <language langcode="spa">Spanish</language>
+            </langmaterial>
+            <origination>
+                <persname audience="internal">Unknown</persname>
+            </origination>
+            <unitdate normal="1813/1874" type="inclusive">1813 - 1874</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <persname>Guizot, Francois Guillaume (1787-1874)</persname>
+            <corpname>Légion d'honneur (France)</corpname>
+            <corpname>Order of the golden fleece</corpname>
+            <corpname>Elefantordenen</corpname>
+            <genreform>Photocopies</genreform>
+            <genreform>Correspondence</genreform>
+            <genreform>Legal documents</genreform>
+        <genreform>Photographs</genreform></controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains photographs of correspondence and official letters surrounding orders of merit received by Francois Guillaume Guizot from 1813 to 1844. Includes a letter to “mon bon cousin” (Guizot) from “votre bonne cousine” Elizabeth, 1844; letters from the Grand Chancellery of the French Order of the Legion of Honor recognizing receipt of the Spanish Order of the Golden Fleece (Toision D’Or) in 1844; correspondence between Grand Chancellor Gerard and the Spanish ambassador requesting official papers for Guizot; official letters of recognition of Guizot’s induction into the Toison D’Or (Toison De Oro), 1844; printed official statements by Pope Clement XIV establishing that knights with the distinction of the Toison De Oro can receive other distinctions, 1774; a letter from Guillaume Guizot to the French Minister of Foreign Affairs, Louis Decazes about his father’s (Francois) distinctions, 1874; an official letter honoring Guizot with the Order of the Elephant, 1846; Letter from the French Legion of Honor recognizing Guizot’s induction into the Order of the Elephant, 1847; a letter from F. Guizot to the King of Denmark thanking him for the distinction; a certificate claiming F. Guizot a member of the Legion of Honor, 1814; a letter from the Legion of Honor Chancellery recognizing Guizot’s membership in the Legion of Honor, 1818; a letter recognizing Guizot’s distinction of Commander of the Legion of Honor, 1833; and a letter recognizing Guizot’s distinction of Grand Master of the Legion of Honor, 1835. 
+
+</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Francois Guillaume Guizot (1787-1874) was a French historian, orator, and statesman. He was Minister of Education 1832–37, ambassador to London 1840, Foreign Minister 1840–1847, and finally Prime Minister of France from September 19, 1847, to February 23, 1848.
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Francois Guizot documents about orders of merit awarded him, 1813-1874, Archives, American Numismatic Society
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

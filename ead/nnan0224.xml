@@ -1,0 +1,76 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0224</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>W. B. Dickinson letter to John Hampden, 1846</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-06-20">June 20, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>W. B. Dickinson letter to John Hampden</unittitle>
+            <abstract>A letter to John Hampdeu from W. B. Dickinson, 1846, concerning numismatic publications.</abstract>
+            <physloc>Archives Pamphlet--Box 4, Folder 14</physloc>
+            <physdesc>
+                <extent>1 letter (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Dickinson, William Binley, 1789-1870</persname>
+            </origination>
+            <unitdate normal="1846-11-18" type="inclusive">November 18, 1846</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A letter to John Hampden from W. B. Dickinson, dated November 18, 1846. Dickinson thanks Hampdeu for the loan of a book by Arbuthnot and for the return of two issues of the Numismatic Chronicle. Inside the letter is a slip of paper in different handwriting describing a book for sale; it does not appear to be related to the letter.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname>Dickinson, William Binley, 1789-1870</persname>
+            <persname>Hampden, John, 1798-1860</persname>
+            <subject>Numismatic literature</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>William Binley Dickinson (1789-1870) was an English surgeon who served as mayor of Macclesfield. He was a founding member of the Numismatic Society of London and published several pieces in the Numismatic Chronicle.</p>
+        <p>John Hampden (1798-1860) was an amateur classicist, coin collector, and member of the Numismatic Society of London.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>This letter was pulled from a box labelled "J Schulman" along with several other assorted letters.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>W. B. Dickinson letter to John Hampden, 1846, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

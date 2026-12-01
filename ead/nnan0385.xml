@@ -1,0 +1,78 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0385</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Newspaper clipping scrapbook, 1891</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-06-22">June 22, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Newspaper clipping scrapbook</unittitle>
+            <abstract>Newspaper clipping scrapbook
+</abstract>
+            <physloc>Rare Book Room--Scrapbooks</physloc>
+            <physdesc>
+                <extent>1 scrapbook</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname audience="internal">Unidentified</corpname>
+            </origination>
+            <unitdate normal="1891" type="inclusive">1891</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Scrapbook containing newspaper clippings on a variety of topics from the New York Herald. Articles cut and pasted inside the ledger book (ledger cover says 1886) document social, religious, and political events in New York, the United States, and the world throughout 1891. Includes one article from the New York Sun from 1833. There is no obvious connection to numismatics except that the American Numismatic Association was founded in 1891, but this may be purely coincidental. 
+</p>
+        </scopecontent>
+        <controlaccess>
+            
+            <subject>History--United States--State and Local--New York</subject>
+            <subject>History--World--Europe</subject>
+        <genreform>Scrapbooks</genreform><genreform>Clippings (Information artifacts)</genreform></controlaccess>
+        <bioghist>
+            
+            
+        </bioghist>
+        <acqinfo>
+            <head>Provenance</head>
+            <p>ANS bookplate inside front cover says ‘From Hillel Kaslove November 1961.’ 
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Newspaper clipping scrapbook, 1891, Archives, American Numismatic Society.
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

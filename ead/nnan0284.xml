@@ -1,0 +1,88 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0284</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Netherlands Information Bureau photographs sent to the American Numismatic Society, August 24, 1943</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="1943-08-24">August 24, 1943</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user Zachary Doe.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Netherlands Information Bureau photographs sent to the American Numismatic Society</unittitle>
+            <abstract>Six photographs of occupational currency sent by the Netherlands Information Bureau to the American Numismatic Society, a cover letter indicating their identification numbers, as well as correspondence related to the request for photographs.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 11, Folder 6</physloc>
+            <physdesc>
+                <extent>6 photographs and 6 leafs of correspondence</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname authfilenumber="n84184655" source="lcnaf">Netherlands Information Bureau (New York, N.Y.)</corpname>
+            </origination>
+            <unitdate normal="1943-08-24" type="inclusive">August 24, 1943</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform authfilenumber="gf2017027249" source="lcgft">Photographs</genreform>
+            <subject authfilenumber="sh85097630" source="lcsh">Paper money</subject>
+            
+            <corpname authfilenumber="n84184655" source="lcnaf">Netherlands Information Bureau (New York, N.Y.)</corpname>
+            
+            <subject authfilenumber="sh85093832" source="">Occupation currency, Japanese</subject>
+            <subject>Occupation currency, German</subject>
+            <corpname authfilenumber="no2017014316" source="lcnaf">American Numismatic Society (1907- )</corpname>
+        <subject>Dutch East Indies</subject>
+            <subject>Netherlands</subject>
+            <genreform>Correspondence</genreform>
+            <persname>Mosser, Sawyer McArthur 1905-1975</persname>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Six photographs of coins and paper currency issued under occupation by Germany and Japan, by both the occupying authorities and the resistance, used or carefully hidden in the Netherlands or the East Indies during World War II. Each has notes about the currency on the reverse along with stamps indicating rights and reproduction terms. Included is a cover letter addressed to the American Numismatic Society, dated August 24, 1943, which lists identification numbers for the photographs. There is also correspondence related to the earlier request for photographs, including background information, dated August 11, 1943; August 16, 1943; and August 25, 1943. Three of the letters are on Netherlands Information Bureau Photo and Film Division letterhead. The fourth letter is not on letterhead but sent from a librarian at the American Numismatic Society. An envelope addressed to Sawyer McArther Mosser, librarian of the ANS, is also included.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical and Historical Notes</head>
+            <p>Netherlands Information Bureau is the official information service of the Dutch government. 
+</p>
+        <p>Sawyer McArther Mosser (1905-1975) started as an assistant librarian at the American Numismatic Society and eventually became its executive director.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>No provenance information on file.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No custodial information on file.</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Netherlands Information Bureau photographs sent to the American Numismatic Society, August 24, 1943, Archives, American Numismatic Society</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

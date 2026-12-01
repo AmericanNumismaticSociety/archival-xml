@@ -1,0 +1,76 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0314</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Thomas Elder letters and other materials sent to Joseph N. T. Levick, 1907</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-09-18">September 18, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Thomas Elder letters and other materials sent to Joseph N. T. Levick</unittitle>
+            <abstract>Correspondence and other materials sent by Thomas Elder to Joseph N. T. Levick concerning an auction held in 1907.</abstract>
+            <physloc>Archives Pamphlet--Box 14, Folder 16</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Elder, Thomas L. (Thomas Lindsey), 1874-1948</persname>
+            </origination>
+            <unitdate normal="1907" type="inclusive">1907</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope Note</head>
+            <p>Contains two letters and a postcard written by Thomas Elder and sent to Joseph N. T. Levick concerning Elder’s sale of Levick’s coins and medals in an auction held on October 14 and 15, 1907. A priced copy of the catalog is included. In the letters, Elder, who refers to Levick as “Uncle Joe,” “Friend Levick,” and “college chum” (?), discusses his strategy of spreading Levick’s material over multiple sales and addresses rumors about his commission rates, blaming prominent numismatic figures D. P. (Daniel Parish?) and Lymon Low for spreading lies about them. He also remarks on the positive results of the sale. Separate lists provide itemized tallies of the proceeds. Also present is an issue of the Metropolitan Philatelist (v.25, no.21, October 12, 1907), with an article about collecting “plate numbers” highlighted.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform>Correspondence</genreform>
+            <persname>Levick, Joseph N. T. (Joseph Napoleon Tricot), 1828-1908</persname>
+            <genreform>Auction catalogs</genreform>
+            <genreform>Magazines (Periodicals)</genreform>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Coin dealer Thomas L. Elder (1874-1948) was born in Dayton, Pennsylvania, and attended the Park Institute (Allegheny) and Beaver College (Beaver), eventually working as a court stenographer and telegrapher.</p>
+        <p>Joseph N. T. Levick was originally from Philadelphia and a member of that city's and the nation's first numismatic club — the Philadelphia Numismatic Society. Levick served briefly in the U.S. Army during the Civil War, eventually rising to the rank of captain. By 1864, Levick had moved to New York City, where he worked as a banker. That same year, Levick helped to form the New York Numismatic Society. Within a year, however, that organization merged with the American Numismatic Society to form the American Numismatic and Archeological Society. Levick continued as a member of the combined organization. In March 1866 he proposed the first numismatic journal in the United States — the American Journal of Numismatics — and served as its first editor. Publication of the AJN began in May 1866. In addition, Levick also served the ANS as its treasurer, a position he held from 1867 to 1875. Levick sold his collection of tokens, which included more than 20,000 pieces, in 1884. He died on September 7, 1908.</p>
+        </bioghist>
+        <acqinfo>
+            <head>Provenance</head>
+            <p>The letters and other materials were found in the catalog, which was shelved with other auctions in the ANS library.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Thomas Elder letters and other materials sent to Joseph N. T. Levick, 1907, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

@@ -1,0 +1,76 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0339</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Roger Boye photographs of coins, paper money, tokens, and medals, 1974-1994</titleproper>
+                <author>David Hill</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-01-14">January 14, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Roger Boye photographs of coins, paper money, tokens, and medals</unittitle>
+            <abstract>Photographs of coins, paper money, tokens and medals accumulated by numismatic writer and journalist Roger Boye over 20 years. </abstract>
+            <physloc>Rare Book Room</physloc>
+            <physdesc>
+                <extent>0.5 cubic feet</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Boye, Roger</persname>
+            </origination>
+            <unitdate normal="1974/1994" type="inclusive">1974 - 1994</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <subject>Coins, American</subject>
+            <subject>Coins, World</subject>
+            <subject>Paper money</subject>
+            <subject>Tokens</subject>
+            <subject>Medals</subject>
+            <genreform authfilenumber="gf2017027249" source="lcgft">Photographs</genreform>
+            <genreform authfilenumber="gf2014026153" source="lcgft">Press releases</genreform>
+            <genreform>Correspondence</genreform>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Photographs of coins, paper money, tokens, and medals accumulated over 20 years by numismatic writer Roger Boye. Included are pictures of U.S. coins, foreign and ancient coins, medals and tokens, as well as paper money, along with related descriptions, press releases, and correspondence.  </p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Roger Boye (1948-) was assistant dean and director of undergraduate studies at Northwestern University’s Medill School for nearly twenty years and a Northwestern professor for nearly 40 years. He wrote a coin column for the Chicago Tribune from 1974 to 1980 and numismatic articles for the Encyclopedia Britannica Book of the Year from 1983 to 1999. </p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Roger Boye photographs of coins, paper money, tokens, and medals, 1974-1994, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

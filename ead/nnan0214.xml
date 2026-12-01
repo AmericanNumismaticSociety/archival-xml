@@ -1,0 +1,79 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0214</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Matthew Boulton letter to Matthew Robinson Boulton, 1792</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-06-06">June 6, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Matthew Boulton letter to Matthew Robinson Boulton</unittitle>
+            <abstract>A letter from Matthew Boulton to his son concerning his steam engine business and the production of medals to meet demand.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 3, Folder 34</physloc>
+            <physdesc>
+                <extent>1 letter (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="32778696" source="viaf">Boulton, Matthew, 1728-1809</persname>
+            </origination>
+            <unitdate normal="1792-01-24" type="inclusive">January 24, 1792</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A letter from Matthew Boulton to his son Matthew Robinson Boulton, dated January 24, 1792. Boulton mentions a trip with James Watt to inspect a steam engine installed at a mill in Brentford. Boulton also discusses the great demand from Paris for his current series of medals and instructs his mint to increase production and avoid delays.</p>
+        </scopecontent>
+        <controlaccess>
+            <persname authfilenumber="32778696" source="viaf">Boulton, Matthew, 1728-1809</persname>
+            <persname>Boulton, Matthew Robinson, 1770-1842</persname>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <subject>Striking medals</subject>
+            <subject>Medals, French</subject>
+            <subject>Medals, British</subject>
+            <subject authfilenumber="sh85127673" source="">Steam-engines</subject>
+            <persname authfilenumber="22269445" source="viaf">Watt, James, 1736-1819.</persname>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Matthew Boulton (1728-1809) was an English businessman and engineer. He partnered with James Watt to take Watt’s little-used patent for a steam engine and make it economically viable. Boulton established the Soho Mint to produce merchant tokens and later official British coinage.</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Purchased November 21, 1964, from Maury A. Bromsen.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Matthew Boulton letter to Matthew Robinson Boulton, 1792, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

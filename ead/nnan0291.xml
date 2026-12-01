@@ -1,0 +1,73 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0291</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Inventory of French coins and jetons, possibly early 20th century</titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-01">May 1, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Inventory of French coins and jetons</unittitle>
+            <abstract>A handwritten inventory of a collection of French coins and jetons by an unknown collector</abstract>
+            <physloc>Archives Pamphlet 12</physloc>
+            <physdesc>
+                <extent>0.08 cubic feet (1 volume)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Unknown</persname>
+            </origination>
+            <unitdate type="inclusive" normal="1920">1920</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Notebook</genreform>
+            <subject>Coins--France</subject>
+            <subject>Normandy (France)--History</subject>
+            <subject>Numismatics--France</subject>
+        <genreform>Inventories</genreform>
+        </controlaccess>
+        <scopecontent>
+            <p>A ledger containing a handwritten inventory of a collection of French coins and jetons by an unknown collector. The documented coins and jetons are all from the French province of Normandie, with many of them from Rouen, and date from between the fourteenth and the eighteenth centuries. The metal content is listed indicating whether the coins and jetons are silver or copper. </p>
+            <head>Scope and Content Note</head>
+        </scopecontent>
+        <bioghist>
+            <head>Historical Note</head>
+            <p>In 1315, King Louis X helped to integrate Normandy into the Kingdom of France by granting the Norman Charter, which limited the sovereign’s control of the province. In the later middle ages and early-modern period, Rouen, the capital of Normandy, maintained some independence from France. Although in practice, the Duchy of Normandy was often granted to the king’s family members, it sometimes served as a basis for rebellion against French power as well, inspiring the French king to abolish the duchy entirely in 1469. In the 18th and 19th centuries, the Normans reacted little to political upheavals in France but accepted the sweeping historical changes in the regime. </p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Inventory of French coins and jetons, possibly early 20th century, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Terms governing access Collection open to all researchers.</p>
+        </userestrict>
+    </archdesc>
+</ead>

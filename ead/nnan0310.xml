@@ -1,0 +1,75 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0310</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Correspondence between Sydney P. Noe and Samuel Fales regarding counterfeit coins salvaged from the wreck of H.M.S. Winchester, 1941</titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-15">May 15, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Correspondence between Sydney P. Noe and Samuel Fales regarding counterfeit coins salvaged from the wreck of H.M.S. Winchester</unittitle>
+            <abstract>Correspondence between Sydney P. Noe and Samuel Fales regarding counterfeit coins salvaged from the wreck of H.M.S. Winchester.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 14, Folder 11</physloc>
+            <physdesc>
+                <extent>5 pages and envelope</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Fales, Samuel</persname>
+                
+            </origination>
+            <unitdate normal="1941" type="inclusive">1941</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <subject>Coins, shipwrecks</subject>
+            <subject>Counterfeit coins</subject>
+            <subject>H.M.S. Winchester</subject>
+            <genreform>Correspondence</genreform>
+        <persname>Noe, Sydney P. </persname>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Includes correspondence between ANS librarian Sydney P. Noe and Samuel Fales regarding coins that turned out to be forgeries, salvaged from the wreck of the H.M.S. Winchester. Among them was a coin possibly made from a half-penny of Charles II of England struck for Ireland. Also includes a Barney Bluestone auction envelope addressed to Frederick S. Knobloch. </p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Samuel Fales lived in Jacksonville, Florida. His letterhead indicates that he held an office at a tropical handcrafts company called South Seas, Ltd. </p>
+        <p>Sydney P. Noe was a librarian at the American Numismatic Society from 1915 to 1938. He succeeded Howland Wood as curator in 1938 and also served as secretary for the ANS from 1917 until 1947, when he was named chief curator. He was the first person to hold that position.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Correspondence between Sydney P. Noe and Samuel Fales regarding counterfeit coins salvaged from the wreck of H.M.S. Winchester, 1941, Archives, American Numismatic Society. </p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

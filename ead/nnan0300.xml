@@ -1,0 +1,72 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0300</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Moritz Wormser telegram, May 22, 1936</titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-07">May 7, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Moritz Wormser telegram</unittitle>
+            <abstract>A telegram (May 22, 1936) from Moritz Wormser to Nomisma Amsterdam noting lots he was interested in in an upcoming sale.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 14, Folder 14</physloc>
+            <physdesc>
+                <extent>1 telegram</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Wormser, Moritz</persname>
+            </origination>
+            <unitdate normal="1935-05-22" type="inclusive">May 22, 1935</unitdate>
+            
+        </did>
+        <controlaccess>
+            <genreform>Correspondence</genreform>
+            <subject>Numismatic auctions</subject>
+        
+        <subject>Coins -- Collectors and collecting</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>An RCA Radiogram telegram sent by Moritz Wormser to Nomisma Amsterdam, May 22, 1936, indicating an interest in coin lots 106, 107, 317, 318, 323, and 326 in a Glendining sale scheduled for May 27, 1936. The buyer is instructed to use “judgement within reason.” Wormser’s address (95 Fifth Avenue, New York City) is included. The back of the telegram contains detailed information about RCA’s offices and services.</p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Moritz Wormser (1878-1940) was born in Germany and subsequently moved to the United States where he became a coin dealer. He was a fellow of the American Numismatic Society, treasurer of the New York Numismatic Club, and president of the American Numismatic Association. He was chairman of the ANA coin purchasing committee, and made arrangements with the Smithsonian for storage and loaning coins belonging to ANA. After his death, ANA specimens at the Smithsonian are referred to now as the “Moritz Wormser Memorial Exhibit of the ANA” later renamed the “Moritz Wormser Memorial Collection,” which contains 3600 coins, medals, and paper money from ancient to modern times. In 1970 he was elected to the ANA numismatic hall of fame. He has a presidential medal designed by J. M. Swanson. </p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Moritz Wormser telegram, May 22, 1936, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

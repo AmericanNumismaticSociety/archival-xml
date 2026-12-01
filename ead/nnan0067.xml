@@ -1,18 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd"
-     id="nnan0067">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd" id="nnan0067">
    <eadheader>
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0067</eadid>
       <filedesc>
          <titlestmt>
-            <titleproper>Guido Kisch papers, 1937-1960, 1973-1981</titleproper>
+            <titleproper>Guido Kisch papers, 1937-1960, 1973-1981, 1991</titleproper>
             <author>David Hill</author>
          </titlestmt>
          <publicationstmt>
             <publisher>ANS Archives</publisher>
-            <date normal="2011">©2011</date>
+            <date normal="2011">2011</date>
             <address>
                <addressline>American Numismatic Society Archives</addressline>
                <addressline>75 Varick Street, 11th floor</addressline>
@@ -29,7 +25,7 @@
       <did>
          <head>Descriptive Summary</head>
          <unittitle>Guido Kisch papers</unittitle>
-         <abstract>Correspondence, invoices, and coin lists relating to Kisch’s collecting and research interest in law and the legal profession.</abstract>
+         <abstract>Correspondence, invoices, coin lists, published items, and photographs relating to Kisch’s collecting and research interest in law and the legal profession.</abstract>
          <physloc audience="internal">ANS Rare Book Room</physloc>
          <langmaterial>
             <language langcode="eng">English</language>
@@ -37,7 +33,7 @@
          <origination>
             <persname authfilenumber="http://numismatics.org/authority/kisch" role="xeac:entity">Kisch, Guido, 1889-1985</persname>
          </origination>
-         <unitdate normal="1937/1981" type="inclusive">1937-1960, 1973-1981</unitdate>
+         <unitdate normal="1937/1999" type="inclusive">1937 - 1999</unitdate>
          <repository>American Numismatic Society</repository>
          <physdesc>
             <extent>0.7 cubic feet (2 boxes)</extent>
@@ -46,34 +42,22 @@
             <daodesc>
                <p>An invoice sent to Kisch by Etienne Bourgey, Paris, 1949</p>
             </daodesc>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6101/6286138607_19a3b0d668_s.jpg"
-                    xlink:label="Square"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6101/6286138607_19a3b0d668_t.jpg"
-                    xlink:label="Thumbnail"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6101/6286138607_19a3b0d668_m.jpg"
-                    xlink:label="Small"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6101/6286138607_19a3b0d668.jpg"
-                    xlink:label="Medium"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6101/6286138607_19a3b0d668_z.jpg"
-                    xlink:label="Medium 640"/>
-            <daoloc xlink:type="locator"
-                    xlink:href="http://farm7.static.flickr.com/6101/6286138607_19a3b0d668_b.jpg"
-                    xlink:label="Large"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6101/6286138607_19a3b0d668_s.jpg" xlink:label="Square"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6101/6286138607_19a3b0d668_t.jpg" xlink:label="Thumbnail"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6101/6286138607_19a3b0d668_m.jpg" xlink:label="Small"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6101/6286138607_19a3b0d668.jpg" xlink:label="Medium"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6101/6286138607_19a3b0d668_z.jpg" xlink:label="Medium 640"/>
+            <daoloc xlink:type="locator" xlink:href="http://farm7.static.flickr.com/6101/6286138607_19a3b0d668_b.jpg" xlink:label="Large"/>
          </daogrp>
       </did>
       <bioghist>
          <head>Biographical Note</head>
-         <p>Guido Kisch (1889-1985) was a professor of jurisprudence and the history of law and a collector of medals, tokens, and coins relating to law and the legal profession. Born in Prague, he went on to teach the history of medieval law at Leipzig and Königsberg and Halle, but was removed by the Nazis in 1933. He then taught at Prague University and the Jewish Theological Seminary at Breslau before emigrating to the United States where he taught at the Jewish Institute of Religion-Hebrew Union College of New York. In 1962 he moved to Switzerland and was a professor at Basel University. Early in his career, Kisch focused mainly on medieval German law, but after moving to the United States he turned his attention to the history of Jewish-German jurisprudence and to Jewish history generally. In 2007, the American Numismatic Society purchased more than one thousand pieces from his collection of law-related materials, which included medals, tokens, badges, coins, and emblems dating from the 1500s to the mid-1900s.</p>
+         <p>Guido Kisch (1889-1985) was a professor of jurisprudence and the history of law and a collector of medals, tokens, and coins relating to law and the legal profession. Born in Prague, he went on to teach the history of medieval law at Leipzig and Königsberg and Halle but was removed by the Nazis in 1933. He then taught at Prague University and the Jewish Theological Seminary at Breslau before emigrating to the United States where he taught at the Jewish Institute of Religion-Hebrew Union College of New York. In 1962 he moved to Switzerland and was a professor at Basel University. Early in his career, Kisch focused mainly on medieval German law, but after moving to the United States he turned his attention to the history of Jewish-German jurisprudence and to Jewish history generally. In 2007, the American Numismatic Society purchased more than one thousand pieces from his collection of law-related materials, which included medals, tokens, badges, coins, and emblems dating from the 1500s to the mid-1900s.</p>
       </bioghist>
       <acqinfo audience="internal">
          <head>Provenance</head>
-         <p>Obtained along with Kisch's coin collection in 2007 (2008.9), which was sold to the ANS by Alexander Kisch, his son.</p>
-      </acqinfo>
+         <p>Bulk obtained along with Kisch's coin collection in 2007 (2008.9), which was sold to the ANS by Alexander Kisch, his son.</p>
+      <p>Photographs, negatives, bound volume of essays with notes and clippings, and fliers donated in 2024 by Hindy Kisch, Guido’s daughter-in-law. These were brought to the ANS by Ira Rezak.</p><p>Two catalogs (Wruck fixed price list 23, 1955 and Kölner Auction 70, April 15-16, 1999) were found in the ANS vault in 2022 and have notes and other papers laid in.</p></acqinfo>
       <accessrestrict>
          <head>Access</head>
          <p>Collection open to all researchers.</p>
@@ -102,8 +86,7 @@
          <persname authfilenumber="http://numismatics.org/authority/schulman" role="xeac:entity">Schulman, Hans M. F. (Hans Moritz Friedrich), 1913-1990</persname>
          <persname>Wittlin, Paul H.</persname>
          <persname authfilenumber="http://numismatics.org/authority/grunthal" role="xeac:entity">Grunthal, Henry, 1905-2001</persname>
-         <corpname authfilenumber="http://numismatics.org/authority/new_netherlands_coin_co"
-                   role="xeac:entity">New Netherlands Coin Co.</corpname>
+         <corpname authfilenumber="http://numismatics.org/authority/new_netherlands_coin_co" role="xeac:entity">New Netherlands Coin Co.</corpname>
          <corpname authfilenumber="127881901" source="viaf">B.A. Seaby (Firm)</corpname>
          <corpname>Manhattan Coin Company</corpname>
          <corpname authfilenumber="130276223" source="viaf">Numismatic Fine Arts, Inc.</corpname>
@@ -114,10 +97,10 @@
          <genreform source="aat" authfilenumber="300026068">Auction catalogs</genreform>
          <genreform source="aat" authfilenumber="300311670">Booklets</genreform>
          <genreform source="aat" authfilenumber="300027123">Checklists</genreform>
-      </controlaccess>
+      <genreform>Fliers (Printed matter)</genreform><genreform authfilenumber="gf2017027221" source="lcgft">Auction catalogs</genreform></controlaccess>
       <scopecontent>
          <head>Scope and Content Note</head>
-         <p>Correspondence, invoices, and coin lists mostly having to do with Kisch’s purchasing of coins, though some materials relate to his publishing and collecting areas of interest, such as war prisoners and Jewish medals (1937-1960). Includes invoices and correspondence from New York City coin dealers such as New Netherlands, Numismatic Fine Arts, Stack’s, Adolph Hess, A. Kosoff, Hans M. F. Schulman, Manhattan Coin, Paul H. Wittlin, and Henry Grunthal, as well as dealers outside of the U.S. such as B.A. Seaby (London) and Etienne Bourgey (Paris). Also present are correspondence with the United States Mint about purchasing a Franklin Delano Roosevelt memorial medal and a Harry S. Truman inaugural medal (1945); a Bureau of the Mint booklet entitled Information Relating to the United States Coins and Medals (1936); and a letter from William S. Dewey, a collector of Admiral George Dewey numismatic materials (1951). Some of the items are written in German, including several German auction catalogs (1957-1958) and nearly all of the later materials (1973-1981), which number fewer than ten items.</p>
+         <p>Correspondence, invoices, coin lists, published items, and photographs mostly having to do with Kisch’s purchasing of coins, though some materials relate to his publishing and collecting areas of interest, such as war prisoners and Jewish medals (1937-1960). Includes invoices and correspondence from New York City coin dealers such as New Netherlands, Numismatic Fine Arts, Stack’s, Adolph Hess, A. Kosoff, Hans M. F. Schulman, Manhattan Coin, Paul H. Wittlin, and Henry Grunthal, as well as dealers outside of the U.S. such as B.A. Seaby (London) and Etienne Bourgey (Paris). Also present are: correspondence with the United States Mint about purchasing a Franklin Delano Roosevelt memorial medal and a Harry S. Truman inaugural medal (1945); a Bureau of the Mint booklet entitled Information Relating to the United States Coins and Medals (1936); a letter from Berthold Rosenthal of Omaha, Nebraska (1954); and a letter from William S. Dewey, a collector of Admiral George Dewey numismatic materials (1951). Also present are promotional fliers for two Kisch publications—Die Schaumünzen der Universität Basel und Medaillen auf ihre Professoren and Studien zur Medaillengeschichte (Studies in Medallic History)—and a bound volume of Kisch’s medallic essays with clippings and notes laid in. Some of the items are in German, including several German auction catalogs (1957-1958) and nearly all the later materials (1973-1981), which number fewer than ten items. Two catalogs (Wruck fixed price list 23, 1955 and Kölner Auction 70, April 15-16, 1999), found in the ANS vault in 2022, have notes and other papers laid in.</p>
       </scopecontent>
    </archdesc>
 </ead>

@@ -1,0 +1,94 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0391</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Scrapbooks of medallic artists’ works, circa 1925</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-07-08">July 8, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Scrapbooks of medallic artists’ works, </unittitle>
+            <abstract>Two scrapbooks showing the works of medallic artists.
+</abstract>
+            <physloc>Rare Book Room</physloc>
+            <physdesc>
+                <extent>2 scrapbooks</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname audience="internal">Undefined</corpname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">1925</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <persname>Baudichon, René (1878-1963)</persname>
+            <persname>Benard, Raoul (1881-1961)</persname>
+            <persname>Blin, Edouard Pierre (1877-1946)</persname>
+            <persname>Bouchard, Henri (1875-1960)</persname>
+            <persname>Dammann, Paul-Marcel (1885-1939)</persname>
+            <persname>Deschamps, Leon-Julien (1860-1929)</persname>
+            <persname>Desvignes, Louis (1877-1934)</persname>
+            <persname>Dropsy, Henri (1885-1969)</persname>
+            <persname>Fraisse, Edouard Charles (1880-1945)</persname>
+            <persname>Gibault, Ferdinand (1837-1936)</persname>
+            <persname>Herbemont, Albert (1874-1953)</persname>
+            <persname>Španiel, Otakar (1881-1955) </persname>
+            <persname>Kafka, Bohumil (1878-1942)</persname>
+            <persname>Kerdić, Ivo (1881-1953)</persname>
+            <persname>Spiegler, Rudolf (1885-1980)</persname>
+            <persname>Štursa, Jan Josef (1880-1925)</persname>
+            <persname>Żmigrodzki, Konstanty (1876-1936)</persname>
+            <subject>Medals, French</subject>
+            <subject>Medals, Czech Republic</subject>
+            <subject>Medals, Croatian</subject>
+            <subject>Medals, Polish</subject>
+            <genreform>Photographs</genreform>
+            <genreform>Inventories</genreform>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains two scrapbooks of medallic artists’ works. The first scrapbook contains correspondence, handwritten lists of works, and cut-and-pasted photographs of medals by the French artists Rene Baudichon (including a page on “monnaie exécutée pour gouvernement de Colombie [Colombia]”), Raoul Benard, E. Blin, Henri Bouchard, Paul Marcel Dammann, Leon Deschamps, Louis Desvignes, Henry Dropsy, Edouard Fraisse, Ferdinand Gibault, and Albert Herbemont.  The second scrapbook contains photographs of medals by Czech artists Otakar Spaniel, Bohumil Kafka, and Jan Stursa, Croatian artists Ivo Kerdic and Rudolf Speigler, and Polish artist K. Zmigrodzki. 
+</p>
+        </scopecontent>
+        <bioghist>
+            
+            
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Scrapbooks of medallic artists’ works, circa 1925, Archives, American Numismatic Society
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

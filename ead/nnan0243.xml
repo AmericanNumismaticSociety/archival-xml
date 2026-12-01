@@ -1,0 +1,75 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0243</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Dorsey Stephens and Nicolas Kagan correspondence, 1962-1963</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-07-10">July 10, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Dorsey Stephens and Nicolas Kagan correspondence</unittitle>
+            <abstract>Approximately five letters between Dorsey Stephens and Nicolas Kagan discussing Antonio María Aguirre Gonzalo.</abstract>
+            <physloc>Archives Pamphlet--Box 6, Folder 9</physloc>
+            <physdesc>
+                <extent>approximately 5 letters (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            <language langcode="fre">French</language>
+            </langmaterial>
+            <origination>
+                <persname>Stephens, Dorsey</persname>
+                <persname>Kagan, Nicolas</persname>
+            </origination>
+            <unitdate normal="1962/1963" type="inclusive">1962 - 1963</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>This collection consists of approximately three letters from Dorsey Stephens to Nicolas Kagan in English, and two letters from Kagan to Stephens in French. One of the letters from Stephens is dated, one is undated, and there is an extra page that could belong to either letter but appears to be separate. The letters discuss Antonio María Aguirre Gonzalo and the Spanish economy. Included is a photocopied excerpt from an article that mentions some details of Aguirre’s career.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname>Kagan, Nicolas</persname>
+            <persname>Stephens, Dorsey</persname>
+            <persname>Aguirre Gonzalo, Antonio María</persname>
+            <subject authfilenumber="sh85040850" source="">Economics</subject>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Antonio María Aguirre Gonzalo (1902-1963) was a Spanish diplomat and served as an ambassador in Berlin and New York.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Dorsey Stephens and Nicolas Kagan correspondence, 1962-1963, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

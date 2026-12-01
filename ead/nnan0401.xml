@@ -1,0 +1,64 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0401</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Ole P. Eklund Mexican tokens manuscript, 1936</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-08-31">August 31, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Ole P. Eklund Mexican tokens manuscript</unittitle>
+            <abstract>Eklund Mexican tokens catalog manuscript</abstract>
+            <physloc>Archives pamphlet--Box 21, Folder 5</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination><persname>Eklund, Ole P. (1847-1925)</persname></origination>
+            <unitdate normal="1936" type="inclusive">1936</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did><scopecontent><head>Scope and Content Note</head><p>Contains a typed manuscript by Ole P. Eklund for a catalog of unpublished Mexican token specimens and photostats of rubbings from coins in Eklund’s collection and that of William Gibbs. 
+</p></scopecontent><controlaccess><genreform>Manuscripts</genreform><genreform>Rubbings</genreform><genreform>Facsimilies</genreform><genreform>Photographs</genreform><subject>Tokens, Mexican</subject></controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Ole P. Eklund (1873-1950) was born in Armatofta, Skane, Sweden. He was the author of many articles for The Numismatist. He owned more than 30,000 numismatic books and 40,000 world coins, specializing in copper coins. In 1945 the ANA named him the "Leading Collector of Copper Coins of the World." In 1972 he was inducted into the ANA Numismatic Hall of Fame.
+</p>
+        <p>William Tilden Gibbs (1954-2026) was born in Sandusky, Ohio. He was employed by Coin World from October 1976. He began as an assistant editor for the "Collectors' Clearinghouse" (1976 to June 1978), staff writer 1978 to August 1985, senior staff writer (1985 to October 1986), news editor (1986 to 2015), and managing editor after 2015. Gibbs collected numismatic items and memorabilia relating to Admiral George Dewey. He owned the collection of Dewey items formed by the George and Melvin Fund. He had the only known complete collection of medals issued by Coin World. He contributed the “Numismatic Nomenclature” column to Coin World starting January 1, 1986, was the author of “Coin World Guide to U. S. Coins, Prices &amp; Value Trends.” He was co-editor of the 4th and 5th editions of the Coin World Almanac and editor of several editions of Basic Knowledge for the Coin Collector. He has won four awards from the Numismatic Literary Guild including the 1989 "Book of the Year" for the Coin World Guide.
+</p></bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Ole P. Eklund Mexican tokens manuscript, 1936, Archives, American Numismatic Society
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

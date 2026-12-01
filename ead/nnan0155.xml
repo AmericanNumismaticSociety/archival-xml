@@ -1,8 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9"
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-     xmlns:xlink="http://www.w3.org/1999/xlink"
-     xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
    <eadheader langencoding="iso639-2b">
       <eadid countrycode="US" mainagencycode="US-nnan">nnan0155</eadid>
       <filedesc>
@@ -30,7 +26,7 @@
          <head>Descriptive Summary</head>
          <unittitle>Letters regarding the Coins of the Sicilian City of Naxos by Herbert A. Cahn</unittitle>
          <abstract>Three letters regarding the copyright on Herbert A. Cahn's Coins of the Sicilian City of Naxos, 1978.</abstract>
-         <physloc audience="internal">Rare Book Room - Pamphlet - Archives 1</physloc>
+         <physloc audience="external">Archives Pamphlet--Box 1, Folder 10</physloc>
          <physdesc>
             <extent>3 letters</extent>
          </physdesc>

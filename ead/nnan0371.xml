@@ -1,0 +1,84 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0371</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Israeli numismatic newsletters, auction sales, and price lists, 1965-1976</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-05-18">May 18, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Israeli numismatic newsletters, auction sales, and price lists</unittitle>
+            <abstract>Israeli numismatic materials about coin and medal auctions.
+</abstract>
+            <physloc>Archives Pamphlet--Box 19, Folder 3-4</physloc>
+            <physdesc>
+                <extent>2 folders</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <corpname>Neilsen-Porter, Inc.</corpname>
+                
+            </origination>
+            <unitdate normal="1965/1976" type="inclusive">1965 - 1976</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains Nielsen-Porter (NPI) auction sale price realized lists and NPI price lists; nine issues of the Israel Numismatics Market Newsletter (INMN) from 1974 to 1975, some duplicates, some incomplete; an addendum to an Israel Government Coins and Medals Corp 1969 catalog; an American Israel Numismatic Association publication entitled ‘Learning to read Hebrew dates and numerical values on coins and currency of Israel’; a 1974 press release from NPI; a letter to subscribers of INMN from NPI; a members list, prices list, and auction catalogs for the Israel Numismatic Service (INS); correspondence from P. Friedenberg with attached price list; and a newsletter from the Virginia Commonwealth University school of business. Auction sales included are by Neilsen-Porter (11/30/73, 02/28/74, 4/11/75, 6/26/75) and Israel Numismatic Service (9/22/75, 12/1/75, 12/15/75, 4/8/76, 9/1/76). Some catalogs are annotated with prices realized and other information. </p>
+        </scopecontent>
+        <controlaccess>
+            <genreform>Correspondence</genreform>
+            <genreform>Newsletters</genreform>
+            <genreform>Auction Catalogs</genreform>
+            <subject>Coins, Hebrew</subject>
+            <subject>Coins, Israeli</subject>
+            <subject>Medals, Israeli</subject>
+            <corpname>Israel Government Coins and Medals Corporation</corpname>
+            <corpname>American Israel Numismatic Association</corpname>
+            <corpname>Israel Numismatics Market Newsletter</corpname>
+        <corpname>Israel Numismatic Service</corpname></controlaccess>
+        <bioghist>
+            
+            
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Mailed to ANS from PO Box 22 Bala, PA 19004, received April 27, 2026. No other identifying information from donor. 
+</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Israeli numismatic newsletters, auction sales, and price lists, 1965-1976, Archives, American Numismatic Society. 
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

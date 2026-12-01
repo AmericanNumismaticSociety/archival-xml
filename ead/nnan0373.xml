@@ -1,0 +1,83 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0373</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Louis XIV counterfeiting manuscript, 1649</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-05-20">May 20, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Louis XIV counterfeiting manuscript</unittitle>
+            <abstract>Louis XIV manuscript with transcriptions, translations, and provenance information.
+</abstract>
+            <physloc>Archives Pamphlet--Box 19, Folder 7 and manuscript on its own in flat box</physloc>
+            <physdesc>
+                <extent>2 folders</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            <language langcode="fre">French</language>
+            </langmaterial>
+            <origination>
+                <corpname>American Numismatic Society</corpname>
+            </origination>
+            <unitdate normal="1649" type="inclusive">1649</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <p>Contains an original written declaration signed by Louis XIV about issuing copper liards and stopping counterfeiting (1649) along with the following related materials from circa 1943: handwritten, typed, and typed with handwritten annotations transcriptions in French of the declaration; two copies of typed transcriptions of declarations by Charles VI from 1384 (annotated Appendix I); two copies of typed transcriptions of declarations by Charles VI from 1401 (annotated Appendix II); two copies of typed transcription of declaration by Louis XI from 1467 (annotated Appendix III); one typed copy of transcription of declaration by Louis XI from 1473; a handwritten draft and typed draft of the provenance and history of the Louis XIV declaration document, a handwritten essay in French about the document, a collection of drafts of handwritten and typed translations of the Louis XIV document, and correspondence from the American Numismatic Society to Richard Breaden, 1944. 
+</p>
+            <head>Scope and Content Note</head>
+        </scopecontent>
+        <controlaccess>
+            <persname>Louis--XIV--King of France--1638-1715</persname>
+            <persname>Louis--XI--King of France--1423-1483</persname>
+            <persname>Charles--VI--King of France--1368-1422</persname>
+            <subject>Liard (coin)--France</subject>
+            <genreform>Manuscripts</genreform>
+            <genreform>Correspondence</genreform>
+            <genreform>Transcripts</genreform>
+            <genreform>Translations</genreform>
+            <subject>Counterfeiters--France</subject>
+        </controlaccess>
+        <bioghist>
+            
+            
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Purchased by American Numismatic Society in 1943 at the New York book market. No known prior provenance but referenced in French documents about counterfeiting and the striking of the copper liard. </p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Louis XIV counterfeiting manuscript, 1649, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

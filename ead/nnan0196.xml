@@ -1,0 +1,72 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0196</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>George M. Korb correspondence with the ANS, 1939</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-24">May 24, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>George M. Korb correspondence with the ANS</unittitle>
+            <abstract>Correspondence with George M. Korb concerning privately printed paper money.</abstract>
+            <physloc>Archives Pamphlet--Box 3, Folder 23</physloc>
+            <physdesc>
+                <extent>2 letters and 2 photostats (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Korb, George M.</persname>
+            </origination>
+            <unitdate normal="1939-07-20/1939-07-22" type="inclusive">July 20, 1939 - July 22, 1939</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Two letters between the American Numismatic Society and George M. Korb, dated July 20 and 22, 1939. Korb asks about information that the ANS might have on “shinplasters” and private paper notes issued between 1775 and 1800. He encloses copies of the front and back of one such shinplaster issued by the Reformed Dutch Church in Schenectady. The secretary of ANS responds that the society does not have anything like this but that it is an interesting topic.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <persname>Korb, George M.</persname>
+            <subject>Shinplaster (Paper money)</subject>
+            <corpname authfilenumber="126085739" source="viaf">American Numismatic Society (1907-)</corpname>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>George M. Korb was a numismatist who subsequently published an article about the church money of Schenectady.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>George M. Korb correspondence with the ANS, 1939, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

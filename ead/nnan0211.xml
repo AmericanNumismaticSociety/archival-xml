@@ -1,0 +1,74 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0211</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Herman Miller correspondence with the Catholic University of America, 1979</titleproper>
+                <author>St John Karp</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2023-05-31">May 31, 2023</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by St John Karp.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Herman Miller correspondence with the Catholic University of America</unittitle>
+            <abstract>Correspondence between Herman Miller and the Catholic University of America about early numismatic literature.</abstract>
+            <physloc audience="external">Archives Pamphlet--Box 3, Folder 27</physloc>
+            <physdesc>
+                <extent>2 letters (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Miller, Herman, 1908-2002</persname>
+            </origination>
+            <unitdate normal="1979-05-25/1979-06-14" type="inclusive">May 25, 1979 - June 14, 1979</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>A letter from Herman Miller to the Catholic University of America, dated May 25, 1979, asking about a “Rev. R. Butin” and inquiring what numismatic books they have in their collection; a letter in reply from the Catholic University, dated June 14, 1979, denying any knowledge of Butin and numismatic literature.</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform authfilenumber="300026877" source="aat">correspondence</genreform>
+            <corpname authfilenumber="143740365" source="viaf">Catholic university of America</corpname>
+            <subject>Numismatic literature</subject>
+            <persname>Miller, Herman, 1908-2002</persname>
+        </controlaccess>
+        <bioghist>
+            
+            
+        <head>Biographical Note</head>
+            <p>Herman Miller (1908-2002) was a real estate manager and investor. He was an active member of the American Numismatic Society with a collection of Greek and Roman coins and Renaissance medals.</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Herman Miller correspondence with the Catholic University of America, 1979, American Numismatic Society, Archives.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

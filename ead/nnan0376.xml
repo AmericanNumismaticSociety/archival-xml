@@ -1,0 +1,75 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0376</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Benjamin Betts collection rubbings, 1939</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-06-03">June 3, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Benjamin Betts collection rubbings</unittitle>
+            <abstract>Benjamin Betts collection rubbings.
+</abstract>
+            <physloc>Archives Pamphlet--Box 19, Folder 10</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Betts, Benjamin (1822-1908)</persname>
+            </origination>
+            <unitdate normal="1939" type="inclusive">1939</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Rubbings</genreform>
+            <subject>Store cards</subject>
+            <subject>Coins, World</subject>
+            <subject>Medallions, World</subject>
+        </controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains three pages of rubbings by Benjamin Betts of encased stamps with a letter from an unnamed sender to Sidney Noe, and an assortment of very fine rubbings of a wide variety of global coin types, store cards, and medallions. Some of the rubbings have detailed descriptions and are mounted on card stock. </p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Benjamin Betts (1822-1908) was an avid numismatic scholar and collector. He was an active member of the ANS, serving as president from 1870 to 1873. Betts was also first Vice-President in 1869, treasurer from 1874 to 1888, and was made an honorary president in 1908, the year of his death. He is credited with creating the first daguerreotype photograph of the First United States Mint in 1854. 
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Benjamin Betts collection rubbings, 1939, Archives, American Numismatic Society.
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

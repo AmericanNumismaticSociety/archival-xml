@@ -1,0 +1,561 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0349</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>John and Nancy Wilson ephemera collection, 1788-2002</titleproper>
+                <author>Tami Chen and Harriet Williams</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-02-13">February 13, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user Harriet Williams.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>John and Nancy Wilson ephemera collection</unittitle>
+            <abstract>Ephemera collected by John and Nancy Wilson. </abstract>
+            <physloc>ANS Vault</physloc>
+            <physdesc>
+                <extent>2 cubic feet (2 boxes)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Wilson, John</persname>
+                <persname>Wilson, Nancy</persname>
+            </origination>
+            <unitdate normal="1788/2002" type="inclusive">1788 - 2002</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <controlaccess>
+            <genreform>Ephemera</genreform>
+            
+            <genreform>Checks (Bank checks)</genreform>
+            <genreform>Tickets</genreform>
+            <genreform>Advertisements</genreform>
+            <genreform>Coupons</genreform>
+        <subject>United States--History--Civil War, 1861-1865</subject><geogname>Camp Butler (Ill.)</geogname><genreform>Picture postcards</genreform></controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Ephemera collected by John and Nancy Wilson. Box 1 contains various forms of printed matter, most of which are facsimiles of paper money produced for use as stage and movie money, advertisements, tickets, raffle tickets, political ads, satire, and the like. Other paper-money facsimiles and non-paper-money facsimiles relate to the theater (including a Musical Fund Hall ticket from 1867), transportation tickets (including reprinted ticket to Boston from the colony of New York on the Fall River Line, “this shall pass current for 2 Spanish milled dollars,” 1775), carnivals, fairs (including an ad for the 1904 World’s Fair on a postcard made of cedar wood, with pictures of commemorative legal tender), show tickets, advertisements, auction and raffle tickets, auction money, coupons for points, cash and merchandise, scrip in various forms (including Town of Paris [USA] authorization to issue scrip, 1864), paper money used as play money, humor, gambling money, political ads and political satire, and first responders. The box also includes miscellaneous photographs of political events and a polar expedition, as well as various forms of banking-related printed matter.</p>
+            <p>Box 2 contains a variety of financial and banking-related printed materials. These include bank checks (some as early as 1794), stock certificates, insurance forms, bank deposit and withdrawal slips (including a slip from the cashier of the bank to pay $400 to bearer on May 8, 1788, and a note in Spanish dated 1795, from a bank in Louisiana for 30 pesos), tax forms, examples of company refunds, examples of bonds and travelers’ checks, bank advertisements, notices of the destruction of currency (1839-1844), Treasury Department documents, samples of bookkeeping forms for training, samples of loan documents, and foreign banking documents. Also included are foreign paper money facsimiles used as movie and political advertisements; US postal and customs forms, decorative examples of corporate letterheads; materials from coin shows; and postcards of US Mint buildings (including workers), US federal banking buildings, and foreign banking buildings. Includes letter written during the American Civil War by soldier A. Wood at Camp Butler, Illinois, March 19, 1865, to his father about being drafted.</p>
+        </scopecontent>
+        <bioghist>
+            
+            
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Acquired from John and Nancy Wilson in 2025.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>John and Nancy Wilson ephemera collection, 1788-2002, Archives, American Numismatic Society</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    <dsc>
+            <c id="c_8d2973a9e5d5fe8ef20c6fdddff1ecc5" level="otherlevel" otherlevel="Box">
+    <did>
+        <unittitle>Box 1</unittitle>
+    
+    </did>
+<c id="c_9b6004cb3eed42a5bfe4977ca3032969" level="file">
+    <did>
+        <unittitle>Folder 1: Facsimiles—Commemorative (Military, Navy, New York Fire Department, etc.)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_789b17b0e34ca21ff3cd09fd414136d3" level="file">
+    <did>
+        <unittitle>Folder 2: Facsimiles—Religious</unittitle>
+    
+    </did>
+</c>
+                <c id="c_aff10b3ea9d01c009791589cb493f43a" level="file">
+    <did>
+        <unittitle>Folder 3: Facsimiles—Tickets (including reprinted ticket to Boston from the colony of New York on the Fall River Line, this shall pass current for 2 Spanish milled dollars, 1775)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_3720b6f017f5c177e815a70f63da1c31" level="file">
+    <did>
+        <unittitle>Folder 4: Non-facsimiles—Tickets (transportation)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_3c2c33d2151b15966719a566c10a08b8" level="file">
+    <did>
+        <unittitle>Folder 5: Non-facsimiles—Tickets to shows and events (including a Musical Fund Hall ticket from 1867), 1864-1950</unittitle>
+    
+    </did>
+</c>
+                <c id="c_2413dc9aded5f835f723ebbb77352254" level="file">
+    <did>
+        <unittitle>Folder 6: Facsimiles—Advertisements</unittitle>
+    
+    </did>
+</c>
+                <c id="c_be7346f1e92756e82c823d1e48ca7e95" level="file">
+    <did>
+        <unittitle>Folder 7: Facsimiles—Advertisements, miniature </unittitle>
+    
+    </did>
+</c>
+                <c id="c_1df41e819ab0525ad88d6463c90e91cc" level="file">
+    <did>
+        <unittitle>Folder 8: Non-facsimiles—Advertisements, large </unittitle>
+    
+    </did>
+</c>
+                <c id="c_e88a0fdfb2db679e881b7f8188b1a513" level="file">
+    <did>
+        <unittitle>Folder 9: Non-facsimiles—Advertisements, medium (including Tiny Dick shoe peg corn label) Folder 10: Non-facsimiles—Advertisements, small</unittitle>
+    
+    </did>
+</c>
+                <c id="c_046ca0f276656642b1f5e169a2a2d522" level="file">
+    <did>
+        <unittitle>Folder 10: Non-facsimiles—Advertisements, small</unittitle>
+    
+    </did>
+</c>
+                <c id="c_b195a7172f6852e4ac9f1b5bb7c549fc" level="file">
+    <did>
+        <unittitle>Folder 11: Facsimiles—Advertisements, for shows and theatre services</unittitle>
+    
+    </did>
+</c>
+                <c id="c_3557fc2c5d329f0cd61c499d7fabbbae" level="file">
+    <did>
+        <unittitle>Folder 12: Facsimiles—Stage money</unittitle>
+    
+    </did>
+</c>
+                <c id="c_df472c096165e4a65bb4fbbe277567b5" level="file">
+    <did>
+        <unittitle>Folder 13: Facsimiles—Advertisements for parties, fairs, carnivals</unittitle>
+    
+    </did>
+</c>
+                <c id="c_85b212f17f1d93bb83343796675e826d" level="file">
+    <did>
+        <unittitle>Folder 14: Non-facsimiles—Advertisements for parties, fairs, carnivals (including ad for the 1904 world’s fair on a postcard made of cedar wood, with pictures of commemorative legal tender)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_606af4ef5a47233adca4bfdba78b452b" level="file">
+    <did>
+        <unittitle>Folder 15: Facsimiles—Auction money</unittitle>
+    
+    </did>
+</c>
+            <c id="c_89fd6d54569d3e76b1d409325351a1a5" level="file">
+    <did>
+        <unittitle>Folder 16: Non-facsimiles—Auction coupons</unittitle>
+    
+    </did>
+</c>
+                <c id="c_2f418526aed4950e6db0bf286b15cb16" level="file">
+    <did>
+        <unittitle>Folder 17: Facsimiles—Raffles, contests, challenges</unittitle>
+    
+    </did>
+</c>
+                <c id="c_fcee45939eda941dfee419250f7cc309" level="file">
+    <did>
+        <unittitle>Folder 18: Non-facsimiles—Raffles, contests, challenges</unittitle>
+    
+    </did>
+</c>
+                <c id="c_c9c3f9c1db717d08c3755f0199d38a61" level="file">
+    <did>
+        <unittitle>Folder 19: Scrip in various forms (including Town of Paris [USA] authorization to issue scrip, 1864)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_e8b26f0953c7768704ac7a55ced01935" level="file">
+    <did>
+        <unittitle>Folder 20: Facsimiles—Coupons for points or merchandise</unittitle>
+    
+    </did>
+</c>
+                <c id="c_eb3db33920cb659d691ec1c07af6a432" level="file">
+    <did>
+        <unittitle>Folder 21: Facsimiles—Coupons for cash discounts</unittitle>
+    
+    </did>
+</c>
+                <c id="c_a90d0c9b85e4ed6ce481646467810a02" level="file">
+    <did>
+        <unittitle>Folder 22: Non-facsimiles—Coupons for points or cash discounts</unittitle>
+    
+    </did>
+</c>
+                <c id="c_57233d39f890e8a3cb26ab80fbc1071f" level="file">
+    <did>
+        <unittitle>Folder 23: Facsimiles—Humor</unittitle>
+    
+    </did>
+</c>
+                <c id="c_aeffcf8bf4109fe83f4172eda2b97786" level="file">
+    <did>
+        <unittitle>Folder 24: Facsimiles—Play, educational, and game money</unittitle>
+    
+    </did>
+</c>
+                <c id="c_53527dd79104b215cd752e0d7570d0e4" level="file">
+    <did>
+        <unittitle>Folder 25: Facsimiles—Gambling money</unittitle>
+    
+    </did>
+</c>
+                <c id="c_7f30279af9734d3cc5dd2e37d9b71056" level="file">
+    <did>
+        <unittitle>Folder 26: Facsimiles—Organizations, clubs</unittitle>
+    
+    </did>
+</c>
+                <c id="c_176d11eae630e37a6b4bf2a2bde07803" level="file">
+    <did>
+        <unittitle>Folder 27: Non-facsimiles—Organizations, clubs</unittitle>
+    
+    </did>
+</c>
+                <c id="c_3e223db51b577ebad8b32aa7b157ff8b" level="file">
+    <did>
+        <unittitle>Folder 28: Facsimiles—Political</unittitle>
+    
+    </did>
+</c>
+                <c id="c_0054031fbbecc16fe143e524a22e82da" level="file">
+    <did>
+        <unittitle>Folder 29: Facsimiles—Political, presidential elections</unittitle>
+    
+    </did>
+</c>
+                <c id="c_fc580b61d22657ddc9a694ca03c2e767" level="file">
+    <did>
+        <unittitle>Folder 30: Non-facsimiles—Political tickets (candidate lists from 1856 and 1884)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_c8373adc15d1b7fb65fc0b79d112fdc1" level="file">
+    <did>
+        <unittitle>Folder 31: Non-facsimiles—Political (including a letter from the Republican Central Committee, 1894)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_a7f2840a7cd0e84deb097deffca97a59" level="file">
+    <did>
+        <unittitle>Folder 32: Non-facsimiles—Historical photographs, including Winston Churchill, Roosevelt, and North Pole expedition of 1929</unittitle>
+    
+    </did>
+</c>
+                <c id="c_750a1f383cbe5ce58fd7d1f336e9be45" level="file">
+    <did>
+        <unittitle>Folder 33: Non-facsimiles—Advertisements, Tobacco</unittitle>
+    
+    </did>
+</c>
+            </c>
+        <c id="c_d24cfb66580248b327efb3fcf793a42a" level="otherlevel" otherlevel="Box">
+    <did>
+        <unittitle>Box 2</unittitle>
+    
+    </did>
+<c id="c_79205a984d634630c6ad5bddd2bff9af" level="file">
+    <did>
+        <unittitle>Folder 1: Checks from banks and corporations (including a check drawn on the Schuylkill Bank, 1830)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_e7d918343322ff604412ca355562c57b" level="file">
+    <did>
+        <unittitle>Folder 2: Checks—Gag and humor</unittitle>
+    
+    </did>
+</c>
+                <c id="c_21253c6360727427c145a40b931535d5" level="file">
+    <did>
+        <unittitle>Folder 3: Insurance miscellaneous (including form from 1853 for the Chicago Marine and Fire Ins. Co.)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_1e8d8007b33521925a7990ffac450a16" level="file">
+    <did>
+        <unittitle>Folder 4: Stock certificates and shareholders’ notices</unittitle>
+    
+    </did>
+</c>
+                <c id="c_7924117bd211c4209670d625aa662fef" level="file">
+    <did>
+        <unittitle>Folder 5: Tax notices and forms (including 1843 tax levies on items, including “slave”)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_855e58867f05ab98a6fdfa6957c5b00c" level="file">
+    <did>
+        <unittitle>Folder 6: Currency destruction and notice of shipping of bank notes (including letter regarding currency used by Illinois in 1839-1842)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_2e14d42431e89872ac31076ab262ce25" level="file">
+    <did>
+        <unittitle>Folder 7: Bank deposit and withdrawal slips (including a slip from the cashier of the bank to pay $400 to bearer on May 8, 1788, including a note in Spanish dated 1795, from a bank in Louisiana for 30 pesos)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_f59ab51dd5aa9902da835518f7b28524" level="file">
+    <did>
+        <unittitle>Folder 8: Counterfeit documents—Court filing from 1811 of case against John Browning for counterfeit. Advertisement for paper resistant to altering, thereby preventing the “raising” of checks.</unittitle>
+    
+    </did>
+</c>
+                <c id="c_b629948535e5f61577c1911289ba0567" level="file">
+    <did>
+        <unittitle>Folder 9: Early checks, 1794-1833</unittitle>
+    
+    </did>
+</c>
+                <c id="c_0e4ac828a90a2387a0634fd8af33dec2" level="file">
+    <did>
+        <unittitle>Folder 10: Company refunds and checks (Sears, Montgomery Ward, etc.)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_96f064dfe21cf3c45031f12fa3e261f0" level="file">
+    <did>
+        <unittitle>Folder 11: Bonds, traveler’s checks, and money orders</unittitle>
+    
+    </did>
+</c>
+                <c id="c_f45bf79d4249cb734079b11cd5975054" level="file">
+    <did>
+        <unittitle>Folder 12: Bank advertisements (including ad promoting greenbacks)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_5f03ccbaae2016c2a4e352af43a9901c" level="file">
+    <did>
+        <unittitle>Folder 13: Protests of bills of exchange, 1854 and 1861</unittitle>
+    
+    </did>
+</c>
+                <c id="c_8657e97a125ea5fe25245c91c243ab60" level="file">
+    <did>
+        <unittitle>Folder 14: Treasury Department documents, including notices, letters, and pension checks</unittitle>
+    
+    </did>
+</c>
+                <c id="c_6868bfcec94150027e29caedfb36fcd4" level="file">
+    <did>
+        <unittitle>Folder 15: Bank safety and theft</unittitle>
+    
+    </did>
+</c>
+                <c id="c_74be768f568139b3dbc21cfe40c927a1" level="file">
+    <did>
+        <unittitle>Folder 16: Bank coin receipts</unittitle>
+    
+    </did>
+</c>
+                <c id="c_961f1dd0f67acbce7bb2ccccda478c13" level="file">
+    <did>
+        <unittitle>Folder 17: Bookkeeping samples to be used for training</unittitle>
+    
+    </did>
+</c>
+                <c id="c_786a29b66dfad7a32375b82521f3d7cf" level="file">
+    <did>
+        <unittitle>Folder 18: Invoices and receipts</unittitle>
+    
+    </did>
+</c>
+                <c id="c_cd1087602e4a4a770a85b65dadc9dedd" level="file">
+    <did>
+        <unittitle>Folder 19: Military forms (including letter from soldier at Camp Butler, March 19, 1865)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_b65f7867862f4a862f913cb746d97b89" level="file">
+    <did>
+        <unittitle>Folder 20: Court filings and jury summons</unittitle>
+    
+    </did>
+</c>
+                <c id="c_1e915f0c507afdd6b2e0d425923d301f" level="file">
+    <did>
+        <unittitle>Folder 21: Loans</unittitle>
+    
+    </did>
+</c>
+                <c id="c_2233c6a441d9136726fe4b8c7d159ab2" level="file">
+    <did>
+        <unittitle>Folder 22: Foreign—Tickets</unittitle>
+    
+    </did>
+</c>
+                <c id="c_5c31d9974fd5b8863cb894f3f6459fa9" level="file">
+    <did>
+        <unittitle>Folder 23: Foreign—Banking documents, checks etc. (including a reprint of a 1793 Assignat de cinquante sols used as an ad, including leather stamp/embossment of a Great Britain seal)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_400d7767f922472cf5ded1ca4e816647" level="file">
+    <did>
+        <unittitle>Folder 24: Foreign—Notgeld, (emergency money coupons)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_ed80a7c4c66084e542218bb8aecb115f" level="file">
+    <did>
+        <unittitle>Folder 25: Foreign—Facsimiles advertisements (often in US currency)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_945a4a1f97bb4f919d797d7f9df48e48" level="file">
+    <did>
+        <unittitle>Folder 26: Foreign—Facsimiles, political</unittitle>
+    
+    </did>
+</c>
+                <c id="c_2f68852018e5b34037706e769a40e347" level="file">
+    <did>
+        <unittitle>Folder 27: Licenses—Permits</unittitle>
+    
+    </did>
+</c>
+                <c id="c_0f5ceeb974993eae8ad11d1bf0aa6bb3" level="file">
+    <did>
+        <unittitle>Folder 28: Postal documents, postal money orders (including coupons from the superintendent of Documents to promote the purchase of government documents of interest, to be bought at US post offices)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_25294b935cce4020804d713f4c01fc6a" level="file">
+    <did>
+        <unittitle>Folder 29: Trade documents, customs forms, certificate of weight</unittitle>
+    
+    </did>
+</c>
+                <c id="c_b03ad7864a3934adfe573321824cbdf9" level="file">
+    <did>
+        <unittitle>Folder 30: Letterhead, miscellaneous (mining, dry goods, etc., including letter from a worker at Ingersoll mills seeking a job elsewhere, 1889, and a letter from the Stewards office of Illinois State Penitentiary, 1881)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_99f92d79a1f5a5a7bf539dc895ee05d2" level="file">
+    <did>
+        <unittitle>Folder 31: Letterhead—Banking</unittitle>
+    
+    </did>
+</c>
+                <c id="c_58442e16af220b4a204bbc853f3b1bce" level="file">
+    <did>
+        <unittitle>Folder 32: Letterhead—Agricultural</unittitle>
+    
+    </did>
+</c>
+                <c id="c_4db74672e219bca44a81366cc1f45ad2" level="file">
+    <did>
+        <unittitle>Folder 33: Letterhead—Beverages</unittitle>
+    
+    </did>
+</c>
+                <c id="c_4db6d123c810612862df6ea4f7223ebb" level="file">
+    <did>
+        <unittitle>Folder 34: Letterhead—Tobacco</unittitle>
+    
+    </did>
+</c>
+                <c id="c_f0f2b490fd1aca8fe9f46d4c54f938b4" level="file">
+    <did>
+        <unittitle>Folder 35: Letterhead, cut (incomplete pages)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_25734d63032cc8b4bcf59bd7fc9aad10" level="file">
+    <did>
+        <unittitle>Folder 36: Postcards—Foreign coin dealers</unittitle>
+    
+    </did>
+</c>
+                <c id="c_1705d1141b52e86a94b9f1c310f10a05" level="file">
+    <did>
+        <unittitle>Folder 37: Postcards—US coin dealers</unittitle>
+    
+    </did>
+</c>
+                <c id="c_3639499e502033c27b9c54d78556ab2b" level="file">
+    <did>
+        <unittitle>Folder 38: Postcards—US banking advertisements (including postcards made from macerated money, 1905, and postcard of copy of Virginia treasury note from Jamestown expo, 1907)</unittitle>
+    
+    </did>
+</c>
+                <c id="c_f95060321004f8d5f48a6d0a84a24e09" level="file">
+    <did>
+        <unittitle>Folder 39: Postcards—US federal bank buildings In Washington DC</unittitle>
+    
+    </did>
+</c>
+                <c id="c_fe8e6e012f53e0eb87654000fc3c2047" level="file">
+    <did>
+        <unittitle>Folder 40: Postcards—US federal bank buildings outside Washington, DC, including US Mint workers and machinery</unittitle>
+    
+    </did>
+</c>
+                <c id="c_5b254fd49458f3c13e16020ae36e591e" level="file">
+    <did>
+        <unittitle>Folder 41: Postcards—Foreign banks</unittitle>
+    
+    </did>
+</c>
+                <c id="c_2a010cbd8508b56056432739491cd29f" level="file">
+    <did>
+        <unittitle>Folder 42: Envelopes—Commemorative and special</unittitle>
+    
+    </did>
+</c>
+                <c id="c_bbce96e72ff4c2f277b9988168789e84" level="file">
+    <did>
+        <unittitle>Folder 43: Calling cards</unittitle>
+    
+    </did>
+</c>
+                <c id="c_dae04fa9eaddff5488835b7f5dbf8907" level="file">
+    <did>
+        <unittitle>Folder 44: Materials from coin shows and dealers</unittitle>
+    
+    </did>
+</c>
+                <c id="c_f39e39dece70fe06453ffaba0687c493" level="file">
+    <did>
+        <unittitle>Folder 45: Materials on the 2002 sale of the 1933 Double Eagle</unittitle>
+    
+    </did>
+</c>
+            </c>
+        </dsc>
+    </archdesc>
+</ead>

@@ -1,0 +1,84 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0382</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Edward H. Davis correspondence to John F. Jones and Alfred Z. Reed, 1943</titleproper>
+                <author>Philip Quinn-Simmons</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2026-06-22">June 22, 2026</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user dhill.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Edward H. Davis correspondence to John F. Jones and Alfred Z. Reed</unittitle>
+            <abstract>E. H. Davis correspondence
+</abstract>
+            <physloc>Archives Pamphlet--Box 20, Folder 5</physloc>
+            <physdesc>
+                <extent>1 folder</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname>Davis, Edward H. (1879-1976)</persname>
+            </origination>
+            <unitdate normal="1943" type="inclusive">1943</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Contains two letters, one from E. H. Davis of Scoville Manufacturing Co. to John F. Jones and one to Alfred Z. Reed. Includes two copies of both letters, one on carbon paper and the other on regular paper. Letters include summary lists of die-struck samples of coins, medals, and tokens in possession of the Scoville Manufacturing Co.  
+</p>
+        </scopecontent>
+        <controlaccess>
+            <genreform>Correspondence</genreform>
+            <corpname>Scovill Manufacturing Company </corpname>
+            <subject>Coin dies--United States</subject>
+            <subject>Medals, American</subject>
+            <subject>Tokens, American</subject>
+        <persname>Reed, Alfred Zantzinger (1875-1949)</persname>
+            <persname>John Frederick Jones (1865-1961)</persname>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Edward H. Davis (1879-1976) was the acting curator and historian of the Scovill Manufacturing Company’s archives in Waterbury, Connecticut from the 1930s until the 1960s. 
+</p>
+        <p>Alfred Zantzinger Reed (1875-1949) of Colorado Springs, Colorado, published articles on U.S. medals, tokens, and store cards, and books on legal education. He studied at Harvard (1894-1898) and Columbia (1906-1911) and was an instructor in the Philadelphia School of Pedagogy (1898-1902) before moving to New York City to study. He eventually settled in Colorado Springs. He became an associate member of the American Numismatic Society (ANS) in 1933. In 1949 his estate bequeathed 1,998 pieces to the ANS, including presidential and political medals and tokens, Hard Times tokens, and store cards. He is buried at Evergreen Cemetery in Colorado Springs.
+
+</p>
+        <p>City engineer John F. Jones (1864 or 5-1961) of Jamestown, New York, was a founding member of the Chautauqua County Coin, Stamp, and Curio Club in 1930 and is listed as member number six of the American Numismatic Association (ANA), which was officially organized in 1891 and reorganized in 1899. He was also a member of the Chautauqua Historical Society. Born in Sweden, he came to the United States when he was one year old. In 1941 he sold over 5,000 coins from his collections, which he had been accumulating for nearly fifty years, to the American Numismatic Society. Jones collected coins from all over the world and built his holdings through his dealings with other collectors, such as Henry H. Howorth, C. Wyllys Betts, J.W. Bastow, and Julius Meili. In the 1930s and 1940s he wrote articles in the ANA magazine The Numismatist on topics pertaining to United States collecting, such as the 1804 dollar, postage stamps, fractional currency, and the 1856 flying eagle cent.
+</p>
+        </bioghist>
+        
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Edward H. Davis correspondence to John F. Jones and Alfred Z. Reed, 1943, Archives, American Numismatic Society.
+</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

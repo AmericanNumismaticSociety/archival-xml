@@ -1,0 +1,75 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0294</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Appraisal of Samuel R. Milbank’s collection of ancient coins, likely conducted between 1959 and 1973</titleproper>
+                <author>Geoffrey Bridgman</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="2025-05-02">May 2, 2025</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by user gbridgman.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Appraisal of Samuel R. Milbank’s collection of ancient coins</unittitle>
+            <abstract>Appraisal of Samuel R. Milbank collection of ancient coins. </abstract>
+            <physloc audience="external">Archive Pamphlet--Box 12, Folder 2</physloc>
+            <physdesc>
+                <extent>0.01 cubic feet (1 folder)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="http://numismatics.org/authority/milbank" role="xeac:entity">Milbank, Samuel R., 1906-1985</persname>
+                <persname authfilenumber="http://numismatics.org/authority/grunthal" role="xeac:entity">Grunthal, Henry, 1905-2001</persname>
+            </origination>
+            <unitdate type="inclusive" certainty="approximate">likely conducted between 1959 and 1973.</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>An appraisal of a collection of ancient coins belonging to Samuel R. Milbank, a former president of the ANS, likely by Henry Grunthal. The coins appear not to have been donated to ANS. </p>
+        </scopecontent>
+        <controlaccess>
+            <subject>Coins, Ancient--Catalogs</subject>
+            <genreform>Inventories</genreform>
+        </controlaccess>
+        <bioghist>
+            <head>Biographical Note</head>
+            <p>Samuel R. Milbank was a former president of ANS who also served as treasurer before the outbreak of World War II. After the war, Milbank returned to the ANS, serving as a vice president under both Arthur Dewing and Louis West. When the latter resigned from the presidency in 1958 due to ill health, Milbank was named president pro tem. He was elected president in his own right in 1959. </p>
+        <p>Henry Grunthal joined the American Numismatic Society (ANS) staff in 1953 as assistant to the chief curator and moved up to the position of curator of European and modern coins, a position he held until his retirement in 1973. His main activities at the ANS were building, labeling, and organizing the collections and assisting members with the identification and appraisal of coins, paper money, and medals.</p>
+        </bioghist>
+        <acqinfo>
+            <head>Provenance</head>
+            <p>Found by Michael Bates in the ANS vault.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Collection open to all researchers.</p>
+        </accessrestrict>
+        
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Appraisal of Samuel R. Milbank’s collection of ancient coins, likely conducted between 1959-1973, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>

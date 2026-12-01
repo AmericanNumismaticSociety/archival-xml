@@ -1,0 +1,102 @@
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+    <eadheader langencoding="iso639-2b">
+        <eadid countrycode="US" mainagencycode="US-nnan">nnan0264</eadid>
+        <filedesc>
+            <titlestmt>
+                <titleproper>Alfred Sandham scrapbook, circa 1869-1895</titleproper>
+                <author>Zachary Doe</author>
+            </titlestmt>
+            <publicationstmt>
+                <date normal="1869/1895">1869 - 1895</date>
+                <address>
+                    <addressline>American Numismatic Society Archives</addressline>
+                    <addressline>75 Varick Street, 11th floor</addressline>
+                    <addressline>New York, NY 10013</addressline>
+                </address>
+                <publisher>ANS Archives</publisher>
+            </publicationstmt>
+        </filedesc>
+        <profiledesc>
+            <creation>Finding aid created with EADitor by Zachary Doe.</creation>
+            <langusage>Finding aid written in English</langusage>
+        </profiledesc>
+    </eadheader>
+    <frontmatter/>
+    <archdesc level="collection">
+        <did>
+            <head>Descriptive Summary</head>
+            <unittitle>Alfred Sandham scrapbook</unittitle>
+            <abstract>Scrapbook of numismatic clippings, photographs, circulars, drawings, and other ephemera compiled by Alfred Sandham. 
+
+</abstract>
+            <physloc>ANS Rare Book Room - Canada - Folio - S263 S37</physloc>
+            <physdesc>
+                <extent>1 scrapbook (33.5 x 20.5 cm)</extent>
+            </physdesc>
+            <langmaterial>
+                <language langcode="eng">English</language>
+            </langmaterial>
+            <origination>
+                <persname authfilenumber="11370654" source="viaf">Sandham, Alfred, 1838-1910</persname>
+            </origination>
+            <unitdate type="inclusive" normal="1869/1895">1869 - 1895</unitdate>
+            <repository>American Numismatic Society</repository>
+        </did>
+        <phystech>
+            <p>Lacks spine. Both cover boards detached. Occasional items have been removed, though most remain. Contains several loose leaves. Housed in a custom-made clamshell box.
+</p>
+            <head>Physical Characteristics</head>
+        </phystech>
+        <controlaccess>
+            <corpname authfilenumber="no90025314" source="lcnaf">Numismatic Society of Montreal</corpname>
+            <genreform>Price lists</genreform>
+            <genreform>Booklets</genreform>
+            <subject>Societies</subject>
+            
+            <geogname>Montréal (Québec)</geogname>
+            <corpname authfilenumber="no90025313" source="lcnaf">Numismatic and Antiquarian Society of Montreal</corpname>
+            <corpname authfilenumber="no99044904" source="lcnaf">Société d'études numismatiques et archéologiques</corpname>
+            <genreform>Clippings (Information artifacts)</genreform>
+            <genreform>Lists (Document genres)</genreform>
+            <genreform>Fliers (Printed matter)</genreform>
+            <genreform>Advertisements</genreform>
+            <genreform>Ephemera</genreform>
+            <genreform>Scrapbooks</genreform>
+            <genreform>Photographs</genreform>
+            <genreform>Drawings (Visual works)</genreform>
+            <genreform>Sketches</genreform>
+            <genreform>Leather</genreform>
+        <subject>Coins--Collectors and collecting</subject><subject>Medals--Collectors and collecting</subject></controlaccess>
+        <scopecontent>
+            <head>Scope and Content Note</head>
+            <p>Scrapbook compiled by Alfred Sandham between 1869 and 1895, with some materials dating back to 1862. Contains ephemeral items primarily from the early years of Canadian numismatics, including: newspaper clippings; coins and medal illustrations from printed sources; advertisements for coins, medals, and numismatic publications; a few specimens of Sandwich Island leather; drawings, including Sandham’s sketch of a design for an unrealized medal commemorating the 277th anniversary of the founding of Montreal; photographic plates from Edward Cogan’s auction catalog of the Mortimer Mackenzie collection  (1869); clipped photographs from the “Catalogue of the Silver &amp; Copper Coins of Canada and of the Other British North American Provinces” (1863); documents from the Numismatic Society of Montreal; clippings from Charles Ira Bushnell’s “An Historical Account of the First Three Business Tokens Issued in the City of New York”; circulars and other mailed items, including sale announcements, invitations, and receipts; a handwritten list of coins presented by Sandham to the Numismatic and Antiquarian Society of Montreal, 1866-1869; a thank you letter from McGill University acknowledging having received a copy of Sandham’s book, “Coins, Tokens, and Medals of the Dominion of Canada” (1869); reproductions of Mayflower pilgrim autographs, including those of Myles Standish and William Bradford; and much else. Sandham’s “Medals Commemorative of the Visit of H. R. H. the Prince of Wales to Montreal” (1871) was one of the first photographically illustrated numismatic books, and the scrapbook contains rough sketches of an illustration made by a Mr. Manning, intended to be placed at the head of a written address presented “by the City Council to H. R. H. Prince Arthur on his arrival at Montreal, 1869.” Names included as authors or subjects on printed material in the scrapbook include Robert Downing, Edward Cogan, Daniel Parish, Jr., Joseph N. T. Levick, and Henry Mott. The scrapbook itself was published by John Camden Hotten of London. Of 168 numbered pages, approximately 140 pages are used, with some numbered pages absent. </p>
+        </scopecontent>
+        <bioghist>
+            <head>Biographical and Historical Notes</head>
+            <p>Alfred Sandham (1838-1910) was a pioneering Canadian numismatist and the original editor of the Canadian Antiquarian and Numismatic Journal. He also had a hand in establishing North America’s first Young Men’s Christian Association (YMCA), founded in Montreal in 1851. An avid collector, he joined Montreal's numismatic society in 1865, becoming one of its most active and vital members. He was instrumental in petitioning the Quebec Legislative Assembly to incorporate it as the Numismatic and Antiquarian Society of Montreal in 1870. Sandham was responsible for issuing the Society’s first medal, which commemorated its incorporation. The medal has an inscription that reads “Sandham Series No. 1,” suggesting it was the first in a never-realized series of historical medals relating to Montreal. In 1869 he published the first book devoted exclusively to Canadian numismatics, “Coins, Tokens, and Medals of the Dominion of Canada.” His “Medals Commemorative of the Visit of H. R. H. Prince of Wales to Montreal” (1871) was one of the first photographically illustrated numismatic books. He sold his coin collections in various sales, the last of which was in 1884. Sandham joined the American Numismatic Society in 1867 and remained a corresponding member throughout his life, but in an 1875 letter in the ANS Archives he announced that he had "completed [his] labors in the numismatic and literary line" and had decided to "retire" from it. He noted in his last letter to the ANS in 1898 that he was, by that time, “not a very active student of numismatics."</p>
+        <p>Montreal’s numismatic society has been known variously as: Sociéte Numismatique de Montreal, Numismatic Society of Montreal, Société d'archéologie et de numismatique de Montréal, Numismatic and Antiquarian Society of Montreal, and Antiquarian and Numismatic Society of Montreal.
+
+</p>
+        </bioghist>
+        <acqinfo audience="internal">
+            <head>Provenance</head>
+            <p>Gift of David Fanning, 2024.</p>
+        </acqinfo>
+        <accessrestrict>
+            <head>Access</head>
+            <p>Open to all researchers.</p>
+        </accessrestrict>
+        <custodhist audience="internal">
+            <head>Custodial History</head>
+            <p>No custodial history information on file.</p>
+        </custodhist>
+        <prefercite>
+            <head>Preferred Citation</head>
+            <p>Alfred Sandham scrapbook, 1869-1895, Archives, American Numismatic Society.</p>
+        </prefercite>
+        <userestrict>
+            <head>Restrictions</head>
+            <p>Copyright restrictions may apply. Permission to publish or reproduce must be secured from the American Numismatic Society.</p>
+        </userestrict>
+    </archdesc>
+</ead>
